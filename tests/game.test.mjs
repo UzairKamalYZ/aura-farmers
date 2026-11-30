@@ -36,14 +36,43 @@ test('2. switching players keeps each player\'s progress', () => {
   assert.equal(engine.nextQuestion('hamdan').index, 2);
 });
 
-test('3. exactly 20 standard questions per player per day', () => {
-  const { engine, key } = setup();
+test('3. no daily limit: play continues past 20 until every question is answered', () => {
+  const { engine, key, questions } = setup();
   for (const id of ['hamdan', 'muhammad']) {
-    const results = playDay(engine, id, key);
-    assert.equal(results.length, 20);
+    const first = playDay(engine, id, key);
+    assert.equal(first.length, 20);
+    assert.ok(engine.nextQuestion(id), 'a new round starts right after the first 20');
+    assert.equal(engine.summary(id).today.goalReached, true);
+    const all = [...first, ...playDay(engine, id, key, { count: Infinity })];
+    assert.equal(all.length, questions.length);
+    assert.equal(all.at(-1).finished, true);
+    assert.equal(all.slice(0, -1).some((r) => r.finished), false);
     assert.equal(engine.nextQuestion(id), null);
-    assert.equal(engine.summary(id).today.remaining, 0);
+    const t = engine.summary(id).today;
+    assert.equal(t.remaining, 0);
+    assert.equal(t.completed, true);
+    assert.equal(t.answered, questions.length);
   }
+});
+
+test('3b. once all questions are done, newly added questions become playable', () => {
+  const store = new Map();
+  const now = clock();
+  const a = setup({ store, now });
+  playDay(a.engine, 'hamdan', a.key, { count: Infinity });
+  assert.equal(a.engine.nextQuestion('hamdan'), null);
+  now.addDays(1);
+  assert.equal(a.engine.nextQuestion('hamdan'), null, 'still waiting the next day');
+  assert.equal(a.engine.summary('hamdan').today.completed, true);
+  // An app update ships new questions.
+  const questions = [...a.questions];
+  for (let i = 1; i <= 3; i++) questions.push({ id: `football_new_${i}`, category: 'football', difficulty: 'easy', question: `New ${i}?`, options: ['A', 'B', 'C', 'D'], correctAnswer: 'A', explanation: 'A' });
+  const b = setup({ store, now, questions });
+  assert.equal(b.engine.summary('hamdan').today.remaining, 3);
+  const served = [];
+  let n;
+  while ((n = b.engine.nextQuestion('hamdan'))) { served.push(n.question.id); b.engine.answerStandard('hamdan', n.question.id, 'A'); }
+  assert.deepEqual(served.sort(), ['football_new_1', 'football_new_2', 'football_new_3']);
 });
 
 test('4. a correct standard answer earns exactly 1 standard Aura Point', () => {
@@ -101,9 +130,9 @@ test('8. daily counter resets at midnight in the configured timezone', () => {
   const now = clock('2026-03-10T22:30:00Z'); // 23:30 in Luxembourg (CET)
   const { engine, key } = setup({ now });
   playDay(engine, 'hamdan', key);
-  assert.equal(engine.nextQuestion('hamdan'), null);
+  assert.equal(engine.nextQuestion('hamdan').index, 21);
   now.set('2026-03-10T22:59:00Z'); // 23:59 local -> same day
-  assert.equal(engine.nextQuestion('hamdan'), null);
+  assert.equal(engine.summary('hamdan').today.answered, 20);
   now.set('2026-03-10T23:01:00Z'); // 00:01 local -> new day
   const n = engine.nextQuestion('hamdan');
   assert.equal(n.index, 1);
@@ -121,7 +150,7 @@ test('9. interrupted sessions resume where the player stopped', () => {
   const b = setup({ store, now }); // app restarted
   const n = b.engine.nextQuestion('muhammad');
   assert.equal(n.index, 8);
-  assert.equal(n.total, 20);
+  assert.equal(n.total, a.questions.length);
 });
 
 test('10. no repeated questions within a daily session (and bonus avoids them too)', () => {
@@ -130,7 +159,7 @@ test('10. no repeated questions within a daily session (and bonus avoids them to
   const seen = new Set();
   const { engine: e2 } = setup();
   let n;
-  while ((n = e2.nextQuestion('hamdan'))) { assert.ok(!seen.has(n.question.id)); seen.add(n.question.id); e2.answerStandard('hamdan', n.question.id, n.question.options[0]); }
+  while (seen.size < 20 && (n = e2.nextQuestion('hamdan'))) { assert.ok(!seen.has(n.question.id)); seen.add(n.question.id); e2.answerStandard('hamdan', n.question.id, n.question.options[0]); }
   assert.equal(seen.size, 20);
   const b = e2.startBonus('hamdan', 'golden');
   assert.ok(!seen.has(b.question.id));
@@ -249,18 +278,18 @@ test('17. a new category can be added purely through data', () => {
   const { engine } = setup({ config, questions });
   const cats = [];
   let n;
-  while ((n = engine.nextQuestion('hamdan'))) { cats.push(n.question.category); engine.answerStandard('hamdan', n.question.id, 'A'); }
+  while (cats.length < 20 && (n = engine.nextQuestion('hamdan'))) { cats.push(n.question.category); engine.answerStandard('hamdan', n.question.id, 'A'); }
   assert.equal(cats.length, 20);
   assert.ok(cats.filter((c) => c === 'science').length >= 3);
 });
 
-test('17b. short categories redistribute so 20 questions are still served', () => {
+test('17b. short categories redistribute so every question is still served', () => {
   const config = loadConfig();
   const questions = loadQuestions(config.categories).filter((q) => q.category !== 'football' || q.id <= 'football_002');
   const { engine } = setup({ config, questions });
   let count = 0; let n;
   while ((n = engine.nextQuestion('hamdan'))) { count++; engine.answerStandard('hamdan', n.question.id, n.question.options[0]); }
-  assert.equal(count, 20);
+  assert.equal(count, questions.length);
 });
 
 test('18. a new player can be added through configuration', () => {
@@ -298,7 +327,7 @@ test('20. progress persists after an application restart', () => {
   const b = setup({ store, now });
   assert.deepEqual(b.engine.summary('hamdan'), before.h);
   assert.deepEqual(b.engine.summary('muhammad'), before.m);
-  assert.equal(b.engine.nextQuestion('hamdan'), null, 'restart does not reset the daily limit');
+  assert.equal(b.engine.nextQuestion('hamdan').index, 21, 'restart resumes after the questions already answered');
   assert.throws(() => b.engine.answerBonus('muhammad', 'double', 'x'), /already/);
 });
 
@@ -328,7 +357,7 @@ test('daily selection balances categories, difficulty rises, no 3 in a row', () 
   const { engine } = setup();
   const ids = [];
   let n;
-  while ((n = engine.nextQuestion('hamdan'))) { ids.push(n.question); engine.answerStandard('hamdan', n.question.id, n.question.options[0]); }
+  while (ids.length < 20 && (n = engine.nextQuestion('hamdan'))) { ids.push(n.question); engine.answerStandard('hamdan', n.question.id, n.question.options[0]); }
   const byCat = {};
   ids.forEach((q) => (byCat[q.category] = (byCat[q.category] || 0) + 1));
   assert.deepEqual(byCat, { football: 4, countries: 3, flags: 3, languages: 2, flemish: 4, french: 4 });
@@ -343,10 +372,11 @@ test('next day prefers questions not seen before', () => {
   const now = clock();
   const { engine } = setup({ now });
   const day1 = new Set(); let n;
-  while ((n = engine.nextQuestion('hamdan'))) { day1.add(n.question.id); engine.answerStandard('hamdan', n.question.id, n.question.options[0]); }
+  while (day1.size < 20 && (n = engine.nextQuestion('hamdan'))) { day1.add(n.question.id); engine.answerStandard('hamdan', n.question.id, n.question.options[0]); }
   now.addDays(1);
   const day2 = [];
-  while ((n = engine.nextQuestion('hamdan'))) { day2.push(n.question.id); engine.answerStandard('hamdan', n.question.id, n.question.options[0]); }
+  while (day2.length < 20 && (n = engine.nextQuestion('hamdan'))) { day2.push(n.question.id); engine.answerStandard('hamdan', n.question.id, n.question.options[0]); }
+  assert.equal(day2.length, 20);
   assert.equal(day2.filter((id) => day1.has(id)).length, 0);
 });
 

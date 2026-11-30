@@ -57,18 +57,40 @@ export function createGameEngine({ config, questions, repository, now = () => ne
     for (const d of Object.keys(p.days)) if (d < cutoff) delete p.days[d];
   }
 
-  // Creates today's fixed list of standard questions once. Stored, so restarting the
-  // app or switching players can never produce a fresh set or a higher limit.
-  function ensureToday(id) {
+  // There is no daily cap: questions are served in rounds of `questionsPerRound`, and a new
+  // round is drawn as soon as the last one is answered. Each question is played once per
+  // player; when every question has been answered the quest waits for new content.
+  // Rounds are stored, so restarting the app or switching players never re-rolls them.
+  const roundSize = () => game.questionsPerRound || 20;
+
+  function pending(d) {
+    return d.questionIds.filter((q) => !d.answers[q]);
+  }
+
+  function unseenIds(p, d) {
+    const taken = new Set([...Object.keys(p.history), ...d.questionIds, ...Object.values(d.bonus).map((s) => s.questionId)]);
+    return bank.playable().filter((m) => !taken.has(m.id)).map((m) => m.id);
+  }
+
+  const available = (p, d) => pending(d).length + unseenIds(p, d).length;
+
+  function ensureRound(id) {
     const p = profile(id);
     const day = today();
     const d = dayState(p, day);
-    if (!d.questionIds.length) {
-      const { info } = ctxFor(p);
-      d.questionIds = selectDailyQuestions({ bank, gameConfig: game, level: info.level, history: p.history, seed: `${id}:${day}` });
-      pruneDays(p);
-      save(p);
-    }
+    if (pending(d).length) return d;
+    const unseen = unseenIds(p, d);
+    if (!unseen.length) return d;
+    const { info } = ctxFor(p);
+    d.rounds = (d.rounds || 0) + 1;
+    const exclude = new Set(bank.playable().map((m) => m.id));
+    unseen.forEach((q) => exclude.delete(q));
+    d.questionIds.push(...selectDailyQuestions({
+      bank, gameConfig: game, level: info.level, history: p.history, exclude: [...exclude],
+      seed: `${id}:${day}:${d.rounds}`, count: Math.min(roundSize(), unseen.length),
+    }));
+    pruneDays(p);
+    save(p);
     return d;
   }
 
@@ -152,9 +174,9 @@ export function createGameEngine({ config, questions, repository, now = () => ne
       const p = profile(id);
       const pl = player(id);
       const { info, ctx } = ctxFor(p);
-      const d = p.days[today()];
-      const total = d?.questionIds.length || game.dailyQuestionLimit;
-      const answered = d ? Object.keys(d.answers).length : 0;
+      const d = dayState(p);
+      const answered = Object.keys(d.answers).length;
+      const left = available(p, d);
       return {
         player: pl,
         level: info,
@@ -167,25 +189,30 @@ export function createGameEngine({ config, questions, repository, now = () => ne
         longestStreak: p.dayStreak.longest,
         answerStreak: p.answerStreak,
         today: {
-          total, answered, remaining: total - answered,
-          correct: d?.correct || 0, incorrect: d?.incorrect || 0,
-          standardPoints: d?.standardPoints || 0, bonusPoints: d?.bonusPoints || 0,
-          completed: answered >= total,
+          total: answered + left, answered, remaining: left,
+          correct: d.correct, incorrect: d.incorrect,
+          standardPoints: d.standardPoints, bonusPoints: d.bonusPoints,
+          goal: roundSize(), goalReached: d.completed,
+          // Every question has been answered: the quest waits for new questions.
+          completed: left === 0,
         },
       };
     },
 
-    // Next unanswered standard question for today (resumes where the player stopped).
+    // Next unanswered standard question (resumes where the player stopped). Returns null
+    // only when every question has been answered and new questions are needed.
     nextQuestion(id) {
-      const d = ensureToday(id);
+      const p = profile(id);
+      const d = ensureRound(id);
       const idx = d.questionIds.findIndex((q) => !d.answers[q]);
       if (idx === -1) return null;
-      return { index: idx + 1, total: d.questionIds.length, question: bank.present(d.questionIds[idx], `${id}:${today()}`) };
+      const answered = Object.keys(d.answers).length;
+      return { index: answered + 1, total: answered + available(p, d), round: d.rounds, question: bank.present(d.questionIds[idx], `${id}:${today()}`) };
     },
 
     answerStandard(id, questionId, answer) {
       const p = profile(id);
-      const d = ensureToday(id);
+      const d = dayState(p);
       if (!d.questionIds.includes(questionId)) throw new Error('This question is not part of today\'s quest.');
       if (d.answers[questionId]) throw new Error('This question has already been answered.');
       const before = ctxFor(p).info;
@@ -208,11 +235,12 @@ export function createGameEngine({ config, questions, repository, now = () => ne
       }
 
       const answeredCount = Object.keys(d.answers).length;
-      const finished = answeredCount === d.questionIds.length;
-      if (finished && !d.completed) {
+      const finished = available(p, d) === 0; // no questions left at all
+      // Daily goal (one full round) still drives the daily achievements.
+      if (!d.completed && (answeredCount >= roundSize() || finished)) {
         d.completed = true;
         p.totals.dailyCompleted += 1;
-        if (d.correct === d.questionIds.length && d.questionIds.length >= game.dailyQuestionLimit) p.totals.perfectDays += 1;
+        if (answeredCount >= roundSize() && d.correct === answeredCount) p.totals.perfectDays += 1;
       }
       events.push(...progressEvents(p, before));
       save(p);
@@ -248,7 +276,7 @@ export function createGameEngine({ config, questions, repository, now = () => ne
     // leaving and coming back never re-rolls it and it can only be answered once.
     startBonus(id, slotId) {
       const p = profile(id);
-      const d = ensureToday(id);
+      const d = dayState(p);
       const mission = bonusMissions(d, today(), config.bonuses, game, categoriesById).find((m) => m.slotId === slotId);
       if (!mission) throw new Error('Bonus mission not found.');
       if (mission.status === 'done') throw new Error('This bonus mission is already complete.');

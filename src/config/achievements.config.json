@@ -17,7 +17,7 @@
   {
    "id": "curious-mind",
    "name": "Curious Mind",
-   "description": "Complete all daily questions in one day.",
+   "description": "Answer 20 questions in one day.",
    "icon": "🧠",
    "condition": {
     "type": "dailyCompleted",
@@ -31,7 +31,7 @@
   {
    "id": "perfect-farmer",
    "name": "Perfect Farmer",
-   "description": "Score a perfect daily quest.",
+   "description": "Answer 20 questions in one day without a mistake.",
    "icon": "💯",
    "condition": {
     "type": "perfectDays",

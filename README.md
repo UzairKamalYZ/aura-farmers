@@ -2,7 +2,7 @@
 
 **Learn. Play. Evolve. Rule Your Aura Kingdom.**
 
-A fantasy knowledge-adventure for iPhone + Android (Expo). Hamdan and Muhammad share one phone; each answers 20 daily quiz missions, earns Aura Energy, levels up, evolves their warrior and unlocks new worlds. Works offline, no accounts, no ads, no purchases.
+A fantasy knowledge-adventure for iPhone + Android (Expo). Hamdan and Muhammad share one phone; each answers quiz missions (no daily limit), earns Aura Energy, levels up, evolves their warrior and unlocks new worlds. Works offline, no accounts, no ads, no purchases.
 
 ## Run
 
@@ -17,14 +17,14 @@ New package? Add it to scripts/packages.txt (not package.json).
 ## Test
 
 ```
-npm test            # 28 automated tests (engine, rules, persistence, config)
+npm test            # 31 automated tests (engine, rules, persistence, config)
 npm run validate    # checks every config + question file
 ```
 
 ## Game
 
-- Player select -> dashboard -> Daily Aura Quest (20 questions/day, +1 Aura each, resets at midnight Europe/Luxembourg)
-- Bonus missions (separate from the 20, max 3/day): Golden (+3), Double Aura (+2), Mystery (+2..4), Category Champion (+2), Streak Challenge (5 correct in a row, +3)
+- Player select -> dashboard -> Aura Quest: no daily limit, +1 Aura per correct answer. Questions come in rounds of 20 and each is played once; when a player has answered every question they see a "New questions coming soon" screen until an update adds more (new questions become playable automatically). A daily goal of 20 still drives the daily achievements; day stats reset at midnight Europe/Luxembourg
+- Bonus missions (separate from the quest, max 3/day): Golden (+3), Double Aura (+2), Mystery (+2..4), Category Champion (+2), Streak Challenge (5 correct in a row, +3)
 - Daily Special Challenge (+3), 17 achievements, 25+ levels, 7 warrior families x 7 evolution stages, 8 worlds
 - Leaderboard, statistics (accuracy, categories, last 7 days), settings (sound, music, read-aloud, animations)
 
@@ -33,7 +33,7 @@ npm run validate    # checks every config + question file
 | What | File |
 |---|---|
 | Players (name, warrior family, colour) | `src/config/players.config.json` |
-| Daily limit, category mix, difficulty mix, timezone, messages | `src/config/game.config.json` |
+| Round size / daily goal, category mix, difficulty mix, timezone, messages | `src/config/game.config.json` |
 | Categories (enable/disable, icon, colour) | `src/config/categories.config.json` |
 | Questions | `src/data/questions/*.json` (source: `content-src/build_questions.py`) |
 | Levels + titles | `src/config/levels.config.json` |

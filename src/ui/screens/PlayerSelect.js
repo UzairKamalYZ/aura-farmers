@@ -37,7 +37,7 @@ export default function PlayerSelect({ onSelect, onSettings }) {
               <Text style={[st.title, { color: s.character.auraColor }]}>{s.character.name} · {s.level.title}</Text>
               <View style={st.row}>
                 <Text style={st.big}>⚡ {s.totalPoints}<Text style={st.unit}> AURA</Text></Text>
-                <Text style={st.meta}>🗡️ {s.today.answered}/{s.today.total} today</Text>
+                <Text style={st.meta}>🗡️ {s.today.answered} today</Text>
                 <Text style={st.meta}>🔥 {s.dayStreak} day{s.dayStreak === 1 ? '' : 's'}</Text>
               </View>
               <AuraBar progress={s.level.progress} color={pl.themeColor} label={s.level.nextLevelPoints ? `${s.level.pointsToNext} Aura to Level ${s.level.level + 1}` : 'Max level'} animate={animate} />

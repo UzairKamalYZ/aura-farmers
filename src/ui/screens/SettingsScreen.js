@@ -37,7 +37,7 @@ export default function SettingsScreen({ onBack }) {
 
         <Text style={st.section}>PARENT CORNER</Text>
         <Panel>
-          <Text style={st.sub}>Daily quest: {engine.config.game.dailyQuestionLimit} questions · Bonus limit: {engine.config.bonuses.dailyBonusLimit} per day · Timezone: {engine.config.game.timezone}</Text>
+          <Text style={st.sub}>Questions: no daily limit (rounds of {engine.config.game.questionsPerRound}) · Bonus limit: {engine.config.bonuses.dailyBonusLimit} per day · Timezone: {engine.config.game.timezone}</Text>
           <Text style={[st.label, { marginTop: 10 }]}>Question bank ({engine.bank.playable().length} active)</Text>
           {cats.map((c) => (
             <Text key={c.id} style={st.sub}>{c.icon} {c.name}: {c.enabled === false ? 'coming soon' : `${counts[c.id] || 0} questions`}</Text>

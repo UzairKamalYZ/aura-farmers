@@ -1,7 +1,7 @@
 {
   "gameName": "Aura Farmers",
   "tagline": "Learn. Play. Evolve. Rule Your Aura Kingdom.",
-  "dailyQuestionLimit": 20,
+  "questionsPerRound": 20,
   "defaultQuestionWeight": 1,
   "bonusQuestionsEnabled": true,
   "defaultBonusQuestionLimit": 3,
@@ -35,7 +35,8 @@
     "incorrect": "GOOD TRY! Every challenge makes you stronger. Here's what you can learn!",
     "levelUp": "LEVEL UP! YOUR AURA POWER HAS INCREASED!",
     "evolved": "YOUR AURA HAS EVOLVED!",
-    "dailyDone": "Daily Aura Quest complete! Your kingdom grows stronger.",
+    "dailyDone": "Daily goal reached! Keep going for even more Aura.",
+    "allDone": "You've conquered every question! New questions will be loaded soon. Wait for the next update, warrior!",
     "welcomeBack": "Welcome back, {name}! Your aura missed you."
   }
 }

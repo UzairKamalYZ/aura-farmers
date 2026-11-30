@@ -98,18 +98,21 @@ export default function Quiz({ playerId, mode, slotId, bonusType, onExit }) {
     );
   }
 
+  // Shown when every question has been answered: no more questions until new ones ship.
   if (finished) {
     const t = summary.today;
     return (
       <ScrollView contentContainerStyle={st.center}>
-        <Text style={st.kicker}>DAILY AURA QUEST</Text>
-        <Text style={st.doneTitle}>QUEST COMPLETE!</Text>
+        <Text style={st.kicker}>AURA QUEST</Text>
+        <Text style={st.doneTitle}>ALL QUESTIONS CONQUERED!</Text>
         <CharacterArt character={summary.character} skinTone={player.skinTone} hairColor={player.hairColor} size={180} animate={animate} />
-        <Text style={st.score}>{t.correct} / {t.total}</Text>
-        <Text style={st.msg}>+{t.standardPoints} Aura Energy from today's quest</Text>
-        <Text style={[st.msg, { color: C.muted, marginTop: 8 }]}>
-          {t.correct === t.total ? 'PERFECT! Your aura is blazing!' : t.correct >= t.total * 0.7 ? 'Amazing work, warrior! Your kingdom grows stronger.' : 'Every mission makes you stronger. See you tomorrow, warrior!'}
-        </Text>
+        {t.answered > 0 && <Text style={st.score}>{t.correct} / {t.answered}</Text>}
+        {t.answered > 0 && <Text style={st.msg}>+{t.standardPoints} Aura Energy today</Text>}
+        <Panel glow={C.gold} style={{ marginTop: 20, alignSelf: 'stretch' }}>
+          <Text style={[st.msg, { fontSize: 40 }]}>⏳</Text>
+          <Text style={[st.msg, { color: C.gold, fontWeight: '900' }]}>NEW QUESTIONS COMING SOON</Text>
+          <Text style={[st.msg, { color: C.muted, marginTop: 8 }]}>{engine.config.game.messages.allDone}</Text>
+        </Panel>
         <GameButton title="BONUS MISSIONS & KINGDOM" color={C.purple} onPress={onExit} style={{ marginTop: 24, alignSelf: 'stretch' }} />
       </ScrollView>
     );
@@ -145,7 +148,7 @@ export default function Quiz({ playerId, mode, slotId, bonusType, onExit }) {
   return (
     <View style={{ flex: 1 }}>
       <Header
-        title={isBonus ? item.mission.name : `Mission ${item.index} / ${item.total}`}
+        title={isBonus ? item.mission.name : `Mission ${item.index} · ${item.total - item.index} left`}
         onBack={onExit}
         right={<View style={st.pill}><Text style={st.pillText}>⚡ {result ? result.totalPoints : summary.totalPoints}</Text></View>}
       />

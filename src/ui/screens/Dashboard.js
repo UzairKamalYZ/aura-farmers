@@ -17,7 +17,7 @@ export default function Dashboard({ playerId, go }) {
   const worlds = engine.worlds(playerId).worlds;
   const t = s.today;
   const heroW = Math.min(width, 640);
-  const questLabel = t.completed ? 'QUEST COMPLETE ✔' : t.answered > 0 ? 'CONTINUE DAILY QUEST' : 'START DAILY QUEST';
+  const questLabel = t.completed ? 'ALL QUESTIONS CONQUERED ✔' : t.answered > 0 ? 'KEEP PLAYING ▶' : 'START AURA QUEST';
 
   return (
     <ScrollView contentContainerStyle={{ paddingBottom: 40 }}>
@@ -63,17 +63,20 @@ export default function Dashboard({ playerId, go }) {
         {/* Daily quest */}
         <Panel glow={C.gold} style={st.section}>
           <Text style={st.kicker}>⚔️ MISSION</Text>
-          <Text style={st.questTitle}>YOUR DAILY AURA QUEST</Text>
-          <AuraBar progress={t.answered / t.total} color={C.gold} height={12} animate={animate} />
+          <Text style={st.questTitle}>YOUR AURA QUEST</Text>
+          <AuraBar progress={Math.min(1, t.answered / t.goal)} color={C.gold} height={12} animate={animate}
+            label={t.goalReached ? `Daily goal reached! ${t.answered} answered today` : `Daily goal: ${t.answered} / ${t.goal}`} />
           <View style={st.stats}>
-            <Stat label="Done" value={`${t.answered}/${t.total}`} />
+            <Stat label="Today" value={t.answered} />
             <Stat label="Correct" value={t.correct} color={C.success} />
             <Stat label="Learning" value={t.incorrect} color={C.fire} />
             <Stat label="Left" value={t.remaining} />
             <Stat label="Aura today" value={`+${t.standardPoints + t.bonusPoints}`} color={C.gold} />
           </View>
           <GameButton title={questLabel} color={t.completed ? C.emerald : C.fire} disabled={t.completed} onPress={() => go('quiz', { mode: 'standard' })} />
-          {t.completed && <Text style={st.note}>{engine.config.game.messages.dailyDone} New quest at midnight!</Text>}
+          {t.completed
+            ? <Text style={st.note}>⏳ {engine.config.game.messages.allDone}</Text>
+            : t.goalReached && <Text style={st.note}>{engine.config.game.messages.dailyDone}</Text>}
         </Panel>
 
         {/* Daily special */}

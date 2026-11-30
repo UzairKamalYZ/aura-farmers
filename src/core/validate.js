@@ -28,8 +28,8 @@ export function validateContent(config, questions) {
   const { game, players, categories, characters, levels, bonuses, achievements, worlds } = config;
 
   // Game
-  required(game, ['gameName', 'dailyQuestionLimit', 'defaultQuestionWeight', 'timezone'], 'game.config', errors);
-  if (!(game.dailyQuestionLimit > 0)) errors.push('game.config: dailyQuestionLimit must be > 0');
+  required(game, ['gameName', 'questionsPerRound', 'defaultQuestionWeight', 'timezone'], 'game.config', errors);
+  if (!(game.questionsPerRound > 0)) errors.push('game.config: questionsPerRound must be > 0');
   if (game.defaultQuestionWeight !== 1) warnings.push('game.config: defaultQuestionWeight is not 1 (standard questions are meant to be worth 1 point)');
   for (const t of game.difficultyDistribution || []) {
     const s = (t.easy || 0) + (t.medium || 0) + (t.hard || 0);
@@ -63,7 +63,7 @@ export function validateContent(config, questions) {
     if (q.active !== false) counts[q.category] = (counts[q.category] || 0) + 1;
   }
   const playable = categories.categories.filter((c) => c.enabled !== false).reduce((s, c) => s + (counts[c.id] || 0), 0);
-  if (playable < game.dailyQuestionLimit) errors.push(`questions: only ${playable} active questions in enabled categories, need at least ${game.dailyQuestionLimit}`);
+  if (playable < 1) errors.push('questions: no active questions in enabled categories');
   for (const c of categories.categories) if (c.enabled !== false && !counts[c.id]) warnings.push(`category "${c.id}" is enabled but has no questions`);
 
   // Players

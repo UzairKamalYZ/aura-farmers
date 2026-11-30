@@ -52,10 +52,12 @@ export function wrongAnswer(presented, key) {
   return presented.options.find((o) => o !== key[presented.id]);
 }
 
-export function playDay(engine, playerId, key, { correct = true } = {}) {
+// Plays `count` standard questions (default: one round of 20). Pass Infinity to play
+// until every question has been answered.
+export function playDay(engine, playerId, key, { correct = true, count = 20 } = {}) {
   const results = [];
   let next;
-  while ((next = engine.nextQuestion(playerId))) {
+  while (results.length < count && (next = engine.nextQuestion(playerId))) {
     const q = next.question;
     results.push(engine.answerStandard(playerId, q.id, correct ? key[q.id] : wrongAnswer(q, key)));
   }

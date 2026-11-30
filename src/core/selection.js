@@ -75,7 +75,7 @@ export function orderQuestions(items, maxRun, rng) {
 
 export function selectDailyQuestions({ bank, gameConfig, level = 1, history = {}, exclude = [], seed, count }) {
   const rng = createRng(seed);
-  const total = count ?? gameConfig.dailyQuestionLimit;
+  const total = count ?? gameConfig.questionsPerRound ?? 20;
   const excluded = new Set(exclude);
   const pools = {};
   for (const m of bank.playable()) {
