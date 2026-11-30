@@ -3,7 +3,7 @@ import { C } from '../theme';
 import { useApp } from '../AppContext';
 import CharacterArt from '../components/CharacterArt';
 import WorldArt from '../components/WorldArt';
-import { AuraBar, GameButton, Panel, Stat } from '../components/common';
+import { AuraBar, BackButton, GameButton, Panel, Stat } from '../components/common';
 
 const STATUS_TEXT = { available: 'PLAY', open: 'CONTINUE', done: 'DONE', locked: 'LOCKED', limit: 'TOMORROW' };
 
@@ -22,12 +22,14 @@ export default function Dashboard({ playerId, go }) {
   return (
     <ScrollView contentContainerStyle={{ paddingBottom: 40 }}>
       <View style={st.topbar}>
-        <View>
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, flexShrink: 1 }}>
+          <BackButton onPress={() => go('select')} />
+          <View style={{ flexShrink: 1 }}>
           <Text style={st.hello}>WARRIOR</Text>
-          <Text style={st.name}>{pl.name.toUpperCase()}</Text>
+          <Text style={st.name} numberOfLines={1}>{pl.name.toUpperCase()}</Text>
+          </View>
         </View>
         <View style={{ flexDirection: 'row', gap: 8 }}>
-          <GameButton small title="SWITCH" icon="⇄" color={C.midnight} onPress={() => go('select')} />
           <Pressable accessibilityLabel="Settings" onPress={() => go('settings')} style={st.gear}><Text style={{ fontSize: 20 }}>⚙️</Text></Pressable>
         </View>
       </View>

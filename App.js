@@ -1,7 +1,7 @@
 // Aura Farmers - Learn. Play. Evolve. Rule Your Aura Kingdom.
 // Expo app (iPhone + Android). Game logic lives in src/core, content in src/config + src/data.
-import { useMemo, useState } from 'react';
-import { ScrollView, StyleSheet, Text, View } from 'react-native';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { BackHandler, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { useKeepAwake } from 'expo-keep-awake';
@@ -24,6 +24,20 @@ function Game() {
   const go = (screen, params = {}, playerId = nav.playerId) => { setTick((t) => t + 1); setNav({ screen, playerId, params, from: nav.screen }); };
   const home = () => go(nav.playerId ? 'dashboard' : 'select');
   const pid = nav.playerId;
+
+  // Phone back button / back gesture (Android): go back one step inside the game
+  // instead of closing it. Only the player-select screen lets the phone handle it.
+  const backRef = useRef(null);
+  backRef.current = () => {
+    if (nav.screen === 'select') return false;
+    if (nav.screen === 'dashboard' || !nav.playerId) go('select');
+    else home();
+    return true;
+  };
+  useEffect(() => {
+    const sub = BackHandler.addEventListener('hardwareBackPress', () => backRef.current());
+    return () => sub.remove();
+  }, []);
 
   let body;
   switch (nav.screen) {

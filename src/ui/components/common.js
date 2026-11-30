@@ -52,16 +52,23 @@ export function Chip({ text, color = C.electric, style }) {
   );
 }
 
+export function BackButton({ onPress, label = 'Back' }) {
+  const { play } = useApp();
+  return (
+    <Pressable accessibilityRole="button" accessibilityLabel="Back" onPress={() => { play('tap'); onPress(); }} hitSlop={12}
+      style={({ pressed }) => [s.back, { opacity: pressed ? 0.75 : 1 }]}>
+      <Text style={s.backArrow}>‹</Text>
+      <Text style={s.backText}>{label.toUpperCase()}</Text>
+    </Pressable>
+  );
+}
+
 export function Header({ title, onBack, right }) {
   return (
     <View style={s.header}>
-      {onBack ? (
-        <Pressable accessibilityRole="button" accessibilityLabel="Back" onPress={onBack} hitSlop={12} style={s.back}>
-          <Text style={s.backText}>‹</Text>
-        </Pressable>
-      ) : <View style={{ width: 44 }} />}
+      <View style={s.headerSide}>{onBack ? <BackButton onPress={onBack} /> : null}</View>
       <Text style={s.headerTitle} numberOfLines={1}>{title}</Text>
-      <View style={{ minWidth: 44, alignItems: 'flex-end' }}>{right}</View>
+      <View style={[s.headerSide, { alignItems: 'flex-end' }]}>{right}</View>
     </View>
   );
 }
@@ -86,8 +93,10 @@ export const s = StyleSheet.create({
   chip: { borderWidth: 1.5, borderRadius: 999, paddingHorizontal: 10, paddingVertical: 4, alignSelf: 'flex-start' },
   chipText: { fontSize: 12, fontWeight: '800', letterSpacing: 0.5, textTransform: 'uppercase' },
   header: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: 12, paddingVertical: 8 },
-  back: { width: 44, height: 44, borderRadius: 22, backgroundColor: C.panel, alignItems: 'center', justifyContent: 'center', borderWidth: 1, borderColor: C.panelBorder },
-  backText: { color: C.white, fontSize: 30, fontWeight: '700', marginTop: -4 },
+  headerSide: { width: 96 },
+  back: { flexDirection: 'row', alignItems: 'center', alignSelf: 'flex-start', height: 44, paddingLeft: 10, paddingRight: 14, borderRadius: 22, backgroundColor: C.panel, borderWidth: 1.5, borderColor: C.panelBorder },
+  backArrow: { color: C.white, fontSize: 28, fontWeight: '700', marginTop: -4, marginRight: 4 },
+  backText: { color: C.white, fontSize: 13, fontWeight: '900', letterSpacing: 1 },
   headerTitle: { color: C.white, fontSize: font.h2, fontWeight: '900', letterSpacing: 1.5, textTransform: 'uppercase', flex: 1, textAlign: 'center' },
   stat: { alignItems: 'center', flex: 1 },
   statValue: { fontSize: 22, fontWeight: '900' },
