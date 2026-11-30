@@ -1,0 +1,113 @@
+{
+  "levels": [
+    {
+      "level": 1,
+      "minPoints": 0,
+      "title": "Rookie Explorer"
+    },
+    {
+      "level": 2,
+      "minPoints": 10,
+      "title": "Elemental Apprentice"
+    },
+    {
+      "level": 3,
+      "minPoints": 25,
+      "title": "Aura Explorer"
+    },
+    {
+      "level": 4,
+      "minPoints": 50,
+      "title": "Aura Warrior"
+    },
+    {
+      "level": 5,
+      "minPoints": 100,
+      "title": "Aura Hero"
+    },
+    {
+      "level": 6,
+      "minPoints": 175,
+      "title": "Elite Guardian"
+    },
+    {
+      "level": 7,
+      "minPoints": 275,
+      "title": "Crystal Knight"
+    },
+    {
+      "level": 8,
+      "minPoints": 400,
+      "title": "Forest Guardian"
+    },
+    {
+      "level": 9,
+      "minPoints": 550,
+      "title": "Legendary Champion"
+    },
+    {
+      "level": 10,
+      "minPoints": 750,
+      "title": "Aura Master"
+    },
+    {
+      "level": 11,
+      "minPoints": 1000,
+      "title": "Mythic Warrior"
+    },
+    {
+      "level": 12,
+      "minPoints": 1275,
+      "title": "Mythic Warrior"
+    },
+    {
+      "level": 13,
+      "minPoints": 1575,
+      "title": "Mythic Warrior"
+    },
+    {
+      "level": 14,
+      "minPoints": 1900,
+      "title": "Mythic Warrior"
+    },
+    {
+      "level": 15,
+      "minPoints": 2250,
+      "title": "Mythic Warrior"
+    },
+    {
+      "level": 16,
+      "minPoints": 2650,
+      "title": "Legendary Aura"
+    },
+    {
+      "level": 17,
+      "minPoints": 3100,
+      "title": "Legendary Aura"
+    },
+    {
+      "level": 18,
+      "minPoints": 3600,
+      "title": "Legendary Aura"
+    },
+    {
+      "level": 19,
+      "minPoints": 4150,
+      "title": "Legendary Aura"
+    },
+    {
+      "level": 20,
+      "minPoints": 4750,
+      "title": "Legendary Aura"
+    },
+    {
+      "level": 21,
+      "minPoints": 5400,
+      "title": "Aura Legend"
+    }
+  ],
+  "beyondMax": {
+    "pointsPerLevel": 700,
+    "title": "Aura Legend"
+  }
+}

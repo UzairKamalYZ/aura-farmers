@@ -1,0 +1,10 @@
+react
+react-native
+expo-status-bar
+expo-haptics
+expo-keep-awake
+expo-audio
+expo-sqlite
+react-native-svg
+react-native-safe-area-context
+expo-speech

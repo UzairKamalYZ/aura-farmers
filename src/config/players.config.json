@@ -1,0 +1,22 @@
+{
+  "players": [
+    {
+      "id": "hamdan",
+      "name": "Hamdan",
+      "characterFamily": "lightning-warrior",
+      "themeColor": "#1769AA",
+      "skinTone": "#C68B59",
+      "hairColor": "#2B1B12",
+      "active": true
+    },
+    {
+      "id": "muhammad",
+      "name": "Muhammad",
+      "characterFamily": "fire-warrior",
+      "themeColor": "#D95D39",
+      "skinTone": "#B97A4E",
+      "hairColor": "#1E140E",
+      "active": true
+    }
+  ]
+}

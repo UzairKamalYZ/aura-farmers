@@ -1,0 +1,30 @@
+{
+ "palette": {
+  "navy": "#101B32",
+  "midnight": "#172640",
+  "electric": "#1769AA",
+  "purple": "#6438A5",
+  "emerald": "#16A085",
+  "gold": "#D9A441",
+  "fire": "#D95D39",
+  "white": "#F5F7FA",
+  "text": "#F5F7FA",
+  "muted": "#9FB0CC",
+  "success": "#2ECC71",
+  "error": "#E06B5A",
+  "panel": "#1B2B4A",
+  "panelBorder": "#2C4270",
+  "locked": "#3A4560"
+ },
+ "difficultyColors": {
+  "easy": "#16A085",
+  "medium": "#D9A441",
+  "hard": "#D95D39"
+ },
+ "leaderboardMessages": {
+  "leader": "{name} is becoming an Aura Legend!",
+  "other": "{name} is powering up!",
+  "tie": "Both warriors are getting stronger!",
+  "start": "What an amazing learning adventure!"
+ }
+}

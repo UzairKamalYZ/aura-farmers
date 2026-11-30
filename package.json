@@ -1,0 +1,13 @@
+{
+  "name": "aura-farmers",
+  "version": "1.0.0",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "test": "node --test --no-warnings tests/*.test.mjs",
+    "validate": "node --no-warnings scripts/validate-content.mjs"
+  }
+}

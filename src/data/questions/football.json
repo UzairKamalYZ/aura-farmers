@@ -1,0 +1,896 @@
+{
+ "category": "football",
+ "questions": [
+  {
+   "id": "football_001",
+   "category": "football",
+   "subcategory": "world_cup",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Which country won the 2022 FIFA World Cup?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "France",
+    "Argentina",
+    "Brazil",
+    "Germany"
+   ],
+   "correctAnswer": "Argentina",
+   "explanation": "Argentina won the 2022 World Cup in Qatar, beating France on penalties in an exciting final.",
+   "hint": "The winning team is from South America.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "world_cup"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_002",
+   "category": "football",
+   "subcategory": "rules",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "How many players does each team have on the pitch at the start of a match?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "correctAnswer": "11",
+   "explanation": "Each team starts with 11 players: 10 outfield players and 1 goalkeeper.",
+   "hint": "Count the goalkeeper too!",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "rules"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_003",
+   "category": "football",
+   "subcategory": "rules",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "How long is a normal professional football match, not counting extra time?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "60 minutes",
+    "80 minutes",
+    "90 minutes",
+    "120 minutes"
+   ],
+   "correctAnswer": "90 minutes",
+   "explanation": "A match has two halves of 45 minutes each, so 90 minutes in total.",
+   "hint": "Two halves of 45 minutes.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "rules"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_004",
+   "category": "football",
+   "subcategory": "rules",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Which player may touch the ball with their hands inside their own penalty area?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "The goalkeeper",
+    "The captain",
+    "The striker",
+    "The defender"
+   ],
+   "correctAnswer": "The goalkeeper",
+   "explanation": "Only the goalkeeper may handle the ball, and only inside their own penalty area.",
+   "hint": "This player wears different coloured gloves and shirt.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "rules"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_005",
+   "category": "football",
+   "subcategory": "rules",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What colour card does a referee show to send a player off?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Yellow",
+    "Red",
+    "Green",
+    "Blue"
+   ],
+   "correctAnswer": "Red",
+   "explanation": "A red card means the player must leave the pitch. A yellow card is a warning.",
+   "hint": "It is the colour of a stop sign.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "rules"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_006",
+   "category": "football",
+   "subcategory": "players",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Lionel Messi plays for which national team?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Spain",
+    "Portugal",
+    "Argentina",
+    "Brazil"
+   ],
+   "correctAnswer": "Argentina",
+   "explanation": "Lionel Messi was born in Rosario, Argentina, and captained Argentina to the 2022 World Cup title.",
+   "hint": "Same country that won the 2022 World Cup.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "players"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_007",
+   "category": "football",
+   "subcategory": "players",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Cristiano Ronaldo plays for which national team?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Portugal",
+    "Spain",
+    "Brazil",
+    "Italy"
+   ],
+   "correctAnswer": "Portugal",
+   "explanation": "Cristiano Ronaldo was born on the Portuguese island of Madeira and is Portugal's record goal scorer.",
+   "hint": "A country next to Spain.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "players"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_008",
+   "category": "football",
+   "subcategory": "world_cup",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "How often is the men's FIFA World Cup usually held?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Every year",
+    "Every 2 years",
+    "Every 4 years",
+    "Every 5 years"
+   ],
+   "correctAnswer": "Every 4 years",
+   "explanation": "The World Cup is held every four years, for example 2014, 2018 and 2022.",
+   "hint": "Same as the Summer Olympics.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "world_cup"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_009",
+   "category": "football",
+   "subcategory": "rules",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What do we call a match that ends with the same score for both teams?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "A draw",
+    "A penalty",
+    "An offside",
+    "A corner"
+   ],
+   "correctAnswer": "A draw",
+   "explanation": "When both teams score the same number of goals, the match is a draw (also called a tie).",
+   "hint": "Nobody wins and nobody loses.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "rules"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_010",
+   "category": "football",
+   "subcategory": "national_teams",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Which national team is nicknamed \"Les Bleus\" (The Blues)?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Italy",
+    "France",
+    "Belgium",
+    "Netherlands"
+   ],
+   "correctAnswer": "France",
+   "explanation": "France's team is called Les Bleus because of their blue shirts.",
+   "hint": "\"Les Bleus\" is French.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "national_teams"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_011",
+   "category": "football",
+   "subcategory": "national_teams",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What is the nickname of Belgium's national football team?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "The Red Devils",
+    "Oranje",
+    "The Azzurri",
+    "The Three Lions"
+   ],
+   "correctAnswer": "The Red Devils",
+   "explanation": "Belgium's team is known as the Red Devils (Rode Duivels / Diables Rouges).",
+   "hint": "Their shirts are red.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "national_teams"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_012",
+   "category": "football",
+   "subcategory": "world_cup",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Which country has won the most men's FIFA World Cups?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Germany",
+    "Italy",
+    "Brazil",
+    "Argentina"
+   ],
+   "correctAnswer": "Brazil",
+   "explanation": "Brazil has won the World Cup five times: 1958, 1962, 1970, 1994 and 2002.",
+   "hint": "Famous for yellow shirts and samba football.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "world_cup"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_013",
+   "category": "football",
+   "subcategory": "world_cup",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "In which country was the 2022 FIFA World Cup played?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Qatar",
+    "Russia",
+    "Brazil",
+    "United States"
+   ],
+   "correctAnswer": "Qatar",
+   "explanation": "The 2022 World Cup was held in Qatar, the first World Cup in the Middle East.",
+   "hint": "A country in the Middle East.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "world_cup"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_014",
+   "category": "football",
+   "subcategory": "clubs",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "In which country do FC Barcelona and Real Madrid play?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Spain",
+    "Italy",
+    "Portugal",
+    "France"
+   ],
+   "correctAnswer": "Spain",
+   "explanation": "Both clubs play in Spain's top league, La Liga. Their matches are called \"El Clásico\".",
+   "hint": "Think of the league called La Liga.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "clubs"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_015",
+   "category": "football",
+   "subcategory": "clubs",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Bayern Munich is a football club from which country?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Austria",
+    "Germany",
+    "Switzerland",
+    "Netherlands"
+   ],
+   "correctAnswer": "Germany",
+   "explanation": "Bayern Munich is from Munich in Germany and plays in the Bundesliga.",
+   "hint": "Munich is a big city in this country.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "clubs"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_016",
+   "category": "football",
+   "subcategory": "competitions",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which competition is played by the top club teams of Europe?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "UEFA Champions League",
+    "Copa América",
+    "FIFA World Cup",
+    "Africa Cup of Nations"
+   ],
+   "correctAnswer": "UEFA Champions League",
+   "explanation": "The UEFA Champions League is the biggest yearly competition for European clubs.",
+   "hint": "Its famous anthem plays before every match.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "competitions"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_017",
+   "category": "football",
+   "subcategory": "competitions",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "The Copa América is a tournament for national teams from which continent?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Europe",
+    "Africa",
+    "South America",
+    "Asia"
+   ],
+   "correctAnswer": "South America",
+   "explanation": "The Copa América is the oldest international tournament for national teams, played by South American countries (sometimes with guests).",
+   "hint": "\"América\" is in the name.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "competitions"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_018",
+   "category": "football",
+   "subcategory": "players",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Kylian Mbappé plays for which national team?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Belgium",
+    "France",
+    "Spain",
+    "Cameroon"
+   ],
+   "correctAnswer": "France",
+   "explanation": "Kylian Mbappé was born in Paris and won the 2018 World Cup with France.",
+   "hint": "The team called Les Bleus.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "players"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_019",
+   "category": "football",
+   "subcategory": "rules",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "How far is the penalty spot from the goal line?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "9 metres",
+    "11 metres",
+    "16 metres",
+    "20 metres"
+   ],
+   "correctAnswer": "11 metres",
+   "explanation": "The penalty spot is 11 metres (12 yards) from the goal line.",
+   "hint": "A little more than 10 metres.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "rules"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_020",
+   "category": "football",
+   "subcategory": "stadiums",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Wembley Stadium is in which city?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "London",
+    "Manchester",
+    "Paris",
+    "Madrid"
+   ],
+   "correctAnswer": "London",
+   "explanation": "Wembley is England's national stadium, in London. It has a famous giant arch.",
+   "hint": "The capital of England.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "stadiums"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_021",
+   "category": "football",
+   "subcategory": "national_teams",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "The Netherlands national team is famous for playing in which colour?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Orange",
+    "Blue",
+    "Red",
+    "Green"
+   ],
+   "correctAnswer": "Orange",
+   "explanation": "The Dutch play in orange, the colour of their royal family, the House of Orange.",
+   "hint": "Like the fruit!",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "national_teams"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_022",
+   "category": "football",
+   "subcategory": "history",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which country hosted AND won the 1998 FIFA World Cup?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "France",
+    "Brazil",
+    "Germany",
+    "Italy"
+   ],
+   "correctAnswer": "France",
+   "explanation": "France hosted the 1998 World Cup and beat Brazil 3-0 in the final to win their first title.",
+   "hint": "Its capital is Paris.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "history"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_023",
+   "category": "football",
+   "subcategory": "world_cup",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which country won the 2014 FIFA World Cup in Brazil?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Argentina",
+    "Germany",
+    "Netherlands",
+    "Spain"
+   ],
+   "correctAnswer": "Germany",
+   "explanation": "Germany beat Argentina 1-0 in the final in Rio de Janeiro after extra time.",
+   "hint": "Their capital is Berlin.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "world_cup"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_024",
+   "category": "football",
+   "subcategory": "competitions",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which country won UEFA Euro 2024?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Spain",
+    "England",
+    "France",
+    "Germany"
+   ],
+   "correctAnswer": "Spain",
+   "explanation": "Spain beat England 2-1 in the final in Berlin to win Euro 2024, their fourth European title.",
+   "hint": "Their club league is La Liga.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "competitions"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_025",
+   "category": "football",
+   "subcategory": "competitions",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "The Bundesliga is the top football league of which country?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Germany",
+    "Belgium",
+    "Spain",
+    "Italy"
+   ],
+   "correctAnswer": "Germany",
+   "explanation": "The Bundesliga is Germany's top league. \"Bundes\" refers to the federal country of Germany.",
+   "hint": "Bayern Munich plays in it.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "competitions"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_026",
+   "category": "football",
+   "subcategory": "rules",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What is awarded when a defender is the last to touch the ball before it goes over their own goal line (not into the goal)?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "A throw-in",
+    "A corner kick",
+    "A goal kick",
+    "A penalty"
+   ],
+   "correctAnswer": "A corner kick",
+   "explanation": "If the defending team last touched the ball over its own goal line, the attackers get a corner kick.",
+   "hint": "The kick is taken from the corner flag.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "rules"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_027",
+   "category": "football",
+   "subcategory": "history",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "In which country was the very first FIFA World Cup held, in 1930?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Uruguay",
+    "Brazil",
+    "Italy",
+    "England"
+   ],
+   "correctAnswer": "Uruguay",
+   "explanation": "The first World Cup was held in Uruguay in 1930, and Uruguay won it.",
+   "hint": "A small South American country next to Argentina.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "history"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_028",
+   "category": "football",
+   "subcategory": "stadiums",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "The Santiago Bernabéu is the home stadium of which club?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "FC Barcelona",
+    "Real Madrid",
+    "Atlético Madrid",
+    "Sevilla"
+   ],
+   "correctAnswer": "Real Madrid",
+   "explanation": "The Santiago Bernabéu in Madrid is named after a former Real Madrid president.",
+   "hint": "A club from Spain's capital wearing white.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "stadiums"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_029",
+   "category": "football",
+   "subcategory": "stadiums",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Which club plays its home matches at the Camp Nou?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "FC Barcelona",
+    "Real Madrid",
+    "Valencia",
+    "Juventus"
+   ],
+   "correctAnswer": "FC Barcelona",
+   "explanation": "Camp Nou in Barcelona is one of the largest stadiums in Europe and home of FC Barcelona.",
+   "hint": "Messi played here for many years.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "stadiums"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_030",
+   "category": "football",
+   "subcategory": "world_cup",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Which country won the 2010 FIFA World Cup in South Africa?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Netherlands",
+    "Spain",
+    "Germany",
+    "Brazil"
+   ],
+   "correctAnswer": "Spain",
+   "explanation": "Spain beat the Netherlands 1-0 in the final to win their first World Cup.",
+   "hint": "The same country that won Euro 2024.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "world_cup"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_031",
+   "category": "football",
+   "subcategory": "players",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Which Belgian midfielder played for Manchester City for many years and is famous for his amazing passes?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Kevin De Bruyne",
+    "Eden Hazard",
+    "Romelu Lukaku",
+    "Thibaut Courtois"
+   ],
+   "correctAnswer": "Kevin De Bruyne",
+   "explanation": "Kevin De Bruyne won many trophies with Manchester City and is one of Belgium's greatest players.",
+   "hint": "His initials are K.D.B.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "players"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_032",
+   "category": "football",
+   "subcategory": "history",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "How many FIFA World Cups did the Brazilian legend Pelé win as a player?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correctAnswer": "3",
+   "explanation": "Pelé won the World Cup in 1958, 1962 and 1970 — the only player to win three.",
+   "hint": "More than two!",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "history"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_033",
+   "category": "football",
+   "subcategory": "world_cup",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Which three countries hosted the 2026 FIFA World Cup?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "USA, Canada and Mexico",
+    "Spain, Portugal and Morocco",
+    "Brazil, Argentina and Chile",
+    "England, Scotland and Wales"
+   ],
+   "correctAnswer": "USA, Canada and Mexico",
+   "explanation": "The 2026 World Cup was shared by the USA, Canada and Mexico and was the first with 48 teams.",
+   "hint": "All three are in North America.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "world_cup"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  }
+ ]
+}

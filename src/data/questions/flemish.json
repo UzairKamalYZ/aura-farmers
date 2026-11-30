@@ -1,0 +1,995 @@
+{
+ "category": "flemish",
+ "questions": [
+  {
+   "id": "flemish_001",
+   "category": "flemish",
+   "subcategory": "animals",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What does the Flemish word \"hond\" mean?",
+   "image": null,
+   "audio": {
+    "text": "hond",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "dog",
+    "cat",
+    "horse",
+    "bird"
+   ],
+   "correctAnswer": "dog",
+   "explanation": "\"hond\" means \"dog\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "animals"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_002",
+   "category": "flemish",
+   "subcategory": "animals",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "How do you say \"cat\" in Flemish?",
+   "image": null,
+   "audio": {
+    "text": "kat",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "kat",
+    "hond",
+    "koe",
+    "vis"
+   ],
+   "correctAnswer": "kat",
+   "explanation": "\"kat\" means \"cat\" in Flemish.",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "animals"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_003",
+   "category": "flemish",
+   "subcategory": "food",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What does the Flemish word \"appel\" mean?",
+   "image": null,
+   "audio": {
+    "text": "appel",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "apple",
+    "pear",
+    "banana",
+    "bread"
+   ],
+   "correctAnswer": "apple",
+   "explanation": "\"appel\" means \"apple\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "food"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_004",
+   "category": "flemish",
+   "subcategory": "food",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What does the Flemish word \"brood\" mean?",
+   "image": null,
+   "audio": {
+    "text": "brood",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "bread",
+    "butter",
+    "cheese",
+    "milk"
+   ],
+   "correctAnswer": "bread",
+   "explanation": "\"brood\" means \"bread\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "food"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_005",
+   "category": "flemish",
+   "subcategory": "colors",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What does the Flemish word \"rood\" mean?",
+   "image": null,
+   "audio": {
+    "text": "rood",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "red",
+    "blue",
+    "green",
+    "yellow"
+   ],
+   "correctAnswer": "red",
+   "explanation": "\"rood\" means \"red\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "colors"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_006",
+   "category": "flemish",
+   "subcategory": "colors",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "How do you say \"blue\" in Flemish?",
+   "image": null,
+   "audio": {
+    "text": "blauw",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "blauw",
+    "geel",
+    "groen",
+    "zwart"
+   ],
+   "correctAnswer": "blauw",
+   "explanation": "\"blauw\" means \"blue\" in Flemish.",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "colors"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_007",
+   "category": "flemish",
+   "subcategory": "numbers",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What does the Flemish word \"twee\" mean?",
+   "image": null,
+   "audio": {
+    "text": "twee",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "two",
+    "three",
+    "ten",
+    "twelve"
+   ],
+   "correctAnswer": "two",
+   "explanation": "\"twee\" means \"two\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "numbers"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_008",
+   "category": "flemish",
+   "subcategory": "numbers",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "How do you say \"three\" in Flemish?",
+   "image": null,
+   "audio": {
+    "text": "drie",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "drie",
+    "vier",
+    "twee",
+    "zes"
+   ],
+   "correctAnswer": "drie",
+   "explanation": "\"drie\" means \"three\" in Flemish.",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "numbers"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_009",
+   "category": "flemish",
+   "subcategory": "family",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What does the Flemish word \"moeder\" mean?",
+   "image": null,
+   "audio": {
+    "text": "moeder",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "mother",
+    "father",
+    "sister",
+    "grandmother"
+   ],
+   "correctAnswer": "mother",
+   "explanation": "\"Moeder\" means mother. Children often say \"mama\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "family"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_010",
+   "category": "flemish",
+   "subcategory": "expressions",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What does the Flemish word \"goedemorgen\" mean?",
+   "image": null,
+   "audio": {
+    "text": "goedemorgen",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "good morning",
+    "good night",
+    "good afternoon",
+    "goodbye"
+   ],
+   "correctAnswer": "good morning",
+   "explanation": "\"goedemorgen\" means \"good morning\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "expressions"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_011",
+   "category": "flemish",
+   "subcategory": "expressions",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What does the Flemish word \"dank je wel\" mean?",
+   "image": null,
+   "audio": {
+    "text": "dank je wel",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "thank you",
+    "please",
+    "sorry",
+    "hello"
+   ],
+   "correctAnswer": "thank you",
+   "explanation": "\"Dank je wel\" means thank you (very much).",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "expressions"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_012",
+   "category": "flemish",
+   "subcategory": "animals",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the Flemish word \"paard\" mean?",
+   "image": null,
+   "audio": {
+    "text": "paard",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "horse",
+    "cow",
+    "sheep",
+    "pig"
+   ],
+   "correctAnswer": "horse",
+   "explanation": "\"paard\" means \"horse\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "animals"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_013",
+   "category": "flemish",
+   "subcategory": "animals",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the Flemish word \"vogel\" mean?",
+   "image": null,
+   "audio": {
+    "text": "vogel",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "bird",
+    "fish",
+    "mouse",
+    "frog"
+   ],
+   "correctAnswer": "bird",
+   "explanation": "\"vogel\" means \"bird\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "animals"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_014",
+   "category": "flemish",
+   "subcategory": "food",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the Flemish word \"kaas\" mean?",
+   "image": null,
+   "audio": {
+    "text": "kaas",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "cheese",
+    "butter",
+    "milk",
+    "egg"
+   ],
+   "correctAnswer": "cheese",
+   "explanation": "\"kaas\" means \"cheese\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "food"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_015",
+   "category": "flemish",
+   "subcategory": "food",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "How do you say \"milk\" in Flemish?",
+   "image": null,
+   "audio": {
+    "text": "melk",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "melk",
+    "kaas",
+    "boter",
+    "ei"
+   ],
+   "correctAnswer": "melk",
+   "explanation": "\"melk\" means \"milk\" in Flemish.",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "food"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_016",
+   "category": "flemish",
+   "subcategory": "colors",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the Flemish word \"geel\" mean?",
+   "image": null,
+   "audio": {
+    "text": "geel",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "yellow",
+    "purple",
+    "orange",
+    "brown"
+   ],
+   "correctAnswer": "yellow",
+   "explanation": "\"geel\" means \"yellow\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "colors"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_017",
+   "category": "flemish",
+   "subcategory": "colors",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the Flemish word \"zwart\" mean?",
+   "image": null,
+   "audio": {
+    "text": "zwart",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "black",
+    "white",
+    "grey",
+    "brown"
+   ],
+   "correctAnswer": "black",
+   "explanation": "\"zwart\" means \"black\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "colors"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_018",
+   "category": "flemish",
+   "subcategory": "numbers",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the Flemish word \"tien\" mean?",
+   "image": null,
+   "audio": {
+    "text": "tien",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "ten",
+    "two",
+    "twenty",
+    "eleven"
+   ],
+   "correctAnswer": "ten",
+   "explanation": "\"tien\" means \"ten\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "numbers"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_019",
+   "category": "flemish",
+   "subcategory": "school",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the Flemish word \"boek\" mean?",
+   "image": null,
+   "audio": {
+    "text": "boek",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "book",
+    "bag",
+    "pen",
+    "desk"
+   ],
+   "correctAnswer": "book",
+   "explanation": "\"boek\" means \"book\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "school"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_020",
+   "category": "flemish",
+   "subcategory": "school",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "How do you say \"pencil\" in Flemish?",
+   "image": null,
+   "audio": {
+    "text": "potlood",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "potlood",
+    "gom",
+    "schrift",
+    "bord"
+   ],
+   "correctAnswer": "potlood",
+   "explanation": "\"Potlood\" means pencil. \"Gom\" is an eraser and \"schrift\" is a notebook.",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "school"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_021",
+   "category": "flemish",
+   "subcategory": "family",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the Flemish word \"broer\" mean?",
+   "image": null,
+   "audio": {
+    "text": "broer",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "brother",
+    "sister",
+    "cousin",
+    "uncle"
+   ],
+   "correctAnswer": "brother",
+   "explanation": "\"broer\" means \"brother\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "family"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_022",
+   "category": "flemish",
+   "subcategory": "family",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "How do you say \"sister\" in Flemish?",
+   "image": null,
+   "audio": {
+    "text": "zus",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "zus",
+    "broer",
+    "oma",
+    "tante"
+   ],
+   "correctAnswer": "zus",
+   "explanation": "\"Zus\" means sister. \"Broer\" is brother, \"oma\" grandma, \"tante\" aunt.",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "family"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_023",
+   "category": "flemish",
+   "subcategory": "expressions",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the Flemish word \"alsjeblieft\" mean?",
+   "image": null,
+   "audio": {
+    "text": "alsjeblieft",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "please",
+    "thank you",
+    "sorry",
+    "goodbye"
+   ],
+   "correctAnswer": "please",
+   "explanation": "\"Alsjeblieft\" means please. It is also said when handing something over (\"here you go\").",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "expressions"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_024",
+   "category": "flemish",
+   "subcategory": "expressions",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the Flemish word \"tot straks\" mean?",
+   "image": null,
+   "audio": {
+    "text": "tot straks",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "see you later",
+    "good night",
+    "welcome",
+    "well done"
+   ],
+   "correctAnswer": "see you later",
+   "explanation": "\"tot straks\" means \"see you later\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "expressions"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_025",
+   "category": "flemish",
+   "subcategory": "sentences",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What does the Flemish word \"Ik heb honger\" mean?",
+   "image": null,
+   "audio": {
+    "text": "Ik heb honger",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "I am hungry",
+    "I am tired",
+    "I am happy",
+    "I am thirsty"
+   ],
+   "correctAnswer": "I am hungry",
+   "explanation": "\"Ik heb honger\" literally means \"I have hunger\" = I am hungry.",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "sentences"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_026",
+   "category": "flemish",
+   "subcategory": "sentences",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What does the Flemish word \"Hoe gaat het?\" mean?",
+   "image": null,
+   "audio": {
+    "text": "Hoe gaat het?",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "How are you?",
+    "What is your name?",
+    "Where do you live?",
+    "How old are you?"
+   ],
+   "correctAnswer": "How are you?",
+   "explanation": "\"Hoe gaat het?\" means \"How are you?\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "sentences"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_027",
+   "category": "flemish",
+   "subcategory": "sentences",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What does the Flemish word \"Ik ben moe\" mean?",
+   "image": null,
+   "audio": {
+    "text": "Ik ben moe",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "I am tired",
+    "I am hungry",
+    "I am cold",
+    "I am late"
+   ],
+   "correctAnswer": "I am tired",
+   "explanation": "\"Ik ben moe\" means \"I am tired\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "sentences"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_028",
+   "category": "flemish",
+   "subcategory": "numbers",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What does the Flemish word \"twintig\" mean?",
+   "image": null,
+   "audio": {
+    "text": "twintig",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "twenty",
+    "twelve",
+    "two",
+    "thirty"
+   ],
+   "correctAnswer": "twenty",
+   "explanation": "\"twintig\" means \"twenty\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "numbers"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_029",
+   "category": "flemish",
+   "subcategory": "food",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What does the Flemish word \"aardbei\" mean?",
+   "image": null,
+   "audio": {
+    "text": "aardbei",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "strawberry",
+    "potato",
+    "carrot",
+    "cherry"
+   ],
+   "correctAnswer": "strawberry",
+   "explanation": "\"aardbei\" means \"strawberry\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "food"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_030",
+   "category": "flemish",
+   "subcategory": "animals",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What does the Flemish word \"konijn\" mean?",
+   "image": null,
+   "audio": {
+    "text": "konijn",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "rabbit",
+    "king",
+    "hedgehog",
+    "squirrel"
+   ],
+   "correctAnswer": "rabbit",
+   "explanation": "\"Konijn\" means rabbit. Careful: \"koning\" means king!",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "animals"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_031",
+   "category": "flemish",
+   "subcategory": "school",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What does the Flemish word \"juf\" mean?",
+   "image": null,
+   "audio": {
+    "text": "juf",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "teacher",
+    "classroom",
+    "homework",
+    "playground"
+   ],
+   "correctAnswer": "teacher",
+   "explanation": "Children call a female teacher \"juf\" and a male teacher \"meester\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "school"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_032",
+   "category": "flemish",
+   "subcategory": "food",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What does the Flemish word \"frieten\" mean?",
+   "image": null,
+   "audio": {
+    "text": "frieten",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "fries",
+    "chocolate",
+    "waffles",
+    "pancakes"
+   ],
+   "correctAnswer": "fries",
+   "explanation": "Belgian \"frieten\" (fries) are world famous, often eaten from a \"frietkot\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "food"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flemish_033",
+   "category": "flemish",
+   "subcategory": "sentences",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What does the Flemish word \"Ik spreek een beetje Nederlands\" mean?",
+   "image": null,
+   "audio": {
+    "text": "Ik spreek een beetje Nederlands",
+    "lang": "nl-BE"
+   },
+   "options": [
+    "I speak a little Dutch",
+    "I speak Dutch very well",
+    "I do not speak Dutch",
+    "I am learning to read"
+   ],
+   "correctAnswer": "I speak a little Dutch",
+   "explanation": "\"Een beetje\" means \"a little\". Flemish is the Dutch spoken in Flanders.",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "sentences"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  }
+ ]
+}

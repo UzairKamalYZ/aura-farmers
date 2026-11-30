@@ -1,0 +1,198 @@
+{
+ "worlds": [
+  {
+   "id": "emerald-valley",
+   "name": "Emerald Valley",
+   "description": "The peaceful green valley where every Aura journey begins.",
+   "unlock": {
+    "minLevel": 1
+   },
+   "scene": "valley",
+   "palette": {
+    "sky": [
+     "#0E3B43",
+     "#2E8B57"
+    ],
+    "glow": "#16A085"
+   },
+   "associatedCharacters": [
+    "earth-defender"
+   ],
+   "rewards": [
+    "Starter banner"
+   ],
+   "specialChallenge": null,
+   "active": true
+  },
+  {
+   "id": "crystal-forest",
+   "name": "Crystal Forest",
+   "description": "A glowing forest where crystals hum with knowledge.",
+   "unlock": {
+    "minLevel": 3
+   },
+   "scene": "crystal-forest",
+   "palette": {
+    "sky": [
+     "#10223F",
+     "#16685E"
+    ],
+    "glow": "#7FFFF0"
+   },
+   "associatedCharacters": [
+    "crystal-knight"
+   ],
+   "rewards": [
+    "Crystal shard trail"
+   ],
+   "specialChallenge": null,
+   "active": true
+  },
+  {
+   "id": "ice-mountains",
+   "name": "Ice Mountains",
+   "description": "Snowy peaks shimmering under the northern lights.",
+   "unlock": {
+    "minLevel": 5
+   },
+   "scene": "ice-mountains",
+   "palette": {
+    "sky": [
+     "#0B2545",
+     "#5D9CC4"
+    ],
+    "glow": "#9BE7FF"
+   },
+   "associatedCharacters": [
+    "ice-guardian"
+   ],
+   "rewards": [
+    "Frost aura effect"
+   ],
+   "specialChallenge": null,
+   "active": true
+  },
+  {
+   "id": "fire-kingdom",
+   "name": "Fire Kingdom",
+   "description": "A volcanic kingdom of lava rivers and fire forges.",
+   "unlock": {
+    "minLevel": 7
+   },
+   "scene": "volcano",
+   "palette": {
+    "sky": [
+     "#2A0C14",
+     "#B23A1E"
+    ],
+    "glow": "#FF7A2F"
+   },
+   "associatedCharacters": [
+    "fire-warrior"
+   ],
+   "rewards": [
+    "Ember cape"
+   ],
+   "specialChallenge": null,
+   "active": true
+  },
+  {
+   "id": "lightning-arena",
+   "name": "Lightning Arena",
+   "description": "A storm arena where champions test their speed.",
+   "unlock": {
+    "minLevel": 9
+   },
+   "scene": "arena",
+   "palette": {
+    "sky": [
+     "#0A1430",
+     "#1769AA"
+    ],
+    "glow": "#FFE45C"
+   },
+   "associatedCharacters": [
+    "lightning-warrior"
+   ],
+   "rewards": [
+    "Thunder banner"
+   ],
+   "specialChallenge": null,
+   "active": true
+  },
+  {
+   "id": "ancient-ruins",
+   "name": "Ancient Ruins",
+   "description": "Mysterious temple ruins full of ancient puzzles.",
+   "unlock": {
+    "minLevel": 11
+   },
+   "scene": "ruins",
+   "palette": {
+    "sky": [
+     "#1F1A2E",
+     "#7A6A45"
+    ],
+    "glow": "#D9A441"
+   },
+   "associatedCharacters": [
+    "dragon-guardian"
+   ],
+   "rewards": [
+    "Ancient relic badge"
+   ],
+   "specialChallenge": null,
+   "active": true
+  },
+  {
+   "id": "shadow-realm",
+   "name": "Shadow Realm",
+   "description": "Floating islands under a friendly silver moon.",
+   "unlock": {
+    "minLevel": 14
+   },
+   "scene": "shadow",
+   "palette": {
+    "sky": [
+     "#120A24",
+     "#4B2A80"
+    ],
+    "glow": "#C3A6FF"
+   },
+   "associatedCharacters": [
+    "shadow-explorer"
+   ],
+   "rewards": [
+    "Moonlight trail"
+   ],
+   "specialChallenge": null,
+   "active": true
+  },
+  {
+   "id": "legendary-kingdom",
+   "name": "Legendary Aura Kingdom",
+   "description": "The shining capital of the Aura world. Only legends reach it!",
+   "unlock": {
+    "minLevel": 18
+   },
+   "scene": "kingdom",
+   "palette": {
+    "sky": [
+     "#1A1440",
+     "#D9A441"
+    ],
+    "glow": "#FFE08A"
+   },
+   "associatedCharacters": [
+    "dragon-guardian",
+    "lightning-warrior",
+    "fire-warrior"
+   ],
+   "rewards": [
+    "Royal Aura crown"
+   ],
+   "specialChallenge": null,
+   "active": true
+  }
+ ]
+}

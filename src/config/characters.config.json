@@ -1,0 +1,1458 @@
+{
+ "evolutionStages": [
+  {
+   "id": "rookie",
+   "name": "Rookie Explorer",
+   "minLevel": 1,
+   "tier": 1,
+   "defaultAccessories": [
+    "headband",
+    "staff",
+    "element-spark"
+   ],
+   "majorMilestone": false
+  },
+  {
+   "id": "apprentice",
+   "name": "Elemental Apprentice",
+   "minLevel": 3,
+   "tier": 2,
+   "defaultAccessories": [
+    "headband",
+    "chest-armor",
+    "staff",
+    "element-spark",
+    "bracers"
+   ],
+   "majorMilestone": true
+  },
+  {
+   "id": "warrior",
+   "name": "Aura Warrior",
+   "minLevel": 5,
+   "tier": 3,
+   "defaultAccessories": [
+    "helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "sword",
+    "bracers",
+    "element-orbs"
+   ],
+   "majorMilestone": true
+  },
+  {
+   "id": "guardian",
+   "name": "Elite Guardian",
+   "minLevel": 8,
+   "tier": 4,
+   "defaultAccessories": [
+    "helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring"
+   ],
+   "majorMilestone": true
+  },
+  {
+   "id": "champion",
+   "name": "Legendary Champion",
+   "minLevel": 11,
+   "tier": 5,
+   "defaultAccessories": [
+    "crest-helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring",
+    "wings"
+   ],
+   "majorMilestone": true
+  },
+  {
+   "id": "mythic",
+   "name": "Mythic Warrior",
+   "minLevel": 16,
+   "tier": 6,
+   "defaultAccessories": [
+    "crest-helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "great-sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring",
+    "wings",
+    "energy-trails"
+   ],
+   "majorMilestone": true
+  },
+  {
+   "id": "legend",
+   "name": "Aura Legend",
+   "minLevel": 21,
+   "tier": 7,
+   "defaultAccessories": [
+    "crown",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "great-sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring",
+    "wings",
+    "energy-trails",
+    "halo"
+   ],
+   "majorMilestone": true
+  }
+ ],
+ "families": [
+  {
+   "id": "fire-warrior",
+   "name": "Fire Warriors",
+   "element": "fire",
+   "emblem": "flame",
+   "description": "Brave warriors who turn knowledge into blazing fire energy.",
+   "colors": {
+    "primary": "#D95D39",
+    "secondary": "#7A1F12",
+    "accent": "#FFB347",
+    "aura": "#FF7A2F"
+   },
+   "active": true
+  },
+  {
+   "id": "ice-guardian",
+   "name": "Ice Guardians",
+   "element": "ice",
+   "emblem": "snowflake",
+   "description": "Calm and wise guardians of the frozen peaks.",
+   "colors": {
+    "primary": "#4FC3F7",
+    "secondary": "#1B4F72",
+    "accent": "#E0F7FF",
+    "aura": "#9BE7FF"
+   },
+   "active": true
+  },
+  {
+   "id": "lightning-warrior",
+   "name": "Lightning Warriors",
+   "element": "lightning",
+   "emblem": "bolt",
+   "description": "Lightning-fast thinkers who crackle with electric aura.",
+   "colors": {
+    "primary": "#1769AA",
+    "secondary": "#0B2D52",
+    "accent": "#FFE45C",
+    "aura": "#5CC8FF"
+   },
+   "active": true
+  },
+  {
+   "id": "earth-defender",
+   "name": "Earth Defenders",
+   "element": "earth",
+   "emblem": "mountain",
+   "description": "Strong defenders powered by the ancient earth.",
+   "colors": {
+    "primary": "#16A085",
+    "secondary": "#0E4D3A",
+    "accent": "#C9A66B",
+    "aura": "#7CE3B0"
+   },
+   "active": true
+  },
+  {
+   "id": "shadow-explorer",
+   "name": "Shadow Explorers",
+   "element": "shadow",
+   "emblem": "moon",
+   "description": "Clever explorers who find secrets in the starry night.",
+   "colors": {
+    "primary": "#6438A5",
+    "secondary": "#241540",
+    "accent": "#C3A6FF",
+    "aura": "#9D7BFF"
+   },
+   "active": true
+  },
+  {
+   "id": "crystal-knight",
+   "name": "Crystal Knights",
+   "element": "crystal",
+   "emblem": "diamond",
+   "description": "Knights whose armor shines brighter with every answer.",
+   "colors": {
+    "primary": "#16C0C0",
+    "secondary": "#0F3F4F",
+    "accent": "#E8FFFF",
+    "aura": "#7FFFF0"
+   },
+   "active": true
+  },
+  {
+   "id": "dragon-guardian",
+   "name": "Dragon Guardians",
+   "element": "dragon",
+   "emblem": "dragon",
+   "description": "Guardians who ride alongside friendly golden dragons.",
+   "colors": {
+    "primary": "#D9A441",
+    "secondary": "#5A3A0E",
+    "accent": "#FFE08A",
+    "aura": "#FFC94D"
+   },
+   "active": true
+  }
+ ],
+ "characters": [
+  {
+   "id": "fire-warrior-rookie",
+   "name": "Ember Scout",
+   "description": "Rookie Explorer of the Fire Warriors.",
+   "family": "fire-warrior",
+   "stage": "rookie",
+   "minLevel": 1,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#FF7A2F",
+   "unlockRequirements": {
+    "minLevel": 1
+   },
+   "accessories": [
+    "headband",
+    "staff",
+    "element-spark"
+   ],
+   "active": true
+  },
+  {
+   "id": "fire-warrior-apprentice",
+   "name": "Flame Apprentice",
+   "description": "Elemental Apprentice of the Fire Warriors.",
+   "family": "fire-warrior",
+   "stage": "apprentice",
+   "minLevel": 3,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#FF7A2F",
+   "unlockRequirements": {
+    "minLevel": 3
+   },
+   "accessories": [
+    "headband",
+    "chest-armor",
+    "staff",
+    "element-spark",
+    "bracers"
+   ],
+   "active": true
+  },
+  {
+   "id": "fire-warrior-warrior",
+   "name": "Blaze Warrior",
+   "description": "Aura Warrior of the Fire Warriors.",
+   "family": "fire-warrior",
+   "stage": "warrior",
+   "minLevel": 5,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#FF7A2F",
+   "unlockRequirements": {
+    "minLevel": 5
+   },
+   "accessories": [
+    "helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "sword",
+    "bracers",
+    "element-orbs"
+   ],
+   "active": true
+  },
+  {
+   "id": "fire-warrior-guardian",
+   "name": "Inferno Guardian",
+   "description": "Elite Guardian of the Fire Warriors.",
+   "family": "fire-warrior",
+   "stage": "guardian",
+   "minLevel": 8,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#FF7A2F",
+   "unlockRequirements": {
+    "minLevel": 8
+   },
+   "accessories": [
+    "helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring"
+   ],
+   "active": true
+  },
+  {
+   "id": "fire-warrior-champion",
+   "name": "Phoenix Champion",
+   "description": "Legendary Champion of the Fire Warriors.",
+   "family": "fire-warrior",
+   "stage": "champion",
+   "minLevel": 11,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#FF7A2F",
+   "unlockRequirements": {
+    "minLevel": 11
+   },
+   "accessories": [
+    "crest-helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring",
+    "wings"
+   ],
+   "active": true
+  },
+  {
+   "id": "fire-warrior-mythic",
+   "name": "Mythic Flamelord",
+   "description": "Mythic Warrior of the Fire Warriors.",
+   "family": "fire-warrior",
+   "stage": "mythic",
+   "minLevel": 16,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#FF7A2F",
+   "unlockRequirements": {
+    "minLevel": 16
+   },
+   "accessories": [
+    "crest-helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "great-sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring",
+    "wings",
+    "energy-trails"
+   ],
+   "active": true
+  },
+  {
+   "id": "fire-warrior-legend",
+   "name": "Legend of the Eternal Flame",
+   "description": "Aura Legend of the Fire Warriors.",
+   "family": "fire-warrior",
+   "stage": "legend",
+   "minLevel": 21,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#FF7A2F",
+   "unlockRequirements": {
+    "minLevel": 21
+   },
+   "accessories": [
+    "crown",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "great-sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring",
+    "wings",
+    "energy-trails",
+    "halo"
+   ],
+   "active": true
+  },
+  {
+   "id": "ice-guardian-rookie",
+   "name": "Frost Scout",
+   "description": "Rookie Explorer of the Ice Guardians.",
+   "family": "ice-guardian",
+   "stage": "rookie",
+   "minLevel": 1,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#9BE7FF",
+   "unlockRequirements": {
+    "minLevel": 1
+   },
+   "accessories": [
+    "headband",
+    "staff",
+    "element-spark"
+   ],
+   "active": true
+  },
+  {
+   "id": "ice-guardian-apprentice",
+   "name": "Frost Apprentice",
+   "description": "Elemental Apprentice of the Ice Guardians.",
+   "family": "ice-guardian",
+   "stage": "apprentice",
+   "minLevel": 3,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#9BE7FF",
+   "unlockRequirements": {
+    "minLevel": 3
+   },
+   "accessories": [
+    "headband",
+    "chest-armor",
+    "staff",
+    "element-spark",
+    "bracers"
+   ],
+   "active": true
+  },
+  {
+   "id": "ice-guardian-warrior",
+   "name": "Glacier Warrior",
+   "description": "Aura Warrior of the Ice Guardians.",
+   "family": "ice-guardian",
+   "stage": "warrior",
+   "minLevel": 5,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#9BE7FF",
+   "unlockRequirements": {
+    "minLevel": 5
+   },
+   "accessories": [
+    "helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "sword",
+    "bracers",
+    "element-orbs"
+   ],
+   "active": true
+  },
+  {
+   "id": "ice-guardian-guardian",
+   "name": "Blizzard Guardian",
+   "description": "Elite Guardian of the Ice Guardians.",
+   "family": "ice-guardian",
+   "stage": "guardian",
+   "minLevel": 8,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#9BE7FF",
+   "unlockRequirements": {
+    "minLevel": 8
+   },
+   "accessories": [
+    "helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring"
+   ],
+   "active": true
+  },
+  {
+   "id": "ice-guardian-champion",
+   "name": "Aurora Champion",
+   "description": "Legendary Champion of the Ice Guardians.",
+   "family": "ice-guardian",
+   "stage": "champion",
+   "minLevel": 11,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#9BE7FF",
+   "unlockRequirements": {
+    "minLevel": 11
+   },
+   "accessories": [
+    "crest-helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring",
+    "wings"
+   ],
+   "active": true
+  },
+  {
+   "id": "ice-guardian-mythic",
+   "name": "Mythic Frostlord",
+   "description": "Mythic Warrior of the Ice Guardians.",
+   "family": "ice-guardian",
+   "stage": "mythic",
+   "minLevel": 16,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#9BE7FF",
+   "unlockRequirements": {
+    "minLevel": 16
+   },
+   "accessories": [
+    "crest-helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "great-sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring",
+    "wings",
+    "energy-trails"
+   ],
+   "active": true
+  },
+  {
+   "id": "ice-guardian-legend",
+   "name": "Legend of the Endless Winter",
+   "description": "Aura Legend of the Ice Guardians.",
+   "family": "ice-guardian",
+   "stage": "legend",
+   "minLevel": 21,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#9BE7FF",
+   "unlockRequirements": {
+    "minLevel": 21
+   },
+   "accessories": [
+    "crown",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "great-sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring",
+    "wings",
+    "energy-trails",
+    "halo"
+   ],
+   "active": true
+  },
+  {
+   "id": "lightning-warrior-rookie",
+   "name": "Spark Scout",
+   "description": "Rookie Explorer of the Lightning Warriors.",
+   "family": "lightning-warrior",
+   "stage": "rookie",
+   "minLevel": 1,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#5CC8FF",
+   "unlockRequirements": {
+    "minLevel": 1
+   },
+   "accessories": [
+    "headband",
+    "staff",
+    "element-spark"
+   ],
+   "active": true
+  },
+  {
+   "id": "lightning-warrior-apprentice",
+   "name": "Volt Apprentice",
+   "description": "Elemental Apprentice of the Lightning Warriors.",
+   "family": "lightning-warrior",
+   "stage": "apprentice",
+   "minLevel": 3,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#5CC8FF",
+   "unlockRequirements": {
+    "minLevel": 3
+   },
+   "accessories": [
+    "headband",
+    "chest-armor",
+    "staff",
+    "element-spark",
+    "bracers"
+   ],
+   "active": true
+  },
+  {
+   "id": "lightning-warrior-warrior",
+   "name": "Thunder Warrior",
+   "description": "Aura Warrior of the Lightning Warriors.",
+   "family": "lightning-warrior",
+   "stage": "warrior",
+   "minLevel": 5,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#5CC8FF",
+   "unlockRequirements": {
+    "minLevel": 5
+   },
+   "accessories": [
+    "helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "sword",
+    "bracers",
+    "element-orbs"
+   ],
+   "active": true
+  },
+  {
+   "id": "lightning-warrior-guardian",
+   "name": "Storm Guardian",
+   "description": "Elite Guardian of the Lightning Warriors.",
+   "family": "lightning-warrior",
+   "stage": "guardian",
+   "minLevel": 8,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#5CC8FF",
+   "unlockRequirements": {
+    "minLevel": 8
+   },
+   "accessories": [
+    "helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring"
+   ],
+   "active": true
+  },
+  {
+   "id": "lightning-warrior-champion",
+   "name": "Tempest Champion",
+   "description": "Legendary Champion of the Lightning Warriors.",
+   "family": "lightning-warrior",
+   "stage": "champion",
+   "minLevel": 11,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#5CC8FF",
+   "unlockRequirements": {
+    "minLevel": 11
+   },
+   "accessories": [
+    "crest-helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring",
+    "wings"
+   ],
+   "active": true
+  },
+  {
+   "id": "lightning-warrior-mythic",
+   "name": "Mythic Stormlord",
+   "description": "Mythic Warrior of the Lightning Warriors.",
+   "family": "lightning-warrior",
+   "stage": "mythic",
+   "minLevel": 16,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#5CC8FF",
+   "unlockRequirements": {
+    "minLevel": 16
+   },
+   "accessories": [
+    "crest-helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "great-sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring",
+    "wings",
+    "energy-trails"
+   ],
+   "active": true
+  },
+  {
+   "id": "lightning-warrior-legend",
+   "name": "Legend of the Thunder Aura",
+   "description": "Aura Legend of the Lightning Warriors.",
+   "family": "lightning-warrior",
+   "stage": "legend",
+   "minLevel": 21,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#5CC8FF",
+   "unlockRequirements": {
+    "minLevel": 21
+   },
+   "accessories": [
+    "crown",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "great-sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring",
+    "wings",
+    "energy-trails",
+    "halo"
+   ],
+   "active": true
+  },
+  {
+   "id": "earth-defender-rookie",
+   "name": "Stone Scout",
+   "description": "Rookie Explorer of the Earth Defenders.",
+   "family": "earth-defender",
+   "stage": "rookie",
+   "minLevel": 1,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#7CE3B0",
+   "unlockRequirements": {
+    "minLevel": 1
+   },
+   "accessories": [
+    "headband",
+    "staff",
+    "element-spark"
+   ],
+   "active": true
+  },
+  {
+   "id": "earth-defender-apprentice",
+   "name": "Rock Apprentice",
+   "description": "Elemental Apprentice of the Earth Defenders.",
+   "family": "earth-defender",
+   "stage": "apprentice",
+   "minLevel": 3,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#7CE3B0",
+   "unlockRequirements": {
+    "minLevel": 3
+   },
+   "accessories": [
+    "headband",
+    "chest-armor",
+    "staff",
+    "element-spark",
+    "bracers"
+   ],
+   "active": true
+  },
+  {
+   "id": "earth-defender-warrior",
+   "name": "Boulder Warrior",
+   "description": "Aura Warrior of the Earth Defenders.",
+   "family": "earth-defender",
+   "stage": "warrior",
+   "minLevel": 5,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#7CE3B0",
+   "unlockRequirements": {
+    "minLevel": 5
+   },
+   "accessories": [
+    "helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "sword",
+    "bracers",
+    "element-orbs"
+   ],
+   "active": true
+  },
+  {
+   "id": "earth-defender-guardian",
+   "name": "Mountain Guardian",
+   "description": "Elite Guardian of the Earth Defenders.",
+   "family": "earth-defender",
+   "stage": "guardian",
+   "minLevel": 8,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#7CE3B0",
+   "unlockRequirements": {
+    "minLevel": 8
+   },
+   "accessories": [
+    "helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring"
+   ],
+   "active": true
+  },
+  {
+   "id": "earth-defender-champion",
+   "name": "Titan Champion",
+   "description": "Legendary Champion of the Earth Defenders.",
+   "family": "earth-defender",
+   "stage": "champion",
+   "minLevel": 11,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#7CE3B0",
+   "unlockRequirements": {
+    "minLevel": 11
+   },
+   "accessories": [
+    "crest-helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring",
+    "wings"
+   ],
+   "active": true
+  },
+  {
+   "id": "earth-defender-mythic",
+   "name": "Mythic Earthshaker",
+   "description": "Mythic Warrior of the Earth Defenders.",
+   "family": "earth-defender",
+   "stage": "mythic",
+   "minLevel": 16,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#7CE3B0",
+   "unlockRequirements": {
+    "minLevel": 16
+   },
+   "accessories": [
+    "crest-helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "great-sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring",
+    "wings",
+    "energy-trails"
+   ],
+   "active": true
+  },
+  {
+   "id": "earth-defender-legend",
+   "name": "Legend of the Living Mountain",
+   "description": "Aura Legend of the Earth Defenders.",
+   "family": "earth-defender",
+   "stage": "legend",
+   "minLevel": 21,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#7CE3B0",
+   "unlockRequirements": {
+    "minLevel": 21
+   },
+   "accessories": [
+    "crown",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "great-sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring",
+    "wings",
+    "energy-trails",
+    "halo"
+   ],
+   "active": true
+  },
+  {
+   "id": "shadow-explorer-rookie",
+   "name": "Dusk Scout",
+   "description": "Rookie Explorer of the Shadow Explorers.",
+   "family": "shadow-explorer",
+   "stage": "rookie",
+   "minLevel": 1,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#9D7BFF",
+   "unlockRequirements": {
+    "minLevel": 1
+   },
+   "accessories": [
+    "headband",
+    "staff",
+    "element-spark"
+   ],
+   "active": true
+  },
+  {
+   "id": "shadow-explorer-apprentice",
+   "name": "Twilight Apprentice",
+   "description": "Elemental Apprentice of the Shadow Explorers.",
+   "family": "shadow-explorer",
+   "stage": "apprentice",
+   "minLevel": 3,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#9D7BFF",
+   "unlockRequirements": {
+    "minLevel": 3
+   },
+   "accessories": [
+    "headband",
+    "chest-armor",
+    "staff",
+    "element-spark",
+    "bracers"
+   ],
+   "active": true
+  },
+  {
+   "id": "shadow-explorer-warrior",
+   "name": "Shade Warrior",
+   "description": "Aura Warrior of the Shadow Explorers.",
+   "family": "shadow-explorer",
+   "stage": "warrior",
+   "minLevel": 5,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#9D7BFF",
+   "unlockRequirements": {
+    "minLevel": 5
+   },
+   "accessories": [
+    "helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "sword",
+    "bracers",
+    "element-orbs"
+   ],
+   "active": true
+  },
+  {
+   "id": "shadow-explorer-guardian",
+   "name": "Nightfall Guardian",
+   "description": "Elite Guardian of the Shadow Explorers.",
+   "family": "shadow-explorer",
+   "stage": "guardian",
+   "minLevel": 8,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#9D7BFF",
+   "unlockRequirements": {
+    "minLevel": 8
+   },
+   "accessories": [
+    "helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring"
+   ],
+   "active": true
+  },
+  {
+   "id": "shadow-explorer-champion",
+   "name": "Eclipse Champion",
+   "description": "Legendary Champion of the Shadow Explorers.",
+   "family": "shadow-explorer",
+   "stage": "champion",
+   "minLevel": 11,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#9D7BFF",
+   "unlockRequirements": {
+    "minLevel": 11
+   },
+   "accessories": [
+    "crest-helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring",
+    "wings"
+   ],
+   "active": true
+  },
+  {
+   "id": "shadow-explorer-mythic",
+   "name": "Mythic Moonwalker",
+   "description": "Mythic Warrior of the Shadow Explorers.",
+   "family": "shadow-explorer",
+   "stage": "mythic",
+   "minLevel": 16,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#9D7BFF",
+   "unlockRequirements": {
+    "minLevel": 16
+   },
+   "accessories": [
+    "crest-helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "great-sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring",
+    "wings",
+    "energy-trails"
+   ],
+   "active": true
+  },
+  {
+   "id": "shadow-explorer-legend",
+   "name": "Legend of the Silver Moon",
+   "description": "Aura Legend of the Shadow Explorers.",
+   "family": "shadow-explorer",
+   "stage": "legend",
+   "minLevel": 21,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#9D7BFF",
+   "unlockRequirements": {
+    "minLevel": 21
+   },
+   "accessories": [
+    "crown",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "great-sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring",
+    "wings",
+    "energy-trails",
+    "halo"
+   ],
+   "active": true
+  },
+  {
+   "id": "crystal-knight-rookie",
+   "name": "Shard Scout",
+   "description": "Rookie Explorer of the Crystal Knights.",
+   "family": "crystal-knight",
+   "stage": "rookie",
+   "minLevel": 1,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#7FFFF0",
+   "unlockRequirements": {
+    "minLevel": 1
+   },
+   "accessories": [
+    "headband",
+    "staff",
+    "element-spark"
+   ],
+   "active": true
+  },
+  {
+   "id": "crystal-knight-apprentice",
+   "name": "Gem Apprentice",
+   "description": "Elemental Apprentice of the Crystal Knights.",
+   "family": "crystal-knight",
+   "stage": "apprentice",
+   "minLevel": 3,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#7FFFF0",
+   "unlockRequirements": {
+    "minLevel": 3
+   },
+   "accessories": [
+    "headband",
+    "chest-armor",
+    "staff",
+    "element-spark",
+    "bracers"
+   ],
+   "active": true
+  },
+  {
+   "id": "crystal-knight-warrior",
+   "name": "Crystal Warrior",
+   "description": "Aura Warrior of the Crystal Knights.",
+   "family": "crystal-knight",
+   "stage": "warrior",
+   "minLevel": 5,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#7FFFF0",
+   "unlockRequirements": {
+    "minLevel": 5
+   },
+   "accessories": [
+    "helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "sword",
+    "bracers",
+    "element-orbs"
+   ],
+   "active": true
+  },
+  {
+   "id": "crystal-knight-guardian",
+   "name": "Prism Guardian",
+   "description": "Elite Guardian of the Crystal Knights.",
+   "family": "crystal-knight",
+   "stage": "guardian",
+   "minLevel": 8,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#7FFFF0",
+   "unlockRequirements": {
+    "minLevel": 8
+   },
+   "accessories": [
+    "helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring"
+   ],
+   "active": true
+  },
+  {
+   "id": "crystal-knight-champion",
+   "name": "Diamond Champion",
+   "description": "Legendary Champion of the Crystal Knights.",
+   "family": "crystal-knight",
+   "stage": "champion",
+   "minLevel": 11,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#7FFFF0",
+   "unlockRequirements": {
+    "minLevel": 11
+   },
+   "accessories": [
+    "crest-helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring",
+    "wings"
+   ],
+   "active": true
+  },
+  {
+   "id": "crystal-knight-mythic",
+   "name": "Mythic Prismlord",
+   "description": "Mythic Warrior of the Crystal Knights.",
+   "family": "crystal-knight",
+   "stage": "mythic",
+   "minLevel": 16,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#7FFFF0",
+   "unlockRequirements": {
+    "minLevel": 16
+   },
+   "accessories": [
+    "crest-helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "great-sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring",
+    "wings",
+    "energy-trails"
+   ],
+   "active": true
+  },
+  {
+   "id": "crystal-knight-legend",
+   "name": "Legend of the Crystal Crown",
+   "description": "Aura Legend of the Crystal Knights.",
+   "family": "crystal-knight",
+   "stage": "legend",
+   "minLevel": 21,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#7FFFF0",
+   "unlockRequirements": {
+    "minLevel": 21
+   },
+   "accessories": [
+    "crown",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "great-sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring",
+    "wings",
+    "energy-trails",
+    "halo"
+   ],
+   "active": true
+  },
+  {
+   "id": "dragon-guardian-rookie",
+   "name": "Hatchling Scout",
+   "description": "Rookie Explorer of the Dragon Guardians.",
+   "family": "dragon-guardian",
+   "stage": "rookie",
+   "minLevel": 1,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#FFC94D",
+   "unlockRequirements": {
+    "minLevel": 1
+   },
+   "accessories": [
+    "headband",
+    "staff",
+    "element-spark"
+   ],
+   "active": true
+  },
+  {
+   "id": "dragon-guardian-apprentice",
+   "name": "Drake Apprentice",
+   "description": "Elemental Apprentice of the Dragon Guardians.",
+   "family": "dragon-guardian",
+   "stage": "apprentice",
+   "minLevel": 3,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#FFC94D",
+   "unlockRequirements": {
+    "minLevel": 3
+   },
+   "accessories": [
+    "headband",
+    "chest-armor",
+    "staff",
+    "element-spark",
+    "bracers"
+   ],
+   "active": true
+  },
+  {
+   "id": "dragon-guardian-warrior",
+   "name": "Wyvern Warrior",
+   "description": "Aura Warrior of the Dragon Guardians.",
+   "family": "dragon-guardian",
+   "stage": "warrior",
+   "minLevel": 5,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#FFC94D",
+   "unlockRequirements": {
+    "minLevel": 5
+   },
+   "accessories": [
+    "helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "sword",
+    "bracers",
+    "element-orbs"
+   ],
+   "active": true
+  },
+  {
+   "id": "dragon-guardian-guardian",
+   "name": "Dragon Guardian",
+   "description": "Elite Guardian of the Dragon Guardians.",
+   "family": "dragon-guardian",
+   "stage": "guardian",
+   "minLevel": 8,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#FFC94D",
+   "unlockRequirements": {
+    "minLevel": 8
+   },
+   "accessories": [
+    "helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring"
+   ],
+   "active": true
+  },
+  {
+   "id": "dragon-guardian-champion",
+   "name": "Elder Dragon Champion",
+   "description": "Legendary Champion of the Dragon Guardians.",
+   "family": "dragon-guardian",
+   "stage": "champion",
+   "minLevel": 11,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#FFC94D",
+   "unlockRequirements": {
+    "minLevel": 11
+   },
+   "accessories": [
+    "crest-helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring",
+    "wings"
+   ],
+   "active": true
+  },
+  {
+   "id": "dragon-guardian-mythic",
+   "name": "Mythic Dragonlord",
+   "description": "Mythic Warrior of the Dragon Guardians.",
+   "family": "dragon-guardian",
+   "stage": "mythic",
+   "minLevel": 16,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#FFC94D",
+   "unlockRequirements": {
+    "minLevel": 16
+   },
+   "accessories": [
+    "crest-helmet",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "great-sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring",
+    "wings",
+    "energy-trails"
+   ],
+   "active": true
+  },
+  {
+   "id": "dragon-guardian-legend",
+   "name": "Legend of the Golden Dragon",
+   "description": "Aura Legend of the Dragon Guardians.",
+   "family": "dragon-guardian",
+   "stage": "legend",
+   "minLevel": 21,
+   "image": "svg:warrior",
+   "animation": "float",
+   "auraColor": "#FFC94D",
+   "unlockRequirements": {
+    "minLevel": 21
+   },
+   "accessories": [
+    "crown",
+    "chest-armor",
+    "shoulder-armor",
+    "cape",
+    "great-sword",
+    "shield",
+    "bracers",
+    "element-orbs",
+    "aura-ring",
+    "wings",
+    "energy-trails",
+    "halo"
+   ],
+   "active": true
+  }
+ ]
+}

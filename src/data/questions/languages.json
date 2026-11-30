@@ -1,0 +1,815 @@
+{
+ "category": "languages",
+ "questions": [
+  {
+   "id": "languages_001",
+   "category": "languages",
+   "subcategory": "countries",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Which language do most people speak in Brazil?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Spanish",
+    "Portuguese",
+    "English",
+    "Italian"
+   ],
+   "correctAnswer": "Portuguese",
+   "explanation": "Brazil was colonised by Portugal, so Portuguese is its main language.",
+   "hint": "Not Spanish!",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "countries"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_002",
+   "category": "languages",
+   "subcategory": "greetings",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "\"Hola\" means \"hello\" in which language?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Italian",
+    "Spanish",
+    "French",
+    "German"
+   ],
+   "correctAnswer": "Spanish",
+   "explanation": "\"¡Hola!\" is how you say hello in Spanish.",
+   "hint": "Spoken in Spain and Mexico.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "greetings"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_003",
+   "category": "languages",
+   "subcategory": "greetings",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "\"Bonjour\" means \"hello\" in which language?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "French",
+    "Spanish",
+    "Dutch",
+    "Portuguese"
+   ],
+   "correctAnswer": "French",
+   "explanation": "\"Bonjour\" literally means \"good day\" in French.",
+   "hint": "Spoken in Paris.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "greetings"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_004",
+   "category": "languages",
+   "subcategory": "countries",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What is the main language of Germany?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Dutch",
+    "German",
+    "English",
+    "Polish"
+   ],
+   "correctAnswer": "German",
+   "explanation": "German is spoken in Germany, Austria, Switzerland, Luxembourg and parts of Belgium.",
+   "hint": "It has the same name as the country.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "countries"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_005",
+   "category": "languages",
+   "subcategory": "vocabulary",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "How do you say \"thank you\" in Spanish?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Gracias",
+    "Merci",
+    "Danke",
+    "Grazie"
+   ],
+   "correctAnswer": "Gracias",
+   "explanation": "\"Gracias\" is Spanish. Merci is French, Danke is German, Grazie is Italian.",
+   "hint": "Spain and Mexico use it.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "vocabulary"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_006",
+   "category": "languages",
+   "subcategory": "countries",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Which language is mainly spoken in Russia?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Polish",
+    "Russian",
+    "Ukrainian",
+    "German"
+   ],
+   "correctAnswer": "Russian",
+   "explanation": "Russian is the most spoken language in Russia.",
+   "hint": "Same name as the country.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "countries"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_007",
+   "category": "languages",
+   "subcategory": "vocabulary",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What does the Spanish word \"adiós\" mean?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Hello",
+    "Goodbye",
+    "Please",
+    "Thank you"
+   ],
+   "correctAnswer": "Goodbye",
+   "explanation": "\"Adiós\" means goodbye in Spanish.",
+   "hint": "You say it when you leave.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "vocabulary"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_008",
+   "category": "languages",
+   "subcategory": "countries",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Which language is spoken by the most people in China?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Japanese",
+    "Mandarin Chinese",
+    "Korean",
+    "Hindi"
+   ],
+   "correctAnswer": "Mandarin Chinese",
+   "explanation": "Mandarin Chinese is the most widely spoken language in China.",
+   "hint": "It is a type of Chinese.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "countries"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_009",
+   "category": "languages",
+   "subcategory": "vocabulary",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "\"Danke\" means \"thank you\" in which language?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "German",
+    "Dutch",
+    "Swedish",
+    "French"
+   ],
+   "correctAnswer": "German",
+   "explanation": "\"Danke\" (or \"Danke schön\") is German for thank you.",
+   "hint": "Spoken in Berlin.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "vocabulary"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_010",
+   "category": "languages",
+   "subcategory": "vocabulary",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "\"Grazie\" means \"thank you\" in which language?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Spanish",
+    "Italian",
+    "Portuguese",
+    "Greek"
+   ],
+   "correctAnswer": "Italian",
+   "explanation": "\"Grazie\" is Italian for thank you.",
+   "hint": "Spoken in Rome.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "vocabulary"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_011",
+   "category": "languages",
+   "subcategory": "countries",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What is the main language of Egypt?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Arabic",
+    "French",
+    "Turkish",
+    "Greek"
+   ],
+   "correctAnswer": "Arabic",
+   "explanation": "Arabic is the official language of Egypt.",
+   "hint": "It is written from right to left.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "countries"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_012",
+   "category": "languages",
+   "subcategory": "countries",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Besides English, which language is an official language of Pakistan?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Hindi",
+    "Urdu",
+    "Persian",
+    "Turkish"
+   ],
+   "correctAnswer": "Urdu",
+   "explanation": "Urdu is the national language of Pakistan; English is also official.",
+   "hint": "It starts with U.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "countries"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_013",
+   "category": "languages",
+   "subcategory": "countries",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which languages are official in Luxembourg?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Luxembourgish, French and German",
+    "French and Dutch",
+    "German and Italian",
+    "Only Luxembourgish"
+   ],
+   "correctAnswer": "Luxembourgish, French and German",
+   "explanation": "Luxembourg has three official languages: Luxembourgish, French and German.",
+   "hint": "There are three.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "countries"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_014",
+   "category": "languages",
+   "subcategory": "vocabulary",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "\"Arigatō\" means \"thank you\" in which language?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Chinese",
+    "Korean",
+    "Japanese",
+    "Thai"
+   ],
+   "correctAnswer": "Japanese",
+   "explanation": "\"Arigatō\" (ありがとう) is Japanese for thank you.",
+   "hint": "Spoken in Tokyo.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "vocabulary"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_015",
+   "category": "languages",
+   "subcategory": "greetings",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "\"Ciao\" is a greeting from which language?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Italian",
+    "Spanish",
+    "French",
+    "Portuguese"
+   ],
+   "correctAnswer": "Italian",
+   "explanation": "\"Ciao\" is Italian and can mean both hello and goodbye.",
+   "hint": "Same language as \"grazie\".",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "greetings"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_016",
+   "category": "languages",
+   "subcategory": "vocabulary",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "\"Shukran\" means \"thank you\" in which language?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Arabic",
+    "Turkish",
+    "Urdu",
+    "Hebrew"
+   ],
+   "correctAnswer": "Arabic",
+   "explanation": "\"Shukran\" (شكرا) means thank you in Arabic.",
+   "hint": "Spoken in Egypt and Morocco.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "vocabulary"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_017",
+   "category": "languages",
+   "subcategory": "greetings",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the Japanese greeting \"Konnichiwa\" mean?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Goodbye",
+    "Thank you",
+    "Hello",
+    "Good night"
+   ],
+   "correctAnswer": "Hello",
+   "explanation": "\"Konnichiwa\" is a friendly daytime hello in Japanese.",
+   "hint": "You say it when you meet someone.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "greetings"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_018",
+   "category": "languages",
+   "subcategory": "countries",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What is the main language spoken in Austria?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "German",
+    "French",
+    "Italian",
+    "Hungarian"
+   ],
+   "correctAnswer": "German",
+   "explanation": "People in Austria speak German, with their own Austrian accent and words.",
+   "hint": "Same as Germany.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "countries"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_019",
+   "category": "languages",
+   "subcategory": "greetings",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "\"Olá\" means \"hello\" in which language?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Spanish",
+    "Portuguese",
+    "Italian",
+    "Romanian"
+   ],
+   "correctAnswer": "Portuguese",
+   "explanation": "\"Olá\" is Portuguese, spoken in Portugal and Brazil. Spanish uses \"hola\".",
+   "hint": "Spoken in Brazil.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "greetings"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_020",
+   "category": "languages",
+   "subcategory": "greetings",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the Arabic greeting \"As-salamu alaykum\" mean?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Good morning",
+    "Peace be upon you",
+    "See you soon",
+    "Welcome home"
+   ],
+   "correctAnswer": "Peace be upon you",
+   "explanation": "\"As-salamu alaykum\" means \"peace be upon you\". The reply is \"Wa alaykum as-salam\".",
+   "hint": "It is about peace.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "greetings"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_021",
+   "category": "languages",
+   "subcategory": "countries",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "In which part of Canada is French the main language?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Quebec",
+    "British Columbia",
+    "Alberta",
+    "Nunavut"
+   ],
+   "correctAnswer": "Quebec",
+   "explanation": "In the province of Quebec, most people speak French.",
+   "hint": "Its biggest city is Montreal.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "countries"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_022",
+   "category": "languages",
+   "subcategory": "greetings",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "The greeting \"Namaste\" is widely used in which country?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "India",
+    "Japan",
+    "Brazil",
+    "Egypt"
+   ],
+   "correctAnswer": "India",
+   "explanation": "\"Namaste\" is a respectful greeting used in India and Nepal, often with palms pressed together.",
+   "hint": "A big country in South Asia.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "greetings"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_023",
+   "category": "languages",
+   "subcategory": "facts",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "In which direction is Arabic written?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Left to right",
+    "Right to left",
+    "Top to bottom only",
+    "Bottom to top"
+   ],
+   "correctAnswer": "Right to left",
+   "explanation": "Arabic (and Urdu) are written from right to left.",
+   "hint": "The opposite of English.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "facts"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_024",
+   "category": "languages",
+   "subcategory": "facts",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Which language has the most native speakers in the world?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "English",
+    "Spanish",
+    "Mandarin Chinese",
+    "Hindi"
+   ],
+   "correctAnswer": "Mandarin Chinese",
+   "explanation": "Mandarin Chinese has the most native speakers. English has the most learners.",
+   "hint": "It is spoken mainly in China.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "facts"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_025",
+   "category": "languages",
+   "subcategory": "facts",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "How many official languages does Switzerland have?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "correctAnswer": "4",
+   "explanation": "Switzerland has four national languages: German, French, Italian and Romansh.",
+   "hint": "More than Belgium.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "facts"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_026",
+   "category": "languages",
+   "subcategory": "facts",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Which alphabet is used to write Russian?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Latin",
+    "Greek",
+    "Cyrillic",
+    "Arabic"
+   ],
+   "correctAnswer": "Cyrillic",
+   "explanation": "Russian uses the Cyrillic alphabet, for example \"Привет\" (privet = hi).",
+   "hint": "It starts with C.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "facts"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_027",
+   "category": "languages",
+   "subcategory": "greetings",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "\"Merhaba\" means \"hello\" in which language?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Turkish",
+    "Greek",
+    "Persian",
+    "Hungarian"
+   ],
+   "correctAnswer": "Turkish",
+   "explanation": "\"Merhaba\" is a common Turkish greeting.",
+   "hint": "Spoken in Istanbul.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "greetings"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_028",
+   "category": "languages",
+   "subcategory": "facts",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What is the name of the Korean alphabet?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Kanji",
+    "Hangul",
+    "Devanagari",
+    "Cyrillic"
+   ],
+   "correctAnswer": "Hangul",
+   "explanation": "Hangul was created in the 1400s by King Sejong to make reading easier.",
+   "hint": "It starts with H.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "facts"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_029",
+   "category": "languages",
+   "subcategory": "greetings",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "\"Jambo\" means \"hello\" in which African language?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Swahili",
+    "Zulu",
+    "Amharic",
+    "Yoruba"
+   ],
+   "correctAnswer": "Swahili",
+   "explanation": "\"Jambo\" is a Swahili greeting, used in Kenya and Tanzania.",
+   "hint": "Spoken in Kenya.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "greetings"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_030",
+   "category": "languages",
+   "subcategory": "facts",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "How many official languages does the United Nations use?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "3",
+    "4",
+    "6",
+    "10"
+   ],
+   "correctAnswer": "6",
+   "explanation": "The UN uses Arabic, Chinese, English, French, Russian and Spanish.",
+   "hint": "Half a dozen.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "facts"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  }
+ ]
+}

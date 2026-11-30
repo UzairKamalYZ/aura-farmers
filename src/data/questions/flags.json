@@ -1,0 +1,1055 @@
+{
+ "category": "flags",
+ "questions": [
+  {
+   "id": "flags_001",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇧🇪"
+   },
+   "audio": null,
+   "options": [
+    "Belgium",
+    "Germany",
+    "Romania",
+    "Chad"
+   ],
+   "correctAnswer": "Belgium",
+   "explanation": "Belgium's flag has three vertical stripes: black, yellow and red.",
+   "hint": "Vertical black, yellow, red.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_002",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇫🇷"
+   },
+   "audio": null,
+   "options": [
+    "France",
+    "Netherlands",
+    "Italy",
+    "Russia"
+   ],
+   "correctAnswer": "France",
+   "explanation": "The French flag, the \"Tricolore\", has vertical blue, white and red stripes.",
+   "hint": "Vertical stripes: blue first.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_003",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇯🇵"
+   },
+   "audio": null,
+   "options": [
+    "Japan",
+    "South Korea",
+    "Bangladesh",
+    "China"
+   ],
+   "correctAnswer": "Japan",
+   "explanation": "Japan's flag is a red circle on white. The circle stands for the sun.",
+   "hint": "The land of the rising sun.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_004",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇧🇷"
+   },
+   "audio": null,
+   "options": [
+    "Brazil",
+    "Portugal",
+    "Argentina",
+    "Colombia"
+   ],
+   "correctAnswer": "Brazil",
+   "explanation": "Brazil's flag is green with a yellow diamond and a blue globe full of stars.",
+   "hint": "Green, yellow and a starry globe.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_005",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇨🇦"
+   },
+   "audio": null,
+   "options": [
+    "Canada",
+    "United States",
+    "Switzerland",
+    "Peru"
+   ],
+   "correctAnswer": "Canada",
+   "explanation": "Canada's flag has a red maple leaf in the middle.",
+   "hint": "Look at the leaf.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_006",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇮🇹"
+   },
+   "audio": null,
+   "options": [
+    "Italy",
+    "Ireland",
+    "Mexico",
+    "Hungary"
+   ],
+   "correctAnswer": "Italy",
+   "explanation": "Italy's flag has vertical green, white and red stripes.",
+   "hint": "Green, white, red — like a pizza margherita!",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_007",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇩🇪"
+   },
+   "audio": null,
+   "options": [
+    "Germany",
+    "Belgium",
+    "Spain",
+    "Austria"
+   ],
+   "correctAnswer": "Germany",
+   "explanation": "Germany's flag has horizontal black, red and gold stripes.",
+   "hint": "Horizontal black, red, gold.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_008",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇬🇧"
+   },
+   "audio": null,
+   "options": [
+    "United Kingdom",
+    "Australia",
+    "United States",
+    "Norway"
+   ],
+   "correctAnswer": "United Kingdom",
+   "explanation": "The flag of the United Kingdom is called the Union Jack. It combines crosses of England, Scotland and Ireland.",
+   "hint": "It is called the Union Jack.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_009",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇺🇸"
+   },
+   "audio": null,
+   "options": [
+    "United States",
+    "Liberia",
+    "Malaysia",
+    "United Kingdom"
+   ],
+   "correctAnswer": "United States",
+   "explanation": "The US flag has 50 stars (one for each state) and 13 stripes.",
+   "hint": "Stars and stripes.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_010",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇵🇰"
+   },
+   "audio": null,
+   "options": [
+    "Pakistan",
+    "Turkey",
+    "Algeria",
+    "Saudi Arabia"
+   ],
+   "correctAnswer": "Pakistan",
+   "explanation": "Pakistan's flag is green with a white crescent moon and star, and a white stripe on the left.",
+   "hint": "Green with a crescent and a star.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_011",
+   "category": "flags",
+   "subcategory": "symbols",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What symbol is in the middle of Canada's flag?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "A maple leaf",
+    "A star",
+    "A bear",
+    "A sun"
+   ],
+   "correctAnswer": "A maple leaf",
+   "explanation": "The red maple leaf is a famous symbol of Canada.",
+   "hint": "It comes from a tree.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "symbols"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_012",
+   "category": "flags",
+   "subcategory": "colors",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Which colours are on the flag of Belgium?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Black, yellow and red",
+    "Red, white and blue",
+    "Green, white and red",
+    "Blue and yellow"
+   ],
+   "correctAnswer": "Black, yellow and red",
+   "explanation": "Belgium's flag has three vertical stripes: black, yellow and red.",
+   "hint": "Three vertical stripes, starting with black.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "colors"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_013",
+   "category": "flags",
+   "subcategory": "symbols",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Which country's flag is a red circle on a white background?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "China",
+    "Japan",
+    "Canada",
+    "Switzerland"
+   ],
+   "correctAnswer": "Japan",
+   "explanation": "The red circle on Japan's flag represents the sun.",
+   "hint": "The land of the rising sun.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "symbols"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_014",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇱🇺"
+   },
+   "audio": null,
+   "options": [
+    "Luxembourg",
+    "Netherlands",
+    "France",
+    "Russia"
+   ],
+   "correctAnswer": "Luxembourg",
+   "explanation": "Luxembourg's flag has red, white and light blue horizontal stripes. The Dutch flag is similar but with darker blue.",
+   "hint": "Its blue stripe is light blue.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_015",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇳🇱"
+   },
+   "audio": null,
+   "options": [
+    "Netherlands",
+    "Luxembourg",
+    "France",
+    "Croatia"
+   ],
+   "correctAnswer": "Netherlands",
+   "explanation": "The Dutch flag has red, white and dark blue horizontal stripes.",
+   "hint": "Horizontal red, white, dark blue.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_016",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇪🇸"
+   },
+   "audio": null,
+   "options": [
+    "Spain",
+    "Portugal",
+    "Colombia",
+    "Germany"
+   ],
+   "correctAnswer": "Spain",
+   "explanation": "Spain's flag is red and yellow, with a coat of arms on the yellow stripe.",
+   "hint": "Red-yellow-red.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_017",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇵🇹"
+   },
+   "audio": null,
+   "options": [
+    "Portugal",
+    "Spain",
+    "Brazil",
+    "Morocco"
+   ],
+   "correctAnswer": "Portugal",
+   "explanation": "Portugal's flag is green and red with a golden armillary sphere (an old navigation instrument).",
+   "hint": "Green and red.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_018",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇦🇷"
+   },
+   "audio": null,
+   "options": [
+    "Argentina",
+    "Uruguay",
+    "Greece",
+    "Honduras"
+   ],
+   "correctAnswer": "Argentina",
+   "explanation": "Argentina's flag has light blue and white stripes with a golden \"Sun of May\" in the centre.",
+   "hint": "Light blue, white and a sun.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_019",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇨🇭"
+   },
+   "audio": null,
+   "options": [
+    "Switzerland",
+    "Denmark",
+    "Austria",
+    "Georgia"
+   ],
+   "correctAnswer": "Switzerland",
+   "explanation": "Switzerland's flag is a white cross on red. It is one of only two square national flags.",
+   "hint": "A white plus sign on red.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_020",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇹🇷"
+   },
+   "audio": null,
+   "options": [
+    "Turkey",
+    "Tunisia",
+    "Pakistan",
+    "Morocco"
+   ],
+   "correctAnswer": "Turkey",
+   "explanation": "Turkey's flag is red with a white crescent and star.",
+   "hint": "Red with a white crescent.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_021",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇰🇷"
+   },
+   "audio": null,
+   "options": [
+    "South Korea",
+    "Japan",
+    "China",
+    "Taiwan"
+   ],
+   "correctAnswer": "South Korea",
+   "explanation": "South Korea's flag shows a red and blue circle (taeguk) with four black symbols around it.",
+   "hint": "A red and blue circle.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_022",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇲🇦"
+   },
+   "audio": null,
+   "options": [
+    "Morocco",
+    "Vietnam",
+    "China",
+    "Turkey"
+   ],
+   "correctAnswer": "Morocco",
+   "explanation": "Morocco's flag is red with a green five-pointed star.",
+   "hint": "Red with a green star.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_023",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇸🇪"
+   },
+   "audio": null,
+   "options": [
+    "Sweden",
+    "Norway",
+    "Finland",
+    "Denmark"
+   ],
+   "correctAnswer": "Sweden",
+   "explanation": "Sweden's flag is blue with a yellow cross.",
+   "hint": "Blue with a yellow cross.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_024",
+   "category": "flags",
+   "subcategory": "symbols",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "How many stars are on the flag of the United States?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "13",
+    "48",
+    "50",
+    "52"
+   ],
+   "correctAnswer": "50",
+   "explanation": "There is one star for each of the 50 US states. The 13 stripes stand for the first 13 colonies.",
+   "hint": "One for each state.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "symbols"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_025",
+   "category": "flags",
+   "subcategory": "symbols",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which friendly creature appears on the flag of Wales?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "A lion",
+    "An eagle",
+    "A dragon",
+    "A horse"
+   ],
+   "correctAnswer": "A dragon",
+   "explanation": "The Welsh flag shows a red dragon (Y Ddraig Goch) on green and white.",
+   "hint": "It breathes fire in stories!",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "symbols"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_026",
+   "category": "flags",
+   "subcategory": "symbols",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which symbols are on the flag of Pakistan?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "A crescent moon and a star",
+    "A maple leaf",
+    "A sun and a lion",
+    "A wheel"
+   ],
+   "correctAnswer": "A crescent moon and a star",
+   "explanation": "Pakistan's green flag has a white crescent moon and star; the white stripe represents minorities.",
+   "hint": "Look at the night sky.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "symbols"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_027",
+   "category": "flags",
+   "subcategory": "colors",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which colour is NOT on the flag of Germany?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Black",
+    "Red",
+    "Gold",
+    "Blue"
+   ],
+   "correctAnswer": "Blue",
+   "explanation": "Germany's flag is black, red and gold — no blue.",
+   "hint": "The three colours are black, red and gold.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "colors"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_028",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇮🇪"
+   },
+   "audio": null,
+   "options": [
+    "Ireland",
+    "Italy",
+    "Ivory Coast",
+    "India"
+   ],
+   "correctAnswer": "Ireland",
+   "explanation": "Ireland's flag is green, white and orange. Ivory Coast's flag uses the same colours in the opposite order.",
+   "hint": "Green comes first, next to the flagpole.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_029",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇳🇬"
+   },
+   "audio": null,
+   "options": [
+    "Nigeria",
+    "Ireland",
+    "Pakistan",
+    "Brazil"
+   ],
+   "correctAnswer": "Nigeria",
+   "explanation": "Nigeria's flag has green, white, green vertical stripes.",
+   "hint": "Green-white-green.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_030",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇬🇷"
+   },
+   "audio": null,
+   "options": [
+    "Greece",
+    "Argentina",
+    "Israel",
+    "Finland"
+   ],
+   "correctAnswer": "Greece",
+   "explanation": "Greece's flag has nine blue and white stripes and a white cross.",
+   "hint": "Nine blue and white stripes.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_031",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇳🇴"
+   },
+   "audio": null,
+   "options": [
+    "Norway",
+    "Denmark",
+    "Iceland",
+    "Finland"
+   ],
+   "correctAnswer": "Norway",
+   "explanation": "Norway's flag is red with a blue cross outlined in white.",
+   "hint": "Red with a blue-and-white cross.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_032",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇦🇺"
+   },
+   "audio": null,
+   "options": [
+    "Australia",
+    "New Zealand",
+    "United Kingdom",
+    "Fiji"
+   ],
+   "correctAnswer": "Australia",
+   "explanation": "Australia's flag has the Union Jack, a big seven-pointed star and the Southern Cross. New Zealand's flag has red stars instead of white.",
+   "hint": "Its stars are white.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_033",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇮🇳"
+   },
+   "audio": null,
+   "options": [
+    "India",
+    "Niger",
+    "Ireland",
+    "Ivory Coast"
+   ],
+   "correctAnswer": "India",
+   "explanation": "India's flag is saffron, white and green with a blue wheel called the Ashoka Chakra.",
+   "hint": "Look for the blue wheel.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_034",
+   "category": "flags",
+   "subcategory": "symbols",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What is in the middle of India's flag?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "A blue wheel",
+    "A green star",
+    "A red sun",
+    "A white moon"
+   ],
+   "correctAnswer": "A blue wheel",
+   "explanation": "The blue wheel is the Ashoka Chakra. It has 24 spokes.",
+   "hint": "It has 24 spokes.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "symbols"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_035",
+   "category": "flags",
+   "subcategory": "similar",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Indonesia's flag (red above white) looks almost the same as which other country's flag?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Poland",
+    "Monaco",
+    "Japan",
+    "Austria"
+   ],
+   "correctAnswer": "Monaco",
+   "explanation": "Monaco and Indonesia both have red above white. Poland is the opposite: white above red!",
+   "hint": "A tiny country on the French coast.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "similar"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_036",
+   "category": "flags",
+   "subcategory": "similar",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Romania's flag looks almost identical to which country's flag?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Chad",
+    "Belgium",
+    "France",
+    "Moldova"
+   ],
+   "correctAnswer": "Chad",
+   "explanation": "Romania and Chad both have blue, yellow and red vertical stripes — only the shade of blue is slightly different.",
+   "hint": "An African country.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "similar"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  }
+ ]
+}

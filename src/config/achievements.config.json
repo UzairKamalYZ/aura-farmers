@@ -1,0 +1,251 @@
+{
+ "achievements": [
+  {
+   "id": "first-harvest",
+   "name": "First Harvest",
+   "description": "Answer your first question correctly.",
+   "icon": "🌱",
+   "condition": {
+    "type": "totalCorrect",
+    "value": 1
+   },
+   "reward": {
+    "auraPoints": 1
+   },
+   "active": true
+  },
+  {
+   "id": "curious-mind",
+   "name": "Curious Mind",
+   "description": "Complete all daily questions in one day.",
+   "icon": "🧠",
+   "condition": {
+    "type": "dailyCompleted",
+    "value": 1
+   },
+   "reward": {
+    "auraPoints": 2
+   },
+   "active": true
+  },
+  {
+   "id": "perfect-farmer",
+   "name": "Perfect Farmer",
+   "description": "Score a perfect daily quest.",
+   "icon": "💯",
+   "condition": {
+    "type": "perfectDays",
+    "value": 1
+   },
+   "reward": {
+    "auraPoints": 5
+   },
+   "active": true
+  },
+  {
+   "id": "football-champion",
+   "name": "Football Champion",
+   "description": "Answer 25 football questions correctly.",
+   "icon": "⚽",
+   "condition": {
+    "type": "categoryCorrect",
+    "category": "football",
+    "value": 25
+   },
+   "reward": {
+    "auraPoints": 3
+   },
+   "active": true
+  },
+  {
+   "id": "geography-explorer",
+   "name": "Geography Explorer",
+   "description": "Answer 10 country questions correctly.",
+   "icon": "🧭",
+   "condition": {
+    "type": "categoryCorrect",
+    "category": "countries",
+    "value": 10
+   },
+   "reward": {
+    "auraPoints": 2
+   },
+   "active": true
+  },
+  {
+   "id": "flag-detective",
+   "name": "Flag Detective",
+   "description": "Identify 20 flags correctly.",
+   "icon": "🚩",
+   "condition": {
+    "type": "categoryCorrect",
+    "category": "flags",
+    "value": 20
+   },
+   "reward": {
+    "auraPoints": 3
+   },
+   "active": true
+  },
+  {
+   "id": "language-master",
+   "name": "Language Master",
+   "description": "Answer 30 language, Flemish or French questions correctly.",
+   "icon": "🗣️",
+   "condition": {
+    "type": "categoriesCorrect",
+    "categories": [
+     "languages",
+     "flemish",
+     "french"
+    ],
+    "value": 30
+   },
+   "reward": {
+    "auraPoints": 3
+   },
+   "active": true
+  },
+  {
+   "id": "three-day-streak",
+   "name": "Three-Day Streak",
+   "description": "Play on three days in a row.",
+   "icon": "🔥",
+   "condition": {
+    "type": "dayStreak",
+    "value": 3
+   },
+   "reward": {
+    "auraPoints": 2
+   },
+   "active": true
+  },
+  {
+   "id": "week-warrior",
+   "name": "Week Warrior",
+   "description": "Play on seven days in a row.",
+   "icon": "🗓️",
+   "condition": {
+    "type": "dayStreak",
+    "value": 7
+   },
+   "reward": {
+    "auraPoints": 4
+   },
+   "active": true
+  },
+  {
+   "id": "combo-five",
+   "name": "Combo x5",
+   "description": "Answer 5 questions in a row correctly.",
+   "icon": "⚡",
+   "condition": {
+    "type": "answerStreak",
+    "value": 5
+   },
+   "reward": {
+    "auraPoints": 1
+   },
+   "active": true
+  },
+  {
+   "id": "golden-touch",
+   "name": "Golden Touch",
+   "description": "Answer a Golden Question correctly.",
+   "icon": "👑",
+   "condition": {
+    "type": "bonusTypeCorrect",
+    "bonusType": "golden",
+    "value": 1
+   },
+   "reward": {
+    "auraPoints": 2
+   },
+   "active": true
+  },
+  {
+   "id": "bonus-hunter",
+   "name": "Bonus Hunter",
+   "description": "Answer 10 bonus questions correctly.",
+   "icon": "🎯",
+   "condition": {
+    "type": "bonusCorrect",
+    "value": 10
+   },
+   "reward": {
+    "auraPoints": 3
+   },
+   "active": true
+  },
+  {
+   "id": "special-agent",
+   "name": "Special Agent",
+   "description": "Complete 5 Daily Special Challenges.",
+   "icon": "🕵️",
+   "condition": {
+    "type": "specialsCompleted",
+    "value": 5
+   },
+   "reward": {
+    "auraPoints": 3
+   },
+   "active": true
+  },
+  {
+   "id": "aura-hero",
+   "name": "Aura Hero",
+   "description": "Reach Level 5.",
+   "icon": "🛡️",
+   "condition": {
+    "type": "level",
+    "value": 5
+   },
+   "reward": {
+    "auraPoints": 0
+   },
+   "active": true
+  },
+  {
+   "id": "aura-master",
+   "name": "Aura Master",
+   "description": "Reach Level 10.",
+   "icon": "🌟",
+   "condition": {
+    "type": "level",
+    "value": 10
+   },
+   "reward": {
+    "auraPoints": 0
+   },
+   "active": true
+  },
+  {
+   "id": "hundred-club",
+   "name": "Century of Knowledge",
+   "description": "Answer 100 questions correctly.",
+   "icon": "🏅",
+   "condition": {
+    "type": "totalCorrect",
+    "value": 100
+   },
+   "reward": {
+    "auraPoints": 5
+   },
+   "active": true
+  },
+  {
+   "id": "legendary-farmer",
+   "name": "Legendary Farmer",
+   "description": "Unlock the Legendary Aura Kingdom.",
+   "icon": "🏰",
+   "condition": {
+    "type": "worldUnlocked",
+    "world": "legendary-kingdom"
+   },
+   "reward": {
+    "auraPoints": 10
+   },
+   "active": true
+  }
+ ]
+}

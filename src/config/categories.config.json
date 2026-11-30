@@ -1,0 +1,12 @@
+{
+  "categories": [
+    { "id": "football", "name": "Football", "description": "World Cups, legends, clubs, rules and stadiums.", "icon": "⚽", "color": "#16A085", "image": null, "difficulties": ["easy", "medium", "hard"], "enabled": true, "questionSource": "football" },
+    { "id": "countries", "name": "Countries", "description": "Capitals, continents, landmarks and geography.", "icon": "🌍", "color": "#1769AA", "image": null, "difficulties": ["easy", "medium", "hard"], "enabled": true, "questionSource": "countries" },
+    { "id": "flags", "name": "Flags", "description": "Identify flags, colours and symbols.", "icon": "🚩", "color": "#D95D39", "image": null, "difficulties": ["easy", "medium", "hard"], "enabled": true, "questionSource": "flags" },
+    { "id": "languages", "name": "Languages", "description": "Languages of the world and how people say hello.", "icon": "🗣️", "color": "#6438A5", "image": null, "difficulties": ["easy", "medium", "hard"], "enabled": true, "questionSource": "languages" },
+    { "id": "flemish", "name": "Flemish Words", "description": "Everyday Flemish / Dutch vocabulary.", "icon": "🦁", "color": "#D9A441", "image": null, "difficulties": ["easy", "medium", "hard"], "enabled": true, "questionSource": "flemish" },
+    { "id": "french", "name": "French Words", "description": "Everyday French vocabulary.", "icon": "🥖", "color": "#3D7DD8", "image": null, "difficulties": ["easy", "medium", "hard"], "enabled": true, "questionSource": "french" },
+    { "id": "space", "name": "Space", "description": "Planets, stars and astronauts (coming soon).", "icon": "🚀", "color": "#6438A5", "image": null, "difficulties": ["easy", "medium", "hard"], "enabled": false, "questionSource": null },
+    { "id": "mathematics", "name": "Mathematics", "description": "Numbers and puzzles (coming soon).", "icon": "➗", "color": "#16A085", "image": null, "difficulties": ["easy", "medium", "hard"], "enabled": false, "questionSource": null }
+  ]
+}

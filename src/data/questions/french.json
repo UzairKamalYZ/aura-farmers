@@ -1,0 +1,995 @@
+{
+ "category": "french",
+ "questions": [
+  {
+   "id": "french_001",
+   "category": "french",
+   "subcategory": "animals",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What does the French word \"chien\" mean?",
+   "image": null,
+   "audio": {
+    "text": "chien",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "dog",
+    "cat",
+    "horse",
+    "bird"
+   ],
+   "correctAnswer": "dog",
+   "explanation": "\"chien\" means \"dog\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "animals"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_002",
+   "category": "french",
+   "subcategory": "animals",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "How do you say \"cat\" in French?",
+   "image": null,
+   "audio": {
+    "text": "chat",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "chat",
+    "chien",
+    "cheval",
+    "oiseau"
+   ],
+   "correctAnswer": "chat",
+   "explanation": "\"chat\" means \"cat\" in French.",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "animals"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_003",
+   "category": "french",
+   "subcategory": "food",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What does the French word \"pomme\" mean?",
+   "image": null,
+   "audio": {
+    "text": "pomme",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "apple",
+    "pear",
+    "plum",
+    "orange"
+   ],
+   "correctAnswer": "apple",
+   "explanation": "\"Pomme\" means apple. Fun fact: \"pomme de terre\" (apple of the earth) means potato!",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "food"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_004",
+   "category": "french",
+   "subcategory": "food",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What does the French word \"pain\" mean?",
+   "image": null,
+   "audio": {
+    "text": "pain",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "bread",
+    "butter",
+    "cake",
+    "rice"
+   ],
+   "correctAnswer": "bread",
+   "explanation": "\"pain\" means \"bread\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "food"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_005",
+   "category": "french",
+   "subcategory": "colors",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What does the French word \"rouge\" mean?",
+   "image": null,
+   "audio": {
+    "text": "rouge",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "red",
+    "blue",
+    "green",
+    "black"
+   ],
+   "correctAnswer": "red",
+   "explanation": "\"rouge\" means \"red\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "colors"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_006",
+   "category": "french",
+   "subcategory": "colors",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "How do you say \"green\" in French?",
+   "image": null,
+   "audio": {
+    "text": "vert",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "vert",
+    "bleu",
+    "jaune",
+    "noir"
+   ],
+   "correctAnswer": "vert",
+   "explanation": "\"vert\" means \"green\" in French.",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "colors"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_007",
+   "category": "french",
+   "subcategory": "numbers",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What does the French word \"deux\" mean?",
+   "image": null,
+   "audio": {
+    "text": "deux",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "two",
+    "ten",
+    "twelve",
+    "three"
+   ],
+   "correctAnswer": "two",
+   "explanation": "\"deux\" means \"two\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "numbers"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_008",
+   "category": "french",
+   "subcategory": "numbers",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "How do you say \"five\" in French?",
+   "image": null,
+   "audio": {
+    "text": "cinq",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "cinq",
+    "six",
+    "quatre",
+    "sept"
+   ],
+   "correctAnswer": "cinq",
+   "explanation": "\"cinq\" means \"five\" in French.",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "numbers"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_009",
+   "category": "french",
+   "subcategory": "greetings",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What does the French word \"merci\" mean?",
+   "image": null,
+   "audio": {
+    "text": "merci",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "thank you",
+    "please",
+    "hello",
+    "sorry"
+   ],
+   "correctAnswer": "thank you",
+   "explanation": "\"merci\" means \"thank you\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "greetings"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_010",
+   "category": "french",
+   "subcategory": "greetings",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What does the French word \"au revoir\" mean?",
+   "image": null,
+   "audio": {
+    "text": "au revoir",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "goodbye",
+    "good morning",
+    "welcome",
+    "see you"
+   ],
+   "correctAnswer": "goodbye",
+   "explanation": "\"Au revoir\" means goodbye (literally \"until we see again\").",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "greetings"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_011",
+   "category": "french",
+   "subcategory": "family",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What does the French word \"père\" mean?",
+   "image": null,
+   "audio": {
+    "text": "père",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "father",
+    "mother",
+    "brother",
+    "uncle"
+   ],
+   "correctAnswer": "father",
+   "explanation": "\"père\" means \"father\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "family"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_012",
+   "category": "french",
+   "subcategory": "animals",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the French word \"cheval\" mean?",
+   "image": null,
+   "audio": {
+    "text": "cheval",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "horse",
+    "cow",
+    "dog",
+    "goat"
+   ],
+   "correctAnswer": "horse",
+   "explanation": "\"cheval\" means \"horse\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "animals"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_013",
+   "category": "french",
+   "subcategory": "animals",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the French word \"oiseau\" mean?",
+   "image": null,
+   "audio": {
+    "text": "oiseau",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "bird",
+    "fish",
+    "mouse",
+    "snake"
+   ],
+   "correctAnswer": "bird",
+   "explanation": "\"oiseau\" means \"bird\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "animals"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_014",
+   "category": "french",
+   "subcategory": "food",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the French word \"fromage\" mean?",
+   "image": null,
+   "audio": {
+    "text": "fromage",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "cheese",
+    "butter",
+    "milk",
+    "ham"
+   ],
+   "correctAnswer": "cheese",
+   "explanation": "\"fromage\" means \"cheese\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "food"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_015",
+   "category": "french",
+   "subcategory": "food",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "How do you say \"water\" in French?",
+   "image": null,
+   "audio": {
+    "text": "eau",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "eau",
+    "lait",
+    "jus",
+    "pain"
+   ],
+   "correctAnswer": "eau",
+   "explanation": "\"Eau\" means water. \"Lait\" is milk and \"jus\" is juice.",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "food"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_016",
+   "category": "french",
+   "subcategory": "colors",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the French word \"jaune\" mean?",
+   "image": null,
+   "audio": {
+    "text": "jaune",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "yellow",
+    "pink",
+    "orange",
+    "purple"
+   ],
+   "correctAnswer": "yellow",
+   "explanation": "\"jaune\" means \"yellow\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "colors"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_017",
+   "category": "french",
+   "subcategory": "colors",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the French word \"noir\" mean?",
+   "image": null,
+   "audio": {
+    "text": "noir",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "black",
+    "white",
+    "grey",
+    "brown"
+   ],
+   "correctAnswer": "black",
+   "explanation": "\"noir\" means \"black\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "colors"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_018",
+   "category": "french",
+   "subcategory": "numbers",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the French word \"dix\" mean?",
+   "image": null,
+   "audio": {
+    "text": "dix",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "ten",
+    "six",
+    "two",
+    "twenty"
+   ],
+   "correctAnswer": "ten",
+   "explanation": "\"dix\" means \"ten\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "numbers"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_019",
+   "category": "french",
+   "subcategory": "numbers",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "How do you say \"twelve\" in French?",
+   "image": null,
+   "audio": {
+    "text": "douze",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "douze",
+    "deux",
+    "onze",
+    "treize"
+   ],
+   "correctAnswer": "douze",
+   "explanation": "\"Douze\" is twelve. \"Onze\" is eleven and \"treize\" is thirteen.",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "numbers"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_020",
+   "category": "french",
+   "subcategory": "school",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the French word \"livre\" mean?",
+   "image": null,
+   "audio": {
+    "text": "livre",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "book",
+    "pen",
+    "bag",
+    "table"
+   ],
+   "correctAnswer": "book",
+   "explanation": "\"livre\" means \"book\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "school"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_021",
+   "category": "french",
+   "subcategory": "school",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "How do you say \"school\" in French?",
+   "image": null,
+   "audio": {
+    "text": "école",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "école",
+    "classe",
+    "cahier",
+    "crayon"
+   ],
+   "correctAnswer": "école",
+   "explanation": "\"école\" means \"school\" in French.",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "school"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_022",
+   "category": "french",
+   "subcategory": "family",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the French word \"sœur\" mean?",
+   "image": null,
+   "audio": {
+    "text": "sœur",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "sister",
+    "brother",
+    "aunt",
+    "cousin"
+   ],
+   "correctAnswer": "sister",
+   "explanation": "\"sœur\" means \"sister\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "family"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_023",
+   "category": "french",
+   "subcategory": "family",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the French word \"grand-mère\" mean?",
+   "image": null,
+   "audio": {
+    "text": "grand-mère",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "grandmother",
+    "grandfather",
+    "mother",
+    "aunt"
+   ],
+   "correctAnswer": "grandmother",
+   "explanation": "\"grand-mère\" means \"grandmother\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "family"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_024",
+   "category": "french",
+   "subcategory": "greetings",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the French word \"bonne nuit\" mean?",
+   "image": null,
+   "audio": {
+    "text": "bonne nuit",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "good night",
+    "good morning",
+    "good luck",
+    "good day"
+   ],
+   "correctAnswer": "good night",
+   "explanation": "\"bonne nuit\" means \"good night\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "greetings"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_025",
+   "category": "french",
+   "subcategory": "greetings",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the French word \"s'il te plaît\" mean?",
+   "image": null,
+   "audio": {
+    "text": "s'il te plaît",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "please",
+    "thank you",
+    "excuse me",
+    "you're welcome"
+   ],
+   "correctAnswer": "please",
+   "explanation": "\"s'il te plaît\" means \"please\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "greetings"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_026",
+   "category": "french",
+   "subcategory": "sentences",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What does the French word \"J'ai faim\" mean?",
+   "image": null,
+   "audio": {
+    "text": "J'ai faim",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "I am hungry",
+    "I am tired",
+    "I am cold",
+    "I am happy"
+   ],
+   "correctAnswer": "I am hungry",
+   "explanation": "\"J'ai faim\" literally means \"I have hunger\" = I am hungry.",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "sentences"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_027",
+   "category": "french",
+   "subcategory": "sentences",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What does the French word \"Comment ça va ?\" mean?",
+   "image": null,
+   "audio": {
+    "text": "Comment ça va ?",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "How are you?",
+    "What is your name?",
+    "Where are you?",
+    "How old are you?"
+   ],
+   "correctAnswer": "How are you?",
+   "explanation": "\"Comment ça va ?\" means \"How are you?\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "sentences"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_028",
+   "category": "french",
+   "subcategory": "sentences",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What does the French word \"Je m'appelle Léo\" mean?",
+   "image": null,
+   "audio": {
+    "text": "Je m'appelle Léo",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "My name is Léo",
+    "I like Léo",
+    "I am Léo's friend",
+    "Léo is calling me"
+   ],
+   "correctAnswer": "My name is Léo",
+   "explanation": "\"Je m'appelle...\" is how you say \"My name is...\" in French.",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "sentences"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_029",
+   "category": "french",
+   "subcategory": "numbers",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What does the French word \"vingt\" mean?",
+   "image": null,
+   "audio": {
+    "text": "vingt",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "twenty",
+    "twelve",
+    "two",
+    "thirty"
+   ],
+   "correctAnswer": "twenty",
+   "explanation": "\"vingt\" means \"twenty\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "numbers"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_030",
+   "category": "french",
+   "subcategory": "school",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What does the French word \"crayon\" mean?",
+   "image": null,
+   "audio": {
+    "text": "crayon",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "pencil",
+    "eraser",
+    "ruler",
+    "backpack"
+   ],
+   "correctAnswer": "pencil",
+   "explanation": "In French, \"crayon\" means pencil. An eraser is \"une gomme\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "school"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_031",
+   "category": "french",
+   "subcategory": "animals",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What does the French word \"papillon\" mean?",
+   "image": null,
+   "audio": {
+    "text": "papillon",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "butterfly",
+    "bee",
+    "ladybird",
+    "spider"
+   ],
+   "correctAnswer": "butterfly",
+   "explanation": "\"papillon\" means \"butterfly\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "animals"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_032",
+   "category": "french",
+   "subcategory": "food",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What does the French word \"fraise\" mean?",
+   "image": null,
+   "audio": {
+    "text": "fraise",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "strawberry",
+    "raspberry",
+    "cherry",
+    "grape"
+   ],
+   "correctAnswer": "strawberry",
+   "explanation": "\"fraise\" means \"strawberry\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "food"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_033",
+   "category": "french",
+   "subcategory": "sentences",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What does the French word \"J'aime le football\" mean?",
+   "image": null,
+   "audio": {
+    "text": "J'aime le football",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "I like football",
+    "I play football",
+    "I watch football",
+    "I have a football"
+   ],
+   "correctAnswer": "I like football",
+   "explanation": "\"J'aime\" means \"I like\" or \"I love\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "sentences"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  }
+ ]
+}

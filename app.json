@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Aura Farmers",
+    "slug": "aura-farmers",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#101B32",
+    "ios": {
+      "supportsTablet": true,
+      "requiresFullScreen": true
+    },
+    "android": {},
+    "plugins": [
+      "expo-status-bar",
+      "expo-audio",
+      "expo-sqlite"
+    ]
+  }
+}

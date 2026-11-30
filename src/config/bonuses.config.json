@@ -1,0 +1,26 @@
+{
+  "enabled": true,
+  "dailyBonusLimit": 3,
+  "types": [
+    { "id": "golden", "name": "Golden Question", "description": "A rare golden mission. Big reward!", "icon": "👑", "color": "#D9A441", "reward": 3, "difficulties": ["hard", "medium"], "availability": "daily", "countsTowardLimit": true, "enabled": true },
+    { "id": "double", "name": "Double Aura", "description": "Answer correctly for double Aura Energy.", "icon": "⚡", "color": "#1769AA", "reward": 2, "difficulties": ["medium", "easy"], "availability": "daily", "countsTowardLimit": true, "enabled": true },
+    { "id": "mystery", "name": "Mystery Challenge", "description": "Reveal a mystery card. Any category, surprise reward!", "icon": "🔮", "color": "#6438A5", "rewardOptions": [2, 3, 4], "difficulties": ["easy", "medium", "hard"], "availability": "daily", "countsTowardLimit": true, "enabled": true },
+    { "id": "streak", "name": "Streak Challenge", "description": "Unlocked by 5 correct answers in a row!", "icon": "🔥", "color": "#D95D39", "reward": 3, "streakRequired": 5, "maxPerDay": 1, "difficulties": ["medium", "hard"], "availability": "streak", "countsTowardLimit": false, "enabled": true },
+    { "id": "champion", "name": "Category Champion", "description": "Today's champion challenge.", "icon": "🏆", "color": "#16A085", "reward": 2, "difficulties": ["medium", "hard"], "availability": "category-rotation", "countsTowardLimit": true, "enabled": true,
+      "challenges": [
+        { "id": "football-champion", "name": "Football Champion", "category": "football" },
+        { "id": "flag-detective", "name": "Flag Detective", "category": "flags" },
+        { "id": "geography-explorer", "name": "Geography Explorer", "category": "countries" },
+        { "id": "french-master", "name": "French Master", "category": "french" },
+        { "id": "flemish-expert", "name": "Flemish Expert", "category": "flemish" }
+      ]
+    }
+  ],
+  "dailySpecials": [
+    { "id": "special-football", "title": "Answer 3 football questions correctly", "category": "football", "target": 3, "reward": 3 },
+    { "id": "special-flags", "title": "Identify 3 flags correctly", "category": "flags", "target": 3, "reward": 3 },
+    { "id": "special-french", "title": "Answer 3 French vocabulary questions correctly", "category": "french", "target": 3, "reward": 3 },
+    { "id": "special-capitals", "title": "Get 2 country questions right", "category": "countries", "target": 2, "reward": 3 },
+    { "id": "special-flemish", "title": "Answer 3 Flemish words correctly", "category": "flemish", "target": 3, "reward": 3 }
+  ]
+}
