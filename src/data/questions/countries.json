@@ -864,6 +864,627 @@
    "active": true,
    "bonusEligible": true,
    "source": null
+  },
+  {
+   "id": "countries_033",
+   "category": "countries",
+   "subcategory": "capitals",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What is the capital city of Portugal?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Porto",
+    "Lisbon",
+    "Faro",
+    "Madrid"
+   ],
+   "correctAnswer": "Lisbon",
+   "explanation": "Lisbon is Portugal's capital, on the Atlantic coast.",
+   "hint": "It starts with L.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "capitals"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "countries_034",
+   "category": "countries",
+   "subcategory": "capitals",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What is the capital city of the United Kingdom?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Manchester",
+    "Edinburgh",
+    "London",
+    "Liverpool"
+   ],
+   "correctAnswer": "London",
+   "explanation": "London is the capital of the United Kingdom and of England.",
+   "hint": "Big Ben is there.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "capitals"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "countries_035",
+   "category": "countries",
+   "subcategory": "capitals",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What is the capital city of Egypt?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Cairo",
+    "Alexandria",
+    "Giza",
+    "Luxor"
+   ],
+   "correctAnswer": "Cairo",
+   "explanation": "Cairo, on the river Nile, is the largest city in Egypt and its capital.",
+   "hint": "It starts with C.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "capitals"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "countries_036",
+   "category": "countries",
+   "subcategory": "continents",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "On which continent is India?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Africa",
+    "Asia",
+    "Europe",
+    "Oceania"
+   ],
+   "correctAnswer": "Asia",
+   "explanation": "India is in South Asia.",
+   "hint": "The largest continent.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "continents"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "countries_037",
+   "category": "countries",
+   "subcategory": "geography",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Which ocean lies between Europe and North America?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Pacific Ocean",
+    "Indian Ocean",
+    "Atlantic Ocean",
+    "Arctic Ocean"
+   ],
+   "correctAnswer": "Atlantic Ocean",
+   "explanation": "The Atlantic Ocean separates Europe and Africa from the Americas.",
+   "hint": "Belgium's coast is on a sea that joins it.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "geography"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "countries_038",
+   "category": "countries",
+   "subcategory": "country_facts",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Which country is famous for kangaroos and koalas?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Brazil",
+    "South Africa",
+    "Australia",
+    "India"
+   ],
+   "correctAnswer": "Australia",
+   "explanation": "Kangaroos and koalas live in the wild only in Australia.",
+   "hint": "The land \"down under\".",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "country_facts"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "countries_039",
+   "category": "countries",
+   "subcategory": "geography",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "The Alps mountains are mainly on which continent?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Asia",
+    "Europe",
+    "South America",
+    "Africa"
+   ],
+   "correctAnswer": "Europe",
+   "explanation": "The Alps stretch across France, Switzerland, Italy, Austria, Germany and more.",
+   "hint": "Switzerland is full of them.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "geography"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "countries_040",
+   "category": "countries",
+   "subcategory": "capitals",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What is the capital city of Greece?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Athens",
+    "Sparta",
+    "Thessaloniki",
+    "Rhodes"
+   ],
+   "correctAnswer": "Athens",
+   "explanation": "Athens is one of the oldest cities in the world and home of the Acropolis.",
+   "hint": "The Acropolis is there.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "capitals"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "countries_041",
+   "category": "countries",
+   "subcategory": "capitals",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which city is the seat of Switzerland's government (often called its capital)?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Zurich",
+    "Geneva",
+    "Bern",
+    "Basel"
+   ],
+   "correctAnswer": "Bern",
+   "explanation": "Bern is the Swiss \"federal city\", where the government meets. Zurich is the largest city.",
+   "hint": "Not the biggest city.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "capitals"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "countries_042",
+   "category": "countries",
+   "subcategory": "capitals",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What is the capital city of Sweden?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Oslo",
+    "Stockholm",
+    "Copenhagen",
+    "Helsinki"
+   ],
+   "correctAnswer": "Stockholm",
+   "explanation": "Stockholm is built on 14 islands.",
+   "hint": "Oslo is Norway's capital.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "capitals"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "countries_043",
+   "category": "countries",
+   "subcategory": "capitals",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What is the capital city of Saudi Arabia?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Jeddah",
+    "Mecca",
+    "Riyadh",
+    "Medina"
+   ],
+   "correctAnswer": "Riyadh",
+   "explanation": "Riyadh is the capital and largest city of Saudi Arabia.",
+   "hint": "It starts with R.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "capitals"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "countries_044",
+   "category": "countries",
+   "subcategory": "geography",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What is the largest river in South America?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Amazon",
+    "Orinoco",
+    "Paraná",
+    "Nile"
+   ],
+   "correctAnswer": "Amazon",
+   "explanation": "The Amazon carries more water than any other river on Earth.",
+   "hint": "Also the name of the rainforest.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "geography"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "countries_045",
+   "category": "countries",
+   "subcategory": "landmarks",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "In which city is the Statue of Liberty?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Washington",
+    "New York",
+    "Los Angeles",
+    "Chicago"
+   ],
+   "correctAnswer": "New York",
+   "explanation": "The Statue of Liberty was a gift from France and stands in New York Harbor.",
+   "hint": "The \"Big Apple\".",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "landmarks"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "countries_046",
+   "category": "countries",
+   "subcategory": "landmarks",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "In which city is the famous clock tower Big Ben?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "London",
+    "Paris",
+    "Brussels",
+    "Dublin"
+   ],
+   "correctAnswer": "London",
+   "explanation": "Big Ben is the nickname of the great bell in the clock tower of the Houses of Parliament in London.",
+   "hint": "Capital of the UK.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "landmarks"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "countries_047",
+   "category": "countries",
+   "subcategory": "landmarks",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "In which country is the Taj Mahal?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Pakistan",
+    "India",
+    "Iran",
+    "Bangladesh"
+   ],
+   "correctAnswer": "India",
+   "explanation": "The Taj Mahal in Agra, India, is a white marble building finished in the 1600s.",
+   "hint": "Its capital is New Delhi.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "landmarks"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "countries_048",
+   "category": "countries",
+   "subcategory": "neighbours",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which of these countries does NOT border Belgium?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Netherlands",
+    "Germany",
+    "Luxembourg",
+    "Switzerland"
+   ],
+   "correctAnswer": "Switzerland",
+   "explanation": "Belgium borders the Netherlands, Germany, Luxembourg and France.",
+   "hint": "It is famous for the Alps.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "neighbours"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "countries_049",
+   "category": "countries",
+   "subcategory": "geography",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What is the highest mountain in Africa?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Mount Kenya",
+    "Kilimanjaro",
+    "Atlas Mountains",
+    "Table Mountain"
+   ],
+   "correctAnswer": "Kilimanjaro",
+   "explanation": "Kilimanjaro in Tanzania is about 5,895 metres high and has snow on top.",
+   "hint": "It is in Tanzania.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "geography"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "countries_050",
+   "category": "countries",
+   "subcategory": "country_facts",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which country has the most people in the world?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "China",
+    "India",
+    "United States",
+    "Indonesia"
+   ],
+   "correctAnswer": "India",
+   "explanation": "In 2023 India passed China as the country with the most people.",
+   "hint": "Its capital is New Delhi.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "country_facts"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "countries_051",
+   "category": "countries",
+   "subcategory": "capitals",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What is the capital city of Brazil?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Rio de Janeiro",
+    "São Paulo",
+    "Brasília",
+    "Salvador"
+   ],
+   "correctAnswer": "Brasília",
+   "explanation": "Brasília was built in the 1950s to be the new capital, in the middle of the country.",
+   "hint": "It sounds like the country's name.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "capitals"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "countries_052",
+   "category": "countries",
+   "subcategory": "capitals",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What is the capital city of Nigeria?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Lagos",
+    "Abuja",
+    "Kano",
+    "Ibadan"
+   ],
+   "correctAnswer": "Abuja",
+   "explanation": "Abuja became the capital in 1991. Lagos is the biggest city.",
+   "hint": "Not the biggest city.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "capitals"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "countries_053",
+   "category": "countries",
+   "subcategory": "capitals",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What is the capital city of New Zealand?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Auckland",
+    "Wellington",
+    "Christchurch",
+    "Queenstown"
+   ],
+   "correctAnswer": "Wellington",
+   "explanation": "Wellington is the capital; Auckland is the largest city.",
+   "hint": "Not Auckland!",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "capitals"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "countries_054",
+   "category": "countries",
+   "subcategory": "geography",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What is the largest island in the world (not counting Australia, which is a continent)?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Madagascar",
+    "Greenland",
+    "Borneo",
+    "Iceland"
+   ],
+   "correctAnswer": "Greenland",
+   "explanation": "Greenland is the world's largest island and is mostly covered in ice.",
+   "hint": "It is mostly covered in ice.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "geography"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "countries_055",
+   "category": "countries",
+   "subcategory": "geography",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "The river Danube flows into which sea?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "North Sea",
+    "Mediterranean Sea",
+    "Black Sea",
+    "Baltic Sea"
+   ],
+   "correctAnswer": "Black Sea",
+   "explanation": "The Danube flows from Germany through many countries and ends in the Black Sea.",
+   "hint": "The sea has a colour in its name.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "geography"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
   }
  ]
 }

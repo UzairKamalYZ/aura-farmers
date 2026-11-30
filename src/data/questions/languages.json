@@ -810,6 +810,546 @@
    "active": true,
    "bonusEligible": true,
    "source": null
+  },
+  {
+   "id": "languages_031",
+   "category": "languages",
+   "subcategory": "countries",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What is the main language of Japan?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Chinese",
+    "Korean",
+    "Japanese",
+    "Thai"
+   ],
+   "correctAnswer": "Japanese",
+   "explanation": "Japanese uses three writing systems: hiragana, katakana and kanji.",
+   "hint": "Same name as the country.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "countries"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_032",
+   "category": "languages",
+   "subcategory": "countries",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What is the main language of Italy?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Spanish",
+    "Italian",
+    "Latin",
+    "French"
+   ],
+   "correctAnswer": "Italian",
+   "explanation": "Italian comes from Latin, the language of ancient Rome.",
+   "hint": "Spoken in Rome.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "countries"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_033",
+   "category": "languages",
+   "subcategory": "countries",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What is the main language of the Netherlands?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "German",
+    "Dutch",
+    "Danish",
+    "English"
+   ],
+   "correctAnswer": "Dutch",
+   "explanation": "Dutch is spoken in the Netherlands and, as Flemish, in Flanders (Belgium).",
+   "hint": "Flemish is very close to it.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "countries"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_034",
+   "category": "languages",
+   "subcategory": "countries",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What is the main language of Argentina?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Portuguese",
+    "Spanish",
+    "Italian",
+    "English"
+   ],
+   "correctAnswer": "Spanish",
+   "explanation": "Argentina was colonised by Spain, so Spanish is its main language.",
+   "hint": "Same as Mexico.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "countries"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_035",
+   "category": "languages",
+   "subcategory": "countries",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What is the main language of Poland?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Polish",
+    "Russian",
+    "German",
+    "Czech"
+   ],
+   "correctAnswer": "Polish",
+   "explanation": "Polish is spoken by about 40 million people in Poland.",
+   "hint": "Same name as the country.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "countries"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_036",
+   "category": "languages",
+   "subcategory": "vocabulary",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the Spanish phrase \"por favor\" mean?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Thank you",
+    "Please",
+    "Sorry",
+    "Good luck"
+   ],
+   "correctAnswer": "Please",
+   "explanation": "\"Por favor\" means please in Spanish.",
+   "hint": "You say it when you ask for something.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "vocabulary"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_037",
+   "category": "languages",
+   "subcategory": "greetings",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the German greeting \"Guten Morgen\" mean?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Good night",
+    "Good morning",
+    "Good evening",
+    "Goodbye"
+   ],
+   "correctAnswer": "Good morning",
+   "explanation": "\"Guten Morgen\" means good morning in German.",
+   "hint": "\"Morgen\" sounds like \"morning\".",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "greetings"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_038",
+   "category": "languages",
+   "subcategory": "greetings",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "\"Buongiorno\" means \"good morning\" in which language?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Italian",
+    "Spanish",
+    "Portuguese",
+    "French"
+   ],
+   "correctAnswer": "Italian",
+   "explanation": "\"Buongiorno\" is an Italian greeting meaning good morning / good day.",
+   "hint": "Same language as \"ciao\".",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "greetings"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_039",
+   "category": "languages",
+   "subcategory": "vocabulary",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "\"Obrigado\" means \"thank you\" in which language?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Spanish",
+    "Portuguese",
+    "Italian",
+    "Romanian"
+   ],
+   "correctAnswer": "Portuguese",
+   "explanation": "\"Obrigado\" (or \"obrigada\") is Portuguese for thank you.",
+   "hint": "Spoken in Brazil.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "vocabulary"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_040",
+   "category": "languages",
+   "subcategory": "vocabulary",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "\"Spasibo\" means \"thank you\" in which language?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Polish",
+    "Russian",
+    "Greek",
+    "Turkish"
+   ],
+   "correctAnswer": "Russian",
+   "explanation": "\"Spasibo\" (спасибо) means thank you in Russian.",
+   "hint": "Written in the Cyrillic alphabet.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "vocabulary"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_041",
+   "category": "languages",
+   "subcategory": "vocabulary",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "\"Xièxie\" means \"thank you\" in which language?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Japanese",
+    "Korean",
+    "Mandarin Chinese",
+    "Vietnamese"
+   ],
+   "correctAnswer": "Mandarin Chinese",
+   "explanation": "\"Xièxie\" (谢谢) is how you say thank you in Mandarin Chinese.",
+   "hint": "Spoken in Beijing.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "vocabulary"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_042",
+   "category": "languages",
+   "subcategory": "countries",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What is the main language of Iran?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Arabic",
+    "Persian",
+    "Turkish",
+    "Urdu"
+   ],
+   "correctAnswer": "Persian",
+   "explanation": "Persian, also called Farsi, is the main language of Iran.",
+   "hint": "Also called Farsi.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "countries"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_043",
+   "category": "languages",
+   "subcategory": "countries",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which language is mainly spoken in Iceland?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Danish",
+    "Norwegian",
+    "Icelandic",
+    "English"
+   ],
+   "correctAnswer": "Icelandic",
+   "explanation": "Icelandic has changed very little in 1,000 years — Icelanders can read old Viking stories!",
+   "hint": "Same name as the country.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "countries"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_044",
+   "category": "languages",
+   "subcategory": "facts",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which language did the ancient Romans speak?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Greek",
+    "Latin",
+    "Italian",
+    "Hebrew"
+   ],
+   "correctAnswer": "Latin",
+   "explanation": "The Romans spoke Latin. French, Spanish, Italian and Portuguese all grew from it.",
+   "hint": "Many languages grew from it.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "facts"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_045",
+   "category": "languages",
+   "subcategory": "facts",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which of these is NOT an official language of Belgium?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Dutch",
+    "French",
+    "German",
+    "English"
+   ],
+   "correctAnswer": "English",
+   "explanation": "Belgium's official languages are Dutch, French and German.",
+   "hint": "Belgium has Dutch, French and German.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "facts"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_046",
+   "category": "languages",
+   "subcategory": "facts",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Which language is written in the Devanagari script?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Hindi",
+    "Arabic",
+    "Japanese",
+    "Greek"
+   ],
+   "correctAnswer": "Hindi",
+   "explanation": "Hindi is written in Devanagari, which has a line along the top of the letters.",
+   "hint": "Spoken in India.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "facts"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_047",
+   "category": "languages",
+   "subcategory": "facts",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Which country has the most Spanish speakers?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Spain",
+    "Argentina",
+    "Mexico",
+    "Colombia"
+   ],
+   "correctAnswer": "Mexico",
+   "explanation": "Mexico has more Spanish speakers than any other country — even more than Spain.",
+   "hint": "It is in North America.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "facts"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_048",
+   "category": "languages",
+   "subcategory": "countries",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Filipino (based on Tagalog) is spoken in which country?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Indonesia",
+    "Philippines",
+    "Malaysia",
+    "Thailand"
+   ],
+   "correctAnswer": "Philippines",
+   "explanation": "Filipino, based on Tagalog, and English are the official languages of the Philippines.",
+   "hint": "The name sounds like the language.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "countries"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_049",
+   "category": "languages",
+   "subcategory": "vocabulary",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "\"Kamsahamnida\" means \"thank you\" in which language?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Japanese",
+    "Korean",
+    "Chinese",
+    "Thai"
+   ],
+   "correctAnswer": "Korean",
+   "explanation": "\"Kamsahamnida\" (감사합니다) is a polite thank you in Korean.",
+   "hint": "Written in Hangul.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "vocabulary"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "languages_050",
+   "category": "languages",
+   "subcategory": "greetings",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "\"Hallo\" is \"hello\" in both Dutch and which other language?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "German",
+    "French",
+    "Spanish",
+    "Italian"
+   ],
+   "correctAnswer": "German",
+   "explanation": "Dutch and German are close relatives, so many words like \"Hallo\" are the same.",
+   "hint": "A neighbour of Belgium and the Netherlands.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "greetings"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
   }
  ]
 }

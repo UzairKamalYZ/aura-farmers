@@ -25,6 +25,7 @@
   "leader": "{name} is becoming an Aura Legend!",
   "other": "{name} is powering up!",
   "tie": "Both warriors are getting stronger!",
-  "start": "What an amazing learning adventure!"
+  "start": "What an amazing learning adventure!",
+  "tieAll": "All warriors are getting stronger!"
  }
 }

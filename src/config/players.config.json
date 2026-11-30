@@ -17,6 +17,15 @@
       "skinTone": "#B97A4E",
       "hairColor": "#1E140E",
       "active": true
+    },
+    {
+      "id": "uzair",
+      "name": "Uzair",
+      "characterFamily": "dragon-guardian",
+      "themeColor": "#D9A441",
+      "skinTone": "#C68B59",
+      "hairColor": "#1E140E",
+      "active": true
     }
   ]
 }

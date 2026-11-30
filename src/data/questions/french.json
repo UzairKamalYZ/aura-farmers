@@ -990,6 +990,786 @@
    "active": true,
    "bonusEligible": true,
    "source": null
+  },
+  {
+   "id": "french_034",
+   "category": "french",
+   "subcategory": "animals",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What does the French word \"poisson\" mean?",
+   "image": null,
+   "audio": {
+    "text": "poisson",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "fish",
+    "frog",
+    "duck",
+    "bird"
+   ],
+   "correctAnswer": "fish",
+   "explanation": "\"poisson\" means \"fish\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "animals"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_035",
+   "category": "french",
+   "subcategory": "animals",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "How do you say \"cow\" in French?",
+   "image": null,
+   "audio": {
+    "text": "vache",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "vache",
+    "cochon",
+    "mouton",
+    "chèvre"
+   ],
+   "correctAnswer": "vache",
+   "explanation": "\"Vache\" means cow. \"Cochon\" is pig, \"mouton\" sheep and \"chèvre\" goat.",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "animals"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_036",
+   "category": "french",
+   "subcategory": "colors",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What does the French word \"blanc\" mean?",
+   "image": null,
+   "audio": {
+    "text": "blanc",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "white",
+    "black",
+    "blue",
+    "brown"
+   ],
+   "correctAnswer": "white",
+   "explanation": "\"blanc\" means \"white\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "colors"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_037",
+   "category": "french",
+   "subcategory": "numbers",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "How do you say \"three\" in French?",
+   "image": null,
+   "audio": {
+    "text": "trois",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "trois",
+    "quatre",
+    "deux",
+    "six"
+   ],
+   "correctAnswer": "trois",
+   "explanation": "\"trois\" means \"three\" in French.",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "numbers"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_038",
+   "category": "french",
+   "subcategory": "numbers",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What does the French word \"sept\" mean?",
+   "image": null,
+   "audio": {
+    "text": "sept",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "seven",
+    "six",
+    "eight",
+    "nine"
+   ],
+   "correctAnswer": "seven",
+   "explanation": "\"sept\" means \"seven\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "numbers"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_039",
+   "category": "french",
+   "subcategory": "family",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What does the French word \"mère\" mean?",
+   "image": null,
+   "audio": {
+    "text": "mère",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "mother",
+    "father",
+    "sister",
+    "grandmother"
+   ],
+   "correctAnswer": "mother",
+   "explanation": "\"Mère\" means mother. Children often say \"maman\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "family"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_040",
+   "category": "french",
+   "subcategory": "everyday",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What does the French word \"maison\" mean?",
+   "image": null,
+   "audio": {
+    "text": "maison",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "house",
+    "garden",
+    "school",
+    "street"
+   ],
+   "correctAnswer": "house",
+   "explanation": "\"maison\" means \"house\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "everyday"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_041",
+   "category": "french",
+   "subcategory": "greetings",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What does the French word \"bonjour\" mean?",
+   "image": null,
+   "audio": {
+    "text": "bonjour",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "hello",
+    "goodbye",
+    "thank you",
+    "good night"
+   ],
+   "correctAnswer": "hello",
+   "explanation": "\"Bonjour\" means hello (literally \"good day\").",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "greetings"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_042",
+   "category": "french",
+   "subcategory": "nature",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the French word \"soleil\" mean?",
+   "image": null,
+   "audio": {
+    "text": "soleil",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "sun",
+    "moon",
+    "sky",
+    "star"
+   ],
+   "correctAnswer": "sun",
+   "explanation": "\"soleil\" means \"sun\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "nature"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_043",
+   "category": "french",
+   "subcategory": "nature",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the French word \"pluie\" mean?",
+   "image": null,
+   "audio": {
+    "text": "pluie",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "rain",
+    "snow",
+    "wind",
+    "cloud"
+   ],
+   "correctAnswer": "rain",
+   "explanation": "\"pluie\" means \"rain\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "nature"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_044",
+   "category": "french",
+   "subcategory": "everyday",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the French word \"chaise\" mean?",
+   "image": null,
+   "audio": {
+    "text": "chaise",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "chair",
+    "table",
+    "bed",
+    "door"
+   ],
+   "correctAnswer": "chair",
+   "explanation": "\"chaise\" means \"chair\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "everyday"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_045",
+   "category": "french",
+   "subcategory": "everyday",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the French word \"lit\" mean?",
+   "image": null,
+   "audio": {
+    "text": "lit",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "bed",
+    "lamp",
+    "sofa",
+    "window"
+   ],
+   "correctAnswer": "bed",
+   "explanation": "\"Lit\" means bed. \"Au lit !\" means \"to bed!\"",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "everyday"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_046",
+   "category": "french",
+   "subcategory": "family",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the French word \"frère\" mean?",
+   "image": null,
+   "audio": {
+    "text": "frère",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "brother",
+    "sister",
+    "cousin",
+    "father"
+   ],
+   "correctAnswer": "brother",
+   "explanation": "\"frère\" means \"brother\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "family"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_047",
+   "category": "french",
+   "subcategory": "family",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "How do you say \"aunt\" in French?",
+   "image": null,
+   "audio": {
+    "text": "tante",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "tante",
+    "oncle",
+    "cousine",
+    "nièce"
+   ],
+   "correctAnswer": "tante",
+   "explanation": "\"Tante\" means aunt and \"oncle\" means uncle.",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "family"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_048",
+   "category": "french",
+   "subcategory": "food",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the French word \"pomme de terre\" mean?",
+   "image": null,
+   "audio": {
+    "text": "pomme de terre",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "potato",
+    "apple tree",
+    "carrot",
+    "tomato"
+   ],
+   "correctAnswer": "potato",
+   "explanation": "\"Pomme de terre\" literally means \"apple of the earth\" — a potato! Fries are \"frites\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "food"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_049",
+   "category": "french",
+   "subcategory": "days",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the French word \"lundi\" mean?",
+   "image": null,
+   "audio": {
+    "text": "lundi",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "Monday",
+    "Sunday",
+    "Friday",
+    "Tuesday"
+   ],
+   "correctAnswer": "Monday",
+   "explanation": "\"Lundi\" means Monday. The week starts: lundi, mardi, mercredi...",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "days"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_050",
+   "category": "french",
+   "subcategory": "days",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the French word \"mercredi\" mean?",
+   "image": null,
+   "audio": {
+    "text": "mercredi",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "Wednesday",
+    "Monday",
+    "Thursday",
+    "Saturday"
+   ],
+   "correctAnswer": "Wednesday",
+   "explanation": "\"Mercredi\" is Wednesday — in Belgium many children have a short school day then!",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "days"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_051",
+   "category": "french",
+   "subcategory": "numbers",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does the French word \"quinze\" mean?",
+   "image": null,
+   "audio": {
+    "text": "quinze",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "fifteen",
+    "five",
+    "fifty",
+    "fourteen"
+   ],
+   "correctAnswer": "fifteen",
+   "explanation": "\"quinze\" means \"fifteen\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "numbers"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_052",
+   "category": "french",
+   "subcategory": "school",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What does the French word \"trousse\" mean?",
+   "image": null,
+   "audio": {
+    "text": "trousse",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "pencil case",
+    "school bag",
+    "notebook",
+    "ruler"
+   ],
+   "correctAnswer": "pencil case",
+   "explanation": "A \"trousse\" is a pencil case. A school bag is a \"cartable\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "school"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_053",
+   "category": "french",
+   "subcategory": "school",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What does the French word \"cartable\" mean?",
+   "image": null,
+   "audio": {
+    "text": "cartable",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "school bag",
+    "pencil case",
+    "blackboard",
+    "desk"
+   ],
+   "correctAnswer": "school bag",
+   "explanation": "\"cartable\" means \"school bag\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "school"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_054",
+   "category": "french",
+   "subcategory": "sentences",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What does the French word \"J'habite en Belgique\" mean?",
+   "image": null,
+   "audio": {
+    "text": "J'habite en Belgique",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "I live in Belgium",
+    "I love Belgium",
+    "I am from Belgium",
+    "I visit Belgium"
+   ],
+   "correctAnswer": "I live in Belgium",
+   "explanation": "\"J'habite\" means \"I live\". \"La Belgique\" is Belgium.",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "sentences"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_055",
+   "category": "french",
+   "subcategory": "sentences",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What does the French word \"J'ai soif\" mean?",
+   "image": null,
+   "audio": {
+    "text": "J'ai soif",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "I am thirsty",
+    "I am hungry",
+    "I am tired",
+    "I am hot"
+   ],
+   "correctAnswer": "I am thirsty",
+   "explanation": "\"Soif\" means thirst. \"J'ai faim\" means I am hungry.",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "sentences"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_056",
+   "category": "french",
+   "subcategory": "sentences",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What does the French word \"Quel âge as-tu ?\" mean?",
+   "image": null,
+   "audio": {
+    "text": "Quel âge as-tu ?",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "How old are you?",
+    "What is your name?",
+    "Where do you live?",
+    "How are you?"
+   ],
+   "correctAnswer": "How old are you?",
+   "explanation": "\"Quel âge as-tu ?\" asks your age. Answer: \"J'ai dix ans\" (I am ten).",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "sentences"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_057",
+   "category": "french",
+   "subcategory": "numbers",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What does the French word \"cent\" mean?",
+   "image": null,
+   "audio": {
+    "text": "cent",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "one hundred",
+    "one thousand",
+    "ten",
+    "sixty"
+   ],
+   "correctAnswer": "one hundred",
+   "explanation": "\"cent\" means \"one hundred\".",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "numbers"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_058",
+   "category": "french",
+   "subcategory": "greetings",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What does the French word \"À demain !\" mean?",
+   "image": null,
+   "audio": {
+    "text": "À demain !",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "See you tomorrow!",
+    "Good morning!",
+    "See you soon!",
+    "Good evening!"
+   ],
+   "correctAnswer": "See you tomorrow!",
+   "explanation": "\"Demain\" means tomorrow, so \"À demain !\" means see you tomorrow.",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "greetings"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "french_059",
+   "category": "french",
+   "subcategory": "greetings",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "What does the French word \"Bon appétit !\" mean?",
+   "image": null,
+   "audio": {
+    "text": "Bon appétit !",
+    "lang": "fr-FR"
+   },
+   "options": [
+    "Enjoy your meal!",
+    "Good night!",
+    "Well done!",
+    "Cheers!"
+   ],
+   "correctAnswer": "Enjoy your meal!",
+   "explanation": "French speakers say \"Bon appétit !\" before eating.",
+   "hint": null,
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "greetings"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
   }
  ]
 }

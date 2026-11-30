@@ -891,6 +891,627 @@
    "active": true,
    "bonusEligible": true,
    "source": null
+  },
+  {
+   "id": "football_034",
+   "category": "football",
+   "subcategory": "rules",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "How many points does a team usually get for winning a league match?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correctAnswer": "3",
+   "explanation": "In most leagues a win is worth 3 points, a draw 1 point and a loss 0 points.",
+   "hint": "More than two.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "rules"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_035",
+   "category": "football",
+   "subcategory": "rules",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Which body part are outfield players NOT allowed to use to play the ball?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Head",
+    "Chest",
+    "Hands and arms",
+    "Feet"
+   ],
+   "correctAnswer": "Hands and arms",
+   "explanation": "Only the goalkeeper may use their hands, and only in their own penalty area.",
+   "hint": "You use them to clap.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "rules"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_036",
+   "category": "football",
+   "subcategory": "clubs",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Manchester United and Manchester City are clubs from which country?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Scotland",
+    "England",
+    "Ireland",
+    "Wales"
+   ],
+   "correctAnswer": "England",
+   "explanation": "Both clubs are from the city of Manchester in England and play in the Premier League.",
+   "hint": "The Premier League is played here.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "clubs"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_037",
+   "category": "football",
+   "subcategory": "clubs",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Paris Saint-Germain (PSG) plays in the league of which country?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Belgium",
+    "Switzerland",
+    "France",
+    "Spain"
+   ],
+   "correctAnswer": "France",
+   "explanation": "PSG is from Paris and plays in Ligue 1, France's top league.",
+   "hint": "Paris is its capital.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "clubs"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_038",
+   "category": "football",
+   "subcategory": "clubs",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Club Brugge and RSC Anderlecht play in the league of which country?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Netherlands",
+    "Belgium",
+    "Luxembourg",
+    "Germany"
+   ],
+   "correctAnswer": "Belgium",
+   "explanation": "Club Brugge (from Bruges) and Anderlecht (from Brussels) are two of Belgium's most successful clubs.",
+   "hint": "Brussels is in this country.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "clubs"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_039",
+   "category": "football",
+   "subcategory": "rules",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What does VAR stand for in football?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Video Assistant Referee",
+    "Very Active Runner",
+    "Victory And Result",
+    "Video Action Replay"
+   ],
+   "correctAnswer": "Video Assistant Referee",
+   "explanation": "VAR is a referee who watches video replays to help the main referee with big decisions.",
+   "hint": "It helps the referee.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "rules"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_040",
+   "category": "football",
+   "subcategory": "rules",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "How long is each half of extra time?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "10 minutes",
+    "15 minutes",
+    "20 minutes",
+    "30 minutes"
+   ],
+   "correctAnswer": "15 minutes",
+   "explanation": "Extra time is two halves of 15 minutes each, so 30 minutes in total.",
+   "hint": "Two of them make 30 minutes.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "rules"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_041",
+   "category": "football",
+   "subcategory": "rules",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "How many yellow cards in one match lead to a red card for the same player?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correctAnswer": "2",
+   "explanation": "Two yellow cards for the same player in one match mean a red card, and the player must leave.",
+   "hint": "Fewer than three.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "rules"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_042",
+   "category": "football",
+   "subcategory": "clubs",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Juventus is a famous football club from which country?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Spain",
+    "Italy",
+    "Portugal",
+    "Argentina"
+   ],
+   "correctAnswer": "Italy",
+   "explanation": "Juventus comes from Turin in Italy and plays in Serie A.",
+   "hint": "Its league is called Serie A.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "clubs"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_043",
+   "category": "football",
+   "subcategory": "clubs",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "The famous Dutch club Ajax comes from which city?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Rotterdam",
+    "Amsterdam",
+    "Eindhoven",
+    "Utrecht"
+   ],
+   "correctAnswer": "Amsterdam",
+   "explanation": "Ajax is from Amsterdam and is known for its excellent youth academy.",
+   "hint": "The capital of the Netherlands.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "clubs"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_044",
+   "category": "football",
+   "subcategory": "players",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Erling Haaland plays for which national team?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Sweden",
+    "Denmark",
+    "Norway",
+    "Iceland"
+   ],
+   "correctAnswer": "Norway",
+   "explanation": "Erling Haaland is a Norwegian striker famous for scoring lots of goals.",
+   "hint": "A Scandinavian country with fjords.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "players"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_045",
+   "category": "football",
+   "subcategory": "players",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Mohamed Salah plays for which national team?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Morocco",
+    "Egypt",
+    "Tunisia",
+    "Algeria"
+   ],
+   "correctAnswer": "Egypt",
+   "explanation": "Mohamed Salah is from Egypt and became a star at Liverpool.",
+   "hint": "The pyramids are in this country.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "players"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_046",
+   "category": "football",
+   "subcategory": "world_cup",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which country won the 2018 FIFA World Cup in Russia?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Croatia",
+    "France",
+    "Belgium",
+    "Brazil"
+   ],
+   "correctAnswer": "France",
+   "explanation": "France beat Croatia 4-2 in the final in Moscow. Belgium finished third!",
+   "hint": "Les Bleus!",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "world_cup"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_047",
+   "category": "football",
+   "subcategory": "national_teams",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What is the nickname of Italy's national team?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "The Azzurri",
+    "The Red Devils",
+    "Oranje",
+    "La Roja"
+   ],
+   "correctAnswer": "The Azzurri",
+   "explanation": "\"Azzurri\" means \"the blues\" in Italian, after their blue shirts.",
+   "hint": "It means \"the blues\" in Italian.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "national_teams"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_048",
+   "category": "football",
+   "subcategory": "national_teams",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "England's national team is known as...?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "The Three Lions",
+    "The Red Devils",
+    "The Eagles",
+    "The Dragons"
+   ],
+   "correctAnswer": "The Three Lions",
+   "explanation": "England's badge shows three lions, so the team is called the Three Lions.",
+   "hint": "Look at their badge.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "national_teams"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_049",
+   "category": "football",
+   "subcategory": "competitions",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "What is the main tournament for men's national teams in Africa called?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Africa Cup of Nations",
+    "Copa América",
+    "Gold Cup",
+    "Asian Cup"
+   ],
+   "correctAnswer": "Africa Cup of Nations",
+   "explanation": "The Africa Cup of Nations (AFCON) is Africa's biggest national-team tournament.",
+   "hint": "\"Africa\" is in the name.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "competitions"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_050",
+   "category": "football",
+   "subcategory": "stadiums",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Old Trafford is the home stadium of which club?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Manchester United",
+    "Liverpool",
+    "Arsenal",
+    "Chelsea"
+   ],
+   "correctAnswer": "Manchester United",
+   "explanation": "Old Trafford is called \"the Theatre of Dreams\" and is Manchester United's home.",
+   "hint": "A club from Manchester in red.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "stadiums"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_051",
+   "category": "football",
+   "subcategory": "stadiums",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Anfield is the home stadium of which club?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Everton",
+    "Liverpool",
+    "Manchester City",
+    "Tottenham"
+   ],
+   "correctAnswer": "Liverpool",
+   "explanation": "Anfield is Liverpool's stadium, famous for fans singing \"You'll Never Walk Alone\".",
+   "hint": "Mohamed Salah played there.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "stadiums"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_052",
+   "category": "football",
+   "subcategory": "players",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Which Belgian goalkeeper joined Real Madrid in 2018?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Thibaut Courtois",
+    "Simon Mignolet",
+    "Koen Casteels",
+    "Jean-Marie Pfaff"
+   ],
+   "correctAnswer": "Thibaut Courtois",
+   "explanation": "Thibaut Courtois is a very tall goalkeeper who has won the Champions League with Real Madrid.",
+   "hint": "His first name is Thibaut.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "players"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_053",
+   "category": "football",
+   "subcategory": "history",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Which country won the first FIFA Women's World Cup in 1991?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Norway",
+    "Germany",
+    "United States",
+    "China"
+   ],
+   "correctAnswer": "United States",
+   "explanation": "The USA won the first Women's World Cup, held in China in 1991.",
+   "hint": "A country in North America.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "history"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_054",
+   "category": "football",
+   "subcategory": "world_cup",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Which country won the 2023 FIFA Women's World Cup?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "England",
+    "Spain",
+    "Sweden",
+    "Australia"
+   ],
+   "correctAnswer": "Spain",
+   "explanation": "Spain beat England 1-0 in the final in Sydney, Australia.",
+   "hint": "Same country as the Euro 2024 men's winners.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "world_cup"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_055",
+   "category": "football",
+   "subcategory": "competitions",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Which country won the Africa Cup of Nations played in early 2024?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Nigeria",
+    "Ivory Coast",
+    "Senegal",
+    "Egypt"
+   ],
+   "correctAnswer": "Ivory Coast",
+   "explanation": "The hosts, Ivory Coast, beat Nigeria 2-1 in the final.",
+   "hint": "The host country won it!",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "competitions"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "football_056",
+   "category": "football",
+   "subcategory": "world_cup",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Before 2026, which country hosted the men's World Cup in both 1970 and 1986?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Brazil",
+    "Mexico",
+    "Italy",
+    "Argentina"
+   ],
+   "correctAnswer": "Mexico",
+   "explanation": "Mexico hosted in 1970 and 1986, and co-hosted again in 2026.",
+   "hint": "It co-hosted in 2026 as well.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "world_cup"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
   }
  ]
 }

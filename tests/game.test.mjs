@@ -267,12 +267,12 @@ test('18. a new player can be added through configuration', () => {
   const config = loadConfig();
   config.players.players.push({ id: 'sara', name: 'Sara', characterFamily: 'crystal-knight', active: true });
   const { engine, key } = setup({ config });
-  assert.equal(engine.players().length, 3);
+  assert.equal(engine.players().length, 4);
   const q = engine.nextQuestion('sara').question;
   engine.answerStandard('sara', q.id, key[q.id]);
   assert.equal(engine.summary('sara').totalPoints >= 1, true);
   assert.equal(engine.summary('sara').character.family, 'crystal-knight');
-  assert.equal(engine.leaderboard().rows.length, 3);
+  assert.equal(engine.leaderboard().rows.length, 4);
 });
 
 test('19. a new character can be added through configuration', () => {
@@ -348,4 +348,22 @@ test('next day prefers questions not seen before', () => {
   const day2 = [];
   while ((n = engine.nextQuestion('hamdan'))) { day2.push(n.question.id); engine.answerStandard('hamdan', n.question.id, n.question.options[0]); }
   assert.equal(day2.filter((id) => day1.has(id)).length, 0);
+});
+
+test('Uzair is a third independent player with his own warrior', () => {
+  const { engine, key } = setup();
+  assert.deepEqual(engine.players().map((p) => p.id), ['hamdan', 'muhammad', 'uzair']);
+  assert.equal(engine.summary('uzair').character.family, 'dragon-guardian');
+  const q = engine.nextQuestion('uzair').question;
+  engine.answerStandard('uzair', q.id, key[q.id]);
+  assert.equal(engine.summary('uzair').standardPoints, 1);
+  assert.equal(engine.summary('hamdan').totalPoints, 0);
+  assert.equal(engine.leaderboard().rows.length, 3);
+  assert.equal(engine.leaderboard().headline, 'Uzair is becoming an Aura Legend!');
+});
+
+test('three-way tie uses the "all warriors" message', () => {
+  const { engine, key } = setup();
+  for (const id of ['hamdan', 'muhammad', 'uzair']) { const q = engine.nextQuestion(id).question; engine.answerStandard(id, q.id, key[q.id]); }
+  assert.equal(engine.leaderboard().headline, 'All warriors are getting stronger!');
 });

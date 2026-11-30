@@ -332,7 +332,7 @@ export function createGameEngine({ config, questions, repository, now = () => ne
       const leaders = rows.filter((r) => r.totalPoints === top);
       let headline;
       if (top === 0) headline = msgs.start;
-      else if (leaders.length > 1) headline = msgs.tie;
+      else if (leaders.length > 1) headline = leaders.length === 2 ? msgs.tie : msgs.tieAll || msgs.tie;
       else headline = fill(msgs.leader, { name: leaders[0].name });
       return {
         headline,

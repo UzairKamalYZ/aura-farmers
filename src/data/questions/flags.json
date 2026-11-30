@@ -1050,6 +1050,618 @@
    "active": true,
    "bonusEligible": true,
    "source": null
+  },
+  {
+   "id": "flags_037",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇨🇳"
+   },
+   "audio": null,
+   "options": [
+    "China",
+    "Vietnam",
+    "Japan",
+    "Turkey"
+   ],
+   "correctAnswer": "China",
+   "explanation": "China's flag is red with five yellow stars.",
+   "hint": "Red with yellow stars.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_038",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇲🇽"
+   },
+   "audio": null,
+   "options": [
+    "Mexico",
+    "Italy",
+    "Ireland",
+    "Hungary"
+   ],
+   "correctAnswer": "Mexico",
+   "explanation": "Mexico's flag is green, white and red with an eagle in the middle.",
+   "hint": "Look for the eagle in the middle.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_039",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇺🇦"
+   },
+   "audio": null,
+   "options": [
+    "Ukraine",
+    "Sweden",
+    "Romania",
+    "Colombia"
+   ],
+   "correctAnswer": "Ukraine",
+   "explanation": "Ukraine's flag has two stripes: blue above yellow, like a blue sky over a yellow wheat field.",
+   "hint": "Blue sky over yellow fields.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_040",
+   "category": "flags",
+   "subcategory": "colors",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Which colours are on the flag of France?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Blue, white and red",
+    "Green, white and red",
+    "Black, yellow and red",
+    "Red and yellow"
+   ],
+   "correctAnswer": "Blue, white and red",
+   "explanation": "The French \"Tricolore\" has blue, white and red vertical stripes.",
+   "hint": "The same colours as the Dutch flag, but vertical.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "colors"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_041",
+   "category": "flags",
+   "subcategory": "symbols",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "What colour is the cross on Switzerland's flag?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Red",
+    "White",
+    "Yellow",
+    "Blue"
+   ],
+   "correctAnswer": "White",
+   "explanation": "Switzerland's flag is a white cross on a red square.",
+   "hint": "The background is red.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "symbols"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_042",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇦🇹"
+   },
+   "audio": null,
+   "options": [
+    "Austria",
+    "Latvia",
+    "Denmark",
+    "Peru"
+   ],
+   "correctAnswer": "Austria",
+   "explanation": "Austria's flag has red, white, red horizontal stripes. It is one of the oldest flags in the world.",
+   "hint": "Red-white-red stripes lying down.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_043",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇩🇰"
+   },
+   "audio": null,
+   "options": [
+    "Denmark",
+    "Switzerland",
+    "Norway",
+    "England"
+   ],
+   "correctAnswer": "Denmark",
+   "explanation": "Denmark's flag, the Dannebrog, is a white cross on red. It is said to be the oldest national flag still used.",
+   "hint": "A white cross on red, but not square.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_044",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇫🇮"
+   },
+   "audio": null,
+   "options": [
+    "Finland",
+    "Sweden",
+    "Greece",
+    "Iceland"
+   ],
+   "correctAnswer": "Finland",
+   "explanation": "Finland's flag is a blue cross on white, for its lakes and snow.",
+   "hint": "Blue cross on white.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_045",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇯🇲"
+   },
+   "audio": null,
+   "options": [
+    "Jamaica",
+    "Brazil",
+    "South Africa",
+    "Tanzania"
+   ],
+   "correctAnswer": "Jamaica",
+   "explanation": "Jamaica's flag has a gold diagonal cross with green and black triangles.",
+   "hint": "A gold X shape.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_046",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇭🇷"
+   },
+   "audio": null,
+   "options": [
+    "Croatia",
+    "Serbia",
+    "Slovakia",
+    "Slovenia"
+   ],
+   "correctAnswer": "Croatia",
+   "explanation": "Croatia's flag has red, white and blue stripes and a red-and-white checkerboard shield.",
+   "hint": "Look for the checkerboard.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_047",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇿🇦"
+   },
+   "audio": null,
+   "options": [
+    "South Africa",
+    "Jamaica",
+    "Kenya",
+    "Ghana"
+   ],
+   "correctAnswer": "South Africa",
+   "explanation": "South Africa's flag has six colours and a sideways \"Y\" shape, showing different peoples coming together.",
+   "hint": "A sideways Y shape.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_048",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇸🇦"
+   },
+   "audio": null,
+   "options": [
+    "Saudi Arabia",
+    "Pakistan",
+    "Algeria",
+    "Libya"
+   ],
+   "correctAnswer": "Saudi Arabia",
+   "explanation": "Saudi Arabia's flag is green with Arabic writing (the Shahada) and a sword.",
+   "hint": "Green with white writing.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_049",
+   "category": "flags",
+   "subcategory": "symbols",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Which bird is on the flag of Mexico?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "An eagle",
+    "A parrot",
+    "A flamingo",
+    "An owl"
+   ],
+   "correctAnswer": "An eagle",
+   "explanation": "Mexico's flag shows an eagle standing on a cactus, from an old Aztec legend.",
+   "hint": "A large bird of prey.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "symbols"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_050",
+   "category": "flags",
+   "subcategory": "symbols",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "How many stripes are on the flag of the United States?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "7",
+    "10",
+    "13",
+    "50"
+   ],
+   "correctAnswer": "13",
+   "explanation": "The 13 red and white stripes stand for the first 13 colonies; the 50 stars stand for the states.",
+   "hint": "The number of the first colonies.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "symbols"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_051",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇵🇱"
+   },
+   "audio": null,
+   "options": [
+    "Poland",
+    "Indonesia",
+    "Monaco",
+    "Austria"
+   ],
+   "correctAnswer": "Poland",
+   "explanation": "Poland's flag is white above red. Indonesia and Monaco are the other way round: red above white.",
+   "hint": "White is on top.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_052",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇨🇴"
+   },
+   "audio": null,
+   "options": [
+    "Colombia",
+    "Ecuador",
+    "Venezuela",
+    "Romania"
+   ],
+   "correctAnswer": "Colombia",
+   "explanation": "Colombia's flag is yellow, blue and red — the yellow stripe is twice as wide as the others.",
+   "hint": "The yellow stripe is extra wide.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_053",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇳🇿"
+   },
+   "audio": null,
+   "options": [
+    "New Zealand",
+    "Australia",
+    "United Kingdom",
+    "Fiji"
+   ],
+   "correctAnswer": "New Zealand",
+   "explanation": "New Zealand's flag has the Union Jack and four red stars with white borders. Australia's stars are white.",
+   "hint": "Its stars are red.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_054",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇨🇿"
+   },
+   "audio": null,
+   "options": [
+    "Czechia",
+    "Philippines",
+    "Poland",
+    "Slovakia"
+   ],
+   "correctAnswer": "Czechia",
+   "explanation": "Czechia's flag is white and red with a blue triangle on the left.",
+   "hint": "A blue triangle on the left.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_055",
+   "category": "flags",
+   "subcategory": "identify",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Which country does this flag belong to?",
+   "image": {
+    "type": "emoji",
+    "value": "🇰🇪"
+   },
+   "audio": null,
+   "options": [
+    "Kenya",
+    "South Sudan",
+    "Malawi",
+    "Uganda"
+   ],
+   "correctAnswer": "Kenya",
+   "explanation": "Kenya's flag is black, red and green with a Maasai shield and two spears in the middle.",
+   "hint": "A shield in the middle.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "identify"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_056",
+   "category": "flags",
+   "subcategory": "symbols",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Which country's flag has a green cedar tree in the middle?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Lebanon",
+    "Canada",
+    "Cyprus",
+    "Lithuania"
+   ],
+   "correctAnswer": "Lebanon",
+   "explanation": "Lebanon's flag shows a green cedar tree between two red stripes.",
+   "hint": "A country in the Middle East.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "symbols"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
+  },
+  {
+   "id": "flags_057",
+   "category": "flags",
+   "subcategory": "symbols",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "The words \"Ordem e Progresso\" (Order and Progress) are written on which country's flag?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Portugal",
+    "Brazil",
+    "Argentina",
+    "Mexico"
+   ],
+   "correctAnswer": "Brazil",
+   "explanation": "The motto is written on the blue globe of Brazil's flag, in Portuguese.",
+   "hint": "The flag with the starry globe.",
+   "weight": 1,
+   "language": "en",
+   "tags": [
+    "symbols"
+   ],
+   "active": true,
+   "bonusEligible": true,
+   "source": null
   }
  ]
 }
