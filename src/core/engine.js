@@ -57,11 +57,33 @@ export function createGameEngine({ config, questions, repository, now = () => ne
     for (const d of Object.keys(p.days)) if (d < cutoff) delete p.days[d];
   }
 
+  // ---- Per-player customisation -------------------------------------------------------
+  // Order of precedence: Settings screen (saved per player) > players.config.json
+  // "customization" > game defaults. Unknown values fall back to the defaults.
+  const DIFFICULTIES = ['auto', ...Object.keys(game.difficultyPresets || {})];
+  const prefsCache = new Map();
+  function prefs(id) {
+    if (!prefsCache.has(id)) {
+      const base = {
+        difficulty: 'auto', questionsPerRound: game.questionsPerRound || 20, categories: null,
+        boostersEnabled: true, boosterReward: game.boosters?.defaultReward ?? 100,
+      };
+      const merged = { ...base, ...(player(id).customization || {}), ...repository.loadPlayerPrefs(id) };
+      if (!DIFFICULTIES.includes(merged.difficulty)) merged.difficulty = 'auto';
+      if (!(merged.questionsPerRound > 0)) merged.questionsPerRound = base.questionsPerRound;
+      if (!(merged.boosterReward >= 0)) merged.boosterReward = base.boosterReward;
+      if (!Array.isArray(merged.categories) || !merged.categories.length) merged.categories = null;
+      prefsCache.set(id, merged);
+    }
+    return prefsCache.get(id);
+  }
+  const allowsCategory = (id, cat) => { const c = prefs(id).categories; return !c || c.includes(cat); };
+
   // There is no daily cap: questions are served in rounds of `questionsPerRound`, and a new
   // round is drawn as soon as the last one is answered. Each question is played once per
   // player; when every question has been answered the quest waits for new content.
   // Rounds are stored, so restarting the app or switching players never re-rolls them.
-  const roundSize = () => game.questionsPerRound || 20;
+  const roundSize = (id) => prefs(id).questionsPerRound;
 
   function pending(d) {
     return d.questionIds.filter((q) => !d.answers[q]);
@@ -69,7 +91,7 @@ export function createGameEngine({ config, questions, repository, now = () => ne
 
   function unseenIds(p, d) {
     const taken = new Set([...Object.keys(p.history), ...d.questionIds, ...Object.values(d.bonus).map((s) => s.questionId)]);
-    return bank.playable().filter((m) => !taken.has(m.id)).map((m) => m.id);
+    return bank.playable().filter((m) => !taken.has(m.id) && allowsCategory(p.playerId, m.category)).map((m) => m.id);
   }
 
   const available = (p, d) => pending(d).length + unseenIds(p, d).length;
@@ -85,13 +107,29 @@ export function createGameEngine({ config, questions, repository, now = () => ne
     d.rounds = (d.rounds || 0) + 1;
     const exclude = new Set(bank.playable().map((m) => m.id));
     unseen.forEach((q) => exclude.delete(q));
+    const difficulty = prefs(id).difficulty;
     d.questionIds.push(...selectDailyQuestions({
       bank, gameConfig: game, level: info.level, history: p.history, exclude: [...exclude],
-      seed: `${id}:${day}:${d.rounds}`, count: Math.min(roundSize(), unseen.length),
+      seed: `${id}:${day}:${d.rounds}`, count: Math.min(roundSize(id), unseen.length),
+      mix: difficulty === 'auto' ? undefined : game.difficultyPresets[difficulty],
     }));
     pruneDays(p);
     save(p);
     return d;
+  }
+
+  // ---- Aura Boosters: personal questions worth a big reward ------------------------------
+  // Each booster is answered once. Order follows the player's difficulty setting.
+  const DIFF_ORDER = { auto: ['easy', 'medium', 'hard'], easy: ['easy', 'medium', 'hard'], medium: ['medium', 'easy', 'hard'], hard: ['hard', 'medium', 'easy'] };
+  function boosterQueue(id) {
+    const p = profile(id);
+    const order = DIFF_ORDER[prefs(id).difficulty] || DIFF_ORDER.auto;
+    const rank = (m) => { const i = order.indexOf(m.difficulty); return i === -1 ? order.length : i; };
+    return bank.personal(id)
+      .map((m, i) => ({ m, i }))
+      .sort((a, b) => rank(a.m) - rank(b.m) || a.i - b.i)
+      .map(({ m }) => m)
+      .filter((m) => !p.history[m.id]);
   }
 
   function touchDayStreak(p) {
@@ -192,7 +230,7 @@ export function createGameEngine({ config, questions, repository, now = () => ne
           total: answered + left, answered, remaining: left,
           correct: d.correct, incorrect: d.incorrect,
           standardPoints: d.standardPoints, bonusPoints: d.bonusPoints,
-          goal: roundSize(), goalReached: d.completed,
+          goal: roundSize(id), goalReached: d.completed,
           // Every question has been answered: the quest waits for new questions.
           completed: left === 0,
         },
@@ -237,10 +275,10 @@ export function createGameEngine({ config, questions, repository, now = () => ne
       const answeredCount = Object.keys(d.answers).length;
       const finished = available(p, d) === 0; // no questions left at all
       // Daily goal (one full round) still drives the daily achievements.
-      if (!d.completed && (answeredCount >= roundSize() || finished)) {
+      if (!d.completed && (answeredCount >= roundSize(id) || finished)) {
         d.completed = true;
         p.totals.dailyCompleted += 1;
-        if (answeredCount >= roundSize() && d.correct === answeredCount) p.totals.perfectDays += 1;
+        if (answeredCount >= roundSize(id) && d.correct === answeredCount) p.totals.perfectDays += 1;
       }
       events.push(...progressEvents(p, before));
       save(p);
@@ -253,6 +291,70 @@ export function createGameEngine({ config, questions, repository, now = () => ne
         totalPoints: totalPoints(p),
         todayPoints: d.standardPoints,
         finished,
+        events,
+      };
+    },
+
+    // Effective customisation for a player (see prefs()).
+    playerPrefs: (id) => ({ ...prefs(id) }),
+    savePlayerPrefs(id, patch) {
+      const saved = { ...repository.loadPlayerPrefs(id), ...patch };
+      repository.savePlayerPrefs(id, saved);
+      prefsCache.delete(id);
+      return prefs(id);
+    },
+    resetPlayerPrefs(id) {
+      repository.savePlayerPrefs(id, {});
+      prefsCache.delete(id);
+      return prefs(id);
+    },
+
+    boosters(id) {
+      const p = profile(id);
+      const all = bank.personal(id);
+      const done = all.filter((m) => p.history[m.id]);
+      return {
+        enabled: prefs(id).boostersEnabled !== false,
+        reward: prefs(id).boosterReward,
+        total: all.length,
+        answered: done.length,
+        correct: done.filter((m) => p.history[m.id].correct > 0).length,
+        remaining: all.length - done.length,
+      };
+    },
+
+    nextBooster(id) {
+      if (prefs(id).boostersEnabled === false) return null;
+      const queue = boosterQueue(id);
+      if (!queue.length) return null;
+      const total = bank.personal(id).length;
+      return { index: total - queue.length + 1, total, reward: prefs(id).boosterReward, question: bank.present(queue[0].id, `${id}:booster`) };
+    },
+
+    answerBooster(id, questionId, answer) {
+      const p = profile(id);
+      if (prefs(id).boostersEnabled === false) throw new Error('Aura Boosters are switched off for this player.');
+      const m = bank.personal(id).find((x) => x.id === questionId);
+      if (!m) throw new Error('This booster is not available for this player.');
+      if (p.history[questionId]) throw new Error('This booster has already been answered.');
+      const d = dayState(p);
+      const before = ctxFor(p).info;
+      const res = bank.check(questionId, answer);
+      const points = res.correct ? prefs(id).boosterReward : 0;
+      d.bonusPoints += points;
+      p.bonusPoints += points;
+      if (res.correct) p.totals.bonusByType.booster = (p.totals.bonusByType.booster || 0) + 1;
+      recordAnswer(p, questionId, res.correct, true);
+      const events = progressEvents(p, before);
+      save(p);
+      return {
+        correct: res.correct,
+        correctAnswer: res.correct ? answer : res.correctAnswer,
+        explanation: res.explanation,
+        points,
+        message: res.correct ? fill(game.messages.correct, { points }) : game.messages.incorrect,
+        totalPoints: totalPoints(p),
+        finished: boosterQueue(id).length === 0,
         events,
       };
     },

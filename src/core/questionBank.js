@@ -30,16 +30,22 @@ export function createQuestionBank(questions, categoriesConfig) {
       type: q.type || 'multiple-choice',
       active: q.active !== false,
       bonusEligible: q.bonusEligible !== false,
+      // Personal questions ("players": [...]) are only served to those players, as Aura Boosters.
+      players: Array.isArray(q.players) && q.players.length ? q.players : null,
     });
   }
 
-  const isPlayable = (m) => m.active && enabled.has(m.category) && QUESTION_TYPES[m.type];
+  const isLive = (m) => m.active && enabled.has(m.category) && QUESTION_TYPES[m.type];
+  const isPlayable = (m) => isLive(m) && !m.players;
 
   return {
     size: () => meta.size,
     has: (id) => meta.has(id),
     meta: (id) => meta.get(id),
+    // Shared questions for the quest and bonus missions (personal questions excluded).
     playable: () => [...meta.values()].filter(isPlayable),
+    // Personal booster questions for one player, in file order.
+    personal: (playerId) => [...meta.values()].filter((m) => isLive(m) && m.players && m.players.includes(playerId)),
     countsByCategory() {
       const out = {};
       for (const m of meta.values()) if (isPlayable(m)) out[m.category] = (out[m.category] || 0) + 1;
@@ -60,6 +66,7 @@ export function createQuestionBank(questions, categoriesConfig) {
         image: q.image || null,
         audio: q.audio || null,
         hint: q.hint || null,
+        language: q.language || 'en',
         ...type.present(q, createRng(`${seed}:${id}`)),
       };
     },

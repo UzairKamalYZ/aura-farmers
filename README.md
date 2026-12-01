@@ -17,13 +17,14 @@ New package? Add it to scripts/packages.txt (not package.json).
 ## Test
 
 ```
-npm test            # 31 automated tests (engine, rules, persistence, config)
+npm test            # 34 automated tests (engine, rules, persistence, config)
 npm run validate    # checks every config + question file
 ```
 
 ## Game
 
 - Player select -> dashboard -> Aura Quest: no daily limit, +1 Aura per correct answer. Questions come in rounds of 20 and each is played once; when a player has answered every question they see a "New questions coming soon" screen until an update adds more (new questions become playable automatically). A daily goal of 20 still drives the daily achievements; day stats reset at midnight Europe/Luxembourg
+- Aura Boosters: personal questions for one player, worth +100 Aura each (Hamdan: 31 Dutch strip-diagram word problems / strokenschema, built from his school worksheets). Each is played once; the worked solution is shown after a wrong answer
 - Bonus missions (separate from the quest, max 3/day): Golden (+3), Double Aura (+2), Mystery (+2..4), Category Champion (+2), Streak Challenge (5 correct in a row, +3)
 - Daily Special Challenge (+3), 17 achievements, 25+ levels, 7 warrior families x 7 evolution stages, 8 worlds
 - Leaderboard, statistics (accuracy, categories, last 7 days), settings (sound, music, read-aloud, animations)
@@ -33,6 +34,9 @@ npm run validate    # checks every config + question file
 | What | File |
 |---|---|
 | Players (name, warrior family, colour) | `src/config/players.config.json` |
+| Per-player defaults (difficulty, round size, categories, boosters on/off, Aura per booster) | `customization` in `src/config/players.config.json`; can be changed per player in the app under Settings -> Player customization |
+| Personal Aura Boosters | `src/data/questions/mathematics.json` (source: `content-src/build_math_questions.py`). Any question with `"players": ["hamdan"]` becomes a booster for those players only |
+| Difficulty presets (easy / medium / hard mix), booster reward options | `difficultyPresets`, `boosters` in `src/config/game.config.json` |
 | Round size / daily goal, category mix, difficulty mix, timezone, messages | `src/config/game.config.json` |
 | Categories (enable/disable, icon, colour) | `src/config/categories.config.json` |
 | Questions | `src/data/questions/*.json` (source: `content-src/build_questions.py`) |

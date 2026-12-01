@@ -7,6 +7,6 @@
     { "id": "flemish", "name": "Flemish Words", "description": "Everyday Flemish / Dutch vocabulary.", "icon": "🦁", "color": "#D9A441", "image": null, "difficulties": ["easy", "medium", "hard"], "enabled": true, "questionSource": "flemish" },
     { "id": "french", "name": "French Words", "description": "Everyday French vocabulary.", "icon": "🥖", "color": "#3D7DD8", "image": null, "difficulties": ["easy", "medium", "hard"], "enabled": true, "questionSource": "french" },
     { "id": "space", "name": "Space", "description": "Planets, stars and astronauts (coming soon).", "icon": "🚀", "color": "#6438A5", "image": null, "difficulties": ["easy", "medium", "hard"], "enabled": false, "questionSource": null },
-    { "id": "mathematics", "name": "Mathematics", "description": "Numbers and puzzles (coming soon).", "icon": "➗", "color": "#16A085", "image": null, "difficulties": ["easy", "medium", "hard"], "enabled": false, "questionSource": null }
+    { "id": "mathematics", "name": "Mathematics", "description": "Word problems with a strip diagram (strokenschema). Personal Aura Boosters.", "icon": "➗", "color": "#16A085", "image": null, "difficulties": ["easy", "medium", "hard"], "enabled": true, "questionSource": "mathematics" }
   ]
 }

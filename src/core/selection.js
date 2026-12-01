@@ -73,7 +73,7 @@ export function orderQuestions(items, maxRun, rng) {
   return out;
 }
 
-export function selectDailyQuestions({ bank, gameConfig, level = 1, history = {}, exclude = [], seed, count }) {
+export function selectDailyQuestions({ bank, gameConfig, level = 1, history = {}, exclude = [], seed, count, mix: fixedMix }) {
   const rng = createRng(seed);
   const total = count ?? gameConfig.questionsPerRound ?? 20;
   const excluded = new Set(exclude);
@@ -83,7 +83,7 @@ export function selectDailyQuestions({ bank, gameConfig, level = 1, history = {}
     (pools[m.category] = pools[m.category] || []).push({ ...m, _p: priority(m.id, history, rng) });
   }
   const alloc = allocateCategories(total, pools, gameConfig);
-  const mix = difficultyMixForLevel(level, gameConfig);
+  const mix = fixedMix || difficultyMixForLevel(level, gameConfig);
   const chosen = [];
   for (const cat of Object.keys(alloc)) chosen.push(...pickFromCategory(pools[cat], alloc[cat], mix, history, rng));
   return orderQuestions(chosen, gameConfig.maxConsecutiveSameCategory || 2, rng).map((m) => m.id);

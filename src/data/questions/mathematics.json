@@ -1,0 +1,966 @@
+{
+ "category": "mathematics",
+ "questions": [
+  {
+   "id": "mathematics_h001",
+   "category": "mathematics",
+   "subcategory": "vergelijken",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Een bloemenzaak verkoopt bloempotten in 3 groottes. De kleinste pot kost 1/3 van de prijs van de middelgrote pot. Voor de grootste pot betaal je 180 euro. Dat is dubbel zoveel als voor de middelgrote pot. Hoeveel betaal je als je 1 pot van elke soort koopt?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "270 euro",
+    "300 euro",
+    "360 euro",
+    "337,50 euro"
+   ],
+   "correctAnswer": "300 euro",
+   "explanation": "Grootste pot = 180 euro. Dat is dubbel zoveel als de middelgrote: 180 : 2 = 90 euro. De kleinste kost 1/3 van de middelgrote: 90 : 3 = 30 euro. Samen: 180 + 90 + 30 = 300 euro.",
+   "hint": "Begin bij de pot waarvan je de prijs kent. \"Dubbel zoveel\" betekent: deel door 2.",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "vergelijken"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": "Toetsvraag 4"
+  },
+  {
+   "id": "mathematics_h002",
+   "category": "mathematics",
+   "subcategory": "breuk_van",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Een tuincentrum heeft 245 plantjes. Voor de middag verkopen ze 3/5 van de plantjes. Hoeveel plantjes blijven er na de middag over?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "49 plantjes",
+    "147 plantjes",
+    "196 plantjes",
+    "98 plantjes"
+   ],
+   "correctAnswer": "98 plantjes",
+   "explanation": "Teken een strook in 5 gelijke delen: 245 : 5 = 49 per deel. Verkocht: 3 delen = 49 x 3 = 147. Over: 2 delen = 49 x 2 = 98 plantjes.",
+   "hint": "Verdeel de strook in 5 delen. Hoeveel delen blijven er over?",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "breuk_van"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": "Toetsvraag 3"
+  },
+  {
+   "id": "mathematics_h003",
+   "category": "mathematics",
+   "subcategory": "breuk_meer",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Jente heeft 300 postzegels met dieren erop. Dat is 3/7 meer dan zijn aantal postzegels zonder dieren erop. Hoeveel postzegels zonder dieren heeft Jente?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "390 postzegels",
+    "210 postzegels",
+    "129 postzegels",
+    "700 postzegels"
+   ],
+   "correctAnswer": "210 postzegels",
+   "explanation": "\"3/7 meer dan zonder\" betekent: zonder = 7 delen, met = 7 + 3 = 10 delen. 300 : 10 = 30 per deel. Zonder dieren: 7 x 30 = 210 postzegels.",
+   "hint": "De strook \"zonder\" heeft 7 delen. De strook \"met\" is 3 delen langer.",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "breuk_meer"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": "Extra toetsvraag"
+  },
+  {
+   "id": "mathematics_h004",
+   "category": "mathematics",
+   "subcategory": "ketting",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Jente heeft 300 postzegels met dieren en 210 zonder dieren. Die 300 is de helft van het totale aantal postzegels dat Kim heeft. Kim heeft in totaal 1/3 van het aantal postzegels dat Mo heeft. Mo zegt: \"Ik heb het grootste aantal.\" Heeft hij gelijk, en hoeveel postzegels hebben de 3 kinderen samen?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "Ja · samen 2700 postzegels",
+    "Nee · samen 2910 postzegels",
+    "Ja · samen 2910 postzegels",
+    "Nee · samen 1410 postzegels"
+   ],
+   "correctAnswer": "Ja · samen 2910 postzegels",
+   "explanation": "Jente: 300 + 210 = 510. 300 is de helft van Kim: Kim = 300 x 2 = 600. Kim is 1/3 van Mo: Mo = 600 x 3 = 1800. Mo heeft het meest, dus hij heeft gelijk. Samen: 510 + 600 + 1800 = 2910 postzegels.",
+   "hint": "Reken eerst Kim uit (de helft van Kim = 300), dan Mo (Kim is 1/3 van Mo).",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "ketting"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": "Extra toetsvraag"
+  },
+  {
+   "id": "mathematics_h005",
+   "category": "mathematics",
+   "subcategory": "breuk_van",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Lina heeft 320 stickers. Ze geeft 3/8 ervan weg aan haar vrienden. Hoeveel blijft er over?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "200 stickers",
+    "120 stickers",
+    "280 stickers",
+    "40 stickers"
+   ],
+   "correctAnswer": "200 stickers",
+   "explanation": "Strook in 8 gelijke delen: 320 : 8 = 40 per deel. Weg: 3 delen = 120. Over: 5 delen = 40 x 5 = 200 stickers.",
+   "hint": "Deel eerst 320 door 8.",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "breuk_van"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": null
+  },
+  {
+   "id": "mathematics_h006",
+   "category": "mathematics",
+   "subcategory": "breuk_van",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "In een pot zitten 180 knikkers. Hamdan haalt er 2/9 uit. Hoeveel blijft er over?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "40 knikkers",
+    "160 knikkers",
+    "20 knikkers",
+    "140 knikkers"
+   ],
+   "correctAnswer": "140 knikkers",
+   "explanation": "Strook in 9 gelijke delen: 180 : 9 = 20 per deel. Weg: 2 delen = 40. Over: 7 delen = 20 x 7 = 140 knikkers.",
+   "hint": "Deel eerst 180 door 9.",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "breuk_van"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": null
+  },
+  {
+   "id": "mathematics_h007",
+   "category": "mathematics",
+   "subcategory": "breuk_van",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Papa heeft 360 euro. Hij geeft 5/12 uit aan boodschappen. Hoeveel blijft er over?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "210 euro",
+    "150 euro",
+    "330 euro",
+    "30 euro"
+   ],
+   "correctAnswer": "210 euro",
+   "explanation": "Strook in 12 gelijke delen: 360 : 12 = 30 per deel. Weg: 5 delen = 150. Over: 7 delen = 30 x 7 = 210 euro.",
+   "hint": "Deel eerst 360 door 12.",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "breuk_van"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": null
+  },
+  {
+   "id": "mathematics_h008",
+   "category": "mathematics",
+   "subcategory": "breuk_van",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Voor een voetbalmatch zijn er 420 kaartjes. In de voorverkoop gaat 4/7 van de kaartjes weg. Hoeveel blijft er over?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "240 kaartjes",
+    "360 kaartjes",
+    "60 kaartjes",
+    "180 kaartjes"
+   ],
+   "correctAnswer": "180 kaartjes",
+   "explanation": "Strook in 7 gelijke delen: 420 : 7 = 60 per deel. Weg: 4 delen = 240. Over: 3 delen = 60 x 3 = 180 kaartjes.",
+   "hint": "Deel eerst 420 door 7.",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "breuk_van"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": null
+  },
+  {
+   "id": "mathematics_h009",
+   "category": "mathematics",
+   "subcategory": "breuk_van",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Een boek heeft 150 bladzijden. Ahmed heeft al 2/5 van het boek gelezen. Hoeveel bladzijden moet hij nog lezen?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "90 bladzijden",
+    "60 bladzijden",
+    "120 bladzijden",
+    "30 bladzijden"
+   ],
+   "correctAnswer": "90 bladzijden",
+   "explanation": "Strook in 5 gelijke delen: 150 : 5 = 30 per deel. Weg: 2 delen = 60. Over: 3 delen = 30 x 3 = 90 bladzijden.",
+   "hint": "Deel eerst 150 door 5.",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "breuk_van"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": null
+  },
+  {
+   "id": "mathematics_h010",
+   "category": "mathematics",
+   "subcategory": "breuk_van",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Een boer plukt 264 appels. Hij verkoopt 5/6 ervan op de markt. Hoeveel blijft er over?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "48 appels",
+    "44 appels",
+    "40 appels",
+    "220 appels"
+   ],
+   "correctAnswer": "44 appels",
+   "explanation": "Strook in 6 gelijke delen: 264 : 6 = 44 per deel. Weg: 5 delen = 220. Over: 1 delen = 44 x 1 = 44 appels.",
+   "hint": "Deel eerst 264 door 6.",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "breuk_van"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": null
+  },
+  {
+   "id": "mathematics_h011",
+   "category": "mathematics",
+   "subcategory": "keer_zoveel",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Noor heeft 3 keer zoveel snoepjes als Sam. Samen hebben ze 96 snoepjes. Hoeveel snoepjes heeft Noor?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "24 snoepjes",
+    "32 snoepjes",
+    "93 snoepjes",
+    "72 snoepjes"
+   ],
+   "correctAnswer": "72 snoepjes",
+   "explanation": "Strokenschema: Sam = 1 strook, Noor = 3 stroken. Samen 4 stroken = 96. 1 strook = 96 : 4 = 24. Noor: 24 x 3 = 72 snoepjes.",
+   "hint": "Tel alle stroken samen: 1 + 3.",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "keer_zoveel"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": null
+  },
+  {
+   "id": "mathematics_h012",
+   "category": "mathematics",
+   "subcategory": "keer_zoveel",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "De grote klas heeft 4 keer zoveel boeken als de kleine klas. Samen hebben ze 150 boeken. Hoeveel boeken heeft de grote klas?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "146 boeken",
+    "120 boeken",
+    "37 boeken",
+    "30 boeken"
+   ],
+   "correctAnswer": "120 boeken",
+   "explanation": "Strokenschema: de kleine klas = 1 strook, de grote klas = 4 stroken. Samen 5 stroken = 150. 1 strook = 150 : 5 = 30. De grote klas: 30 x 4 = 120 boeken.",
+   "hint": "Tel alle stroken samen: 1 + 4.",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "keer_zoveel"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": null
+  },
+  {
+   "id": "mathematics_h013",
+   "category": "mathematics",
+   "subcategory": "keer_zoveel",
+   "difficulty": "easy",
+   "type": "multiple-choice",
+   "question": "Hamdan heeft 2 keer zoveel punten als Muhammad. Samen hebben ze 84 punten. Hoeveel punten heeft Hamdan?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "82 punten",
+    "42 punten",
+    "28 punten",
+    "56 punten"
+   ],
+   "correctAnswer": "56 punten",
+   "explanation": "Strokenschema: Muhammad = 1 strook, Hamdan = 2 stroken. Samen 3 stroken = 84. 1 strook = 84 : 3 = 28. Hamdan: 28 x 2 = 56 punten.",
+   "hint": "Tel alle stroken samen: 1 + 2.",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "keer_zoveel"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": null
+  },
+  {
+   "id": "mathematics_h014",
+   "category": "mathematics",
+   "subcategory": "keer_zoveel",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "De vrachtwagen heeft 5 keer zoveel dozen als de bestelwagen. Samen hebben ze 240 dozen. Hoeveel dozen heeft de vrachtwagen?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "200 dozen",
+    "48 dozen",
+    "235 dozen",
+    "40 dozen"
+   ],
+   "correctAnswer": "200 dozen",
+   "explanation": "Strokenschema: de bestelwagen = 1 strook, de vrachtwagen = 5 stroken. Samen 6 stroken = 240. 1 strook = 240 : 6 = 40. De vrachtwagen: 40 x 5 = 200 dozen.",
+   "hint": "Tel alle stroken samen: 1 + 5.",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "keer_zoveel"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": null
+  },
+  {
+   "id": "mathematics_h015",
+   "category": "mathematics",
+   "subcategory": "verschil",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Yasmin en Lotte hebben samen 120 kralen. Yasmin heeft er 20 meer dan Lotte. Hoeveel kralen heeft Lotte?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "100 kralen",
+    "70 kralen",
+    "60 kralen",
+    "50 kralen"
+   ],
+   "correctAnswer": "50 kralen",
+   "explanation": "Haal eerst het verschil weg: 120 - 20 = 100. Nu zijn de twee stroken even lang: 100 : 2 = 50. Lotte heeft 50 kralen (en Yasmin 70).",
+   "hint": "Haal het verschil eerst van het totaal af.",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "verschil"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": null
+  },
+  {
+   "id": "mathematics_h016",
+   "category": "mathematics",
+   "subcategory": "verschil",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Het rode team en het blauwe team hebben samen 75 doelpunten. Het rode team heeft er 15 meer dan het blauwe team. Hoeveel doelpunten heeft het blauwe team?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "45 doelpunten",
+    "37 doelpunten",
+    "60 doelpunten",
+    "30 doelpunten"
+   ],
+   "correctAnswer": "30 doelpunten",
+   "explanation": "Haal eerst het verschil weg: 75 - 15 = 60. Nu zijn de twee stroken even lang: 60 : 2 = 30. Het blauwe team heeft 30 doelpunten (en het rode team 45).",
+   "hint": "Haal het verschil eerst van het totaal af.",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "verschil"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": null
+  },
+  {
+   "id": "mathematics_h017",
+   "category": "mathematics",
+   "subcategory": "verschil",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "De bakker en de slager hebben samen 500 euro. De bakker heeft er 140 meer dan de slager. Hoeveel euro heeft de slager?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "250 euro",
+    "180 euro",
+    "320 euro",
+    "360 euro"
+   ],
+   "correctAnswer": "180 euro",
+   "explanation": "Haal eerst het verschil weg: 500 - 140 = 360. Nu zijn de twee stroken even lang: 360 : 2 = 180. De slager heeft 180 euro (en de bakker 320).",
+   "hint": "Haal het verschil eerst van het totaal af.",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "verschil"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": null
+  },
+  {
+   "id": "mathematics_h018",
+   "category": "mathematics",
+   "subcategory": "verschil",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Uzair en Hamdan hebben samen 230 kaartjes. Uzair heeft er 46 meer dan Hamdan. Hoeveel kaartjes heeft Hamdan?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "184 kaartjes",
+    "138 kaartjes",
+    "92 kaartjes",
+    "115 kaartjes"
+   ],
+   "correctAnswer": "92 kaartjes",
+   "explanation": "Haal eerst het verschil weg: 230 - 46 = 184. Nu zijn de twee stroken even lang: 184 : 2 = 92. Hamdan heeft 92 kaartjes (en Uzair 138).",
+   "hint": "Haal het verschil eerst van het totaal af.",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "verschil"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": null
+  },
+  {
+   "id": "mathematics_h019",
+   "category": "mathematics",
+   "subcategory": "vergelijken",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Een winkel verkoopt fietsen in 3 groottes. De kleinste kost 1/4 van de prijs van de middelgrote. De grootste kost 240 euro. Dat is dubbel zoveel als de middelgrote. Hoeveel betaal je voor 1 van elke soort?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "390 euro",
+    "480 euro",
+    "420 euro",
+    "360 euro"
+   ],
+   "correctAnswer": "390 euro",
+   "explanation": "Grootste = 240. Middelgrote = 240 : 2 = 120. Kleinste = 1/4 van 120 = 120 : 4 = 30. Samen: 240 + 120 + 30 = 390 euro.",
+   "hint": "Begin bij de grootste. \"Dubbel zoveel\" betekent: deel door 2.",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "vergelijken"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": null
+  },
+  {
+   "id": "mathematics_h020",
+   "category": "mathematics",
+   "subcategory": "vergelijken",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Een winkel verkoopt tenten in 3 groottes. De kleinste kost 1/5 van de prijs van de middelgrote. De grootste kost 150 euro. Dat is drie keer zoveel als de middelgrote. Hoeveel betaal je voor 1 van elke soort?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "200 euro",
+    "210 euro",
+    "300 euro",
+    "230 euro"
+   ],
+   "correctAnswer": "210 euro",
+   "explanation": "Grootste = 150. Middelgrote = 150 : 3 = 50. Kleinste = 1/5 van 50 = 50 : 5 = 10. Samen: 150 + 50 + 10 = 210 euro.",
+   "hint": "Begin bij de grootste. \"Drie keer zoveel\" betekent: deel door 3.",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "vergelijken"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": null
+  },
+  {
+   "id": "mathematics_h021",
+   "category": "mathematics",
+   "subcategory": "vergelijken",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Een winkel verkoopt rugzakken in 3 groottes. De kleinste kost 1/3 van de prijs van de middelgrote. De grootste kost 96 euro. Dat is dubbel zoveel als de middelgrote. Hoeveel betaal je voor 1 van elke soort?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "144 euro",
+    "160 euro",
+    "192 euro",
+    "176 euro"
+   ],
+   "correctAnswer": "160 euro",
+   "explanation": "Grootste = 96. Middelgrote = 96 : 2 = 48. Kleinste = 1/3 van 48 = 48 : 3 = 16. Samen: 96 + 48 + 16 = 160 euro.",
+   "hint": "Begin bij de grootste. \"Dubbel zoveel\" betekent: deel door 2.",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "vergelijken"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": null
+  },
+  {
+   "id": "mathematics_h022",
+   "category": "mathematics",
+   "subcategory": "vergelijken",
+   "difficulty": "medium",
+   "type": "multiple-choice",
+   "question": "Een winkel verkoopt televisies in 3 groottes. De kleinste kost 1/7 van de prijs van de middelgrote. De grootste kost 420 euro. Dat is drie keer zoveel als de middelgrote. Hoeveel betaal je voor 1 van elke soort?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "620 euro",
+    "840 euro",
+    "560 euro",
+    "580 euro"
+   ],
+   "correctAnswer": "580 euro",
+   "explanation": "Grootste = 420. Middelgrote = 420 : 3 = 140. Kleinste = 1/7 van 140 = 140 : 7 = 20. Samen: 420 + 140 + 20 = 580 euro.",
+   "hint": "Begin bij de grootste. \"Drie keer zoveel\" betekent: deel door 3.",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "vergelijken"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": null
+  },
+  {
+   "id": "mathematics_h023",
+   "category": "mathematics",
+   "subcategory": "breuk_meer",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Lisa heeft 240 knikkers. Dat is 1/5 meer dan Tom. Hoeveel heeft Tom?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "192 knikkers",
+    "200 knikkers",
+    "40 knikkers",
+    "280 knikkers"
+   ],
+   "correctAnswer": "200 knikkers",
+   "explanation": "Tom = 5 delen. \"1/5 meer\" = 5 + 1 = 6 delen = 240. 1 deel = 240 : 6 = 40. Tom: 5 x 40 = 200 knikkers.",
+   "hint": "De kleinere strook heeft 5 delen, de grotere 6.",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "breuk_meer"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": null
+  },
+  {
+   "id": "mathematics_h024",
+   "category": "mathematics",
+   "subcategory": "breuk_meer",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Hamdan heeft 360 voetbalkaarten. Dat is 2/7 meer dan zijn neef. Hoeveel heeft zijn neef?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "440 kaarten",
+    "280 kaarten",
+    "320 kaarten",
+    "80 kaarten"
+   ],
+   "correctAnswer": "280 kaarten",
+   "explanation": "Zijn neef = 7 delen. \"2/7 meer\" = 7 + 2 = 9 delen = 360. 1 deel = 360 : 9 = 40. Zijn neef: 7 x 40 = 280 kaarten.",
+   "hint": "De kleinere strook heeft 7 delen, de grotere 9.",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "breuk_meer"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": null
+  },
+  {
+   "id": "mathematics_h025",
+   "category": "mathematics",
+   "subcategory": "breuk_meer",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "De nieuwe fiets kost 330 euro. Dat is 4/7 meer dan de oude fiets. Hoeveel kost de oude fiets?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "210 euro",
+    "300 euro",
+    "120 euro",
+    "450 euro"
+   ],
+   "correctAnswer": "210 euro",
+   "explanation": "De oude fiets = 7 delen. \"4/7 meer\" = 7 + 4 = 11 delen = 330. 1 deel = 330 : 11 = 30. De oude fiets: 7 x 30 = 210 euro.",
+   "hint": "De kleinere strook heeft 7 delen, de grotere 11.",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "breuk_meer"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": null
+  },
+  {
+   "id": "mathematics_h026",
+   "category": "mathematics",
+   "subcategory": "breuk_meer",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Er zitten 156 leerlingen in het 5de leerjaar. Dat is 5/8 meer dan het 4de leerjaar. Hoeveel leerlingen zitten er in het 4de leerjaar?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "60 leerlingen",
+    "144 leerlingen",
+    "96 leerlingen",
+    "216 leerlingen"
+   ],
+   "correctAnswer": "96 leerlingen",
+   "explanation": "Het 4de leerjaar = 8 delen. \"5/8 meer\" = 8 + 5 = 13 delen = 156. 1 deel = 156 : 13 = 12. Het 4de leerjaar: 8 x 12 = 96 leerlingen.",
+   "hint": "De kleinere strook heeft 8 delen, de grotere 13.",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "breuk_meer"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": null
+  },
+  {
+   "id": "mathematics_h027",
+   "category": "mathematics",
+   "subcategory": "breuk_minder",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "In de solden kost een jas 150 euro. Dat is 1/4 minder dan de gewone prijs. Wat is de gewone prijs?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "200 euro",
+    "100 euro",
+    "150 euro",
+    "220 euro"
+   ],
+   "correctAnswer": "200 euro",
+   "explanation": "De gewone prijs = 4 delen. \"1/4 minder\" = 4 - 1 = 3 delen = 150. 1 deel = 150 : 3 = 50. De gewone prijs: 4 x 50 = 200 euro.",
+   "hint": "De grote strook heeft 4 delen, de kleine 3.",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "breuk_minder"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": null
+  },
+  {
+   "id": "mathematics_h028",
+   "category": "mathematics",
+   "subcategory": "breuk_minder",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Op zondag kwamen er 210 bezoekers naar het museum. Dat is 3/10 minder dan zaterdag. Hoeveel bezoekers kwamen er op zaterdag?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "270 bezoekers",
+    "300 bezoekers",
+    "273 bezoekers",
+    "120 bezoekers"
+   ],
+   "correctAnswer": "300 bezoekers",
+   "explanation": "Zaterdag = 10 delen. \"3/10 minder\" = 10 - 3 = 7 delen = 210. 1 deel = 210 : 7 = 30. Zaterdag: 10 x 30 = 300 bezoekers.",
+   "hint": "De grote strook heeft 10 delen, de kleine 7.",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "breuk_minder"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": null
+  },
+  {
+   "id": "mathematics_h029",
+   "category": "mathematics",
+   "subcategory": "breuk_minder",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Muhammad scoorde 96 punten. Dat is 2/5 minder dan Hamdan. Hoeveel punten scoorde Hamdan?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "176 punten",
+    "160 punten",
+    "128 punten",
+    "32 punten"
+   ],
+   "correctAnswer": "160 punten",
+   "explanation": "Hamdan = 5 delen. \"2/5 minder\" = 5 - 2 = 3 delen = 96. 1 deel = 96 : 3 = 32. Hamdan: 5 x 32 = 160 punten.",
+   "hint": "De grote strook heeft 5 delen, de kleine 3.",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "breuk_minder"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": null
+  },
+  {
+   "id": "mathematics_h030",
+   "category": "mathematics",
+   "subcategory": "ketting",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Mila heeft 120 stickers. Dat is de helft van wat Sara heeft. Sara heeft 1/3 van het aantal stickers van Jonas. Hoeveel stickers hebben ze samen?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "1080 stickers",
+    "360 stickers",
+    "440 stickers",
+    "200 stickers"
+   ],
+   "correctAnswer": "1080 stickers",
+   "explanation": "Sara: 120 x 2 = 240. Jonas: 240 x 3 = 720. Samen: 120 + 240 + 720 = 1080 stickers.",
+   "hint": "\"De helft van Sara\" is 120, dus Sara heeft het dubbele.",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "ketting"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": null
+  },
+  {
+   "id": "mathematics_h031",
+   "category": "mathematics",
+   "subcategory": "ketting",
+   "difficulty": "hard",
+   "type": "multiple-choice",
+   "question": "Mila heeft 250 punten. Dat is de helft van wat Ali heeft. Ali heeft 1/3 van het aantal punten van Emma. Hoeveel punten hebben ze samen?",
+   "image": null,
+   "audio": null,
+   "options": [
+    "2250 punten",
+    "416 punten",
+    "750 punten",
+    "916 punten"
+   ],
+   "correctAnswer": "2250 punten",
+   "explanation": "Ali: 250 x 2 = 500. Emma: 500 x 3 = 1500. Samen: 250 + 500 + 1500 = 2250 punten.",
+   "hint": "\"De helft van Ali\" is 250, dus Ali heeft het dubbele.",
+   "weight": 1,
+   "language": "nl",
+   "tags": [
+    "strokenschema",
+    "ketting"
+   ],
+   "active": true,
+   "bonusEligible": false,
+   "players": [
+    "hamdan"
+   ],
+   "source": null
+  }
+ ]
+}

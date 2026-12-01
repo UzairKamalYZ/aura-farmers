@@ -74,6 +74,27 @@ export function validateContent(config, questions) {
     if (!famIds.has(p.characterFamily)) errors.push(`player "${p.id}": unknown characterFamily "${p.characterFamily}"`);
   });
   if (!players.players.some((p) => p.active !== false)) errors.push('players.config: no active players');
+  const playerIds = new Set(players.players.map((p) => p.id));
+  const presetNames = ['auto', ...Object.keys(game.difficultyPresets || {})];
+  for (const [name, t] of Object.entries(game.difficultyPresets || {})) {
+    const s = (t.easy || 0) + (t.medium || 0) + (t.hard || 0);
+    if (Math.abs(s - 1) > 0.01) errors.push(`game.config: difficultyPresets.${name} must add up to 1 (got ${s})`);
+  }
+  players.players.forEach((p) => {
+    const c = p.customization;
+    if (!c) return;
+    const label = `player "${p.id}" customization`;
+    if (c.difficulty !== undefined && !presetNames.includes(c.difficulty)) errors.push(`${label}: difficulty must be one of ${presetNames.join(', ')} (got "${c.difficulty}")`);
+    if (c.questionsPerRound !== undefined && !(c.questionsPerRound > 0)) errors.push(`${label}: questionsPerRound must be > 0`);
+    if (c.boosterReward !== undefined && !(c.boosterReward >= 0)) errors.push(`${label}: boosterReward must be >= 0`);
+    if (Array.isArray(c.categories)) c.categories.forEach((id) => { if (!catIds.has(id)) errors.push(`${label}: unknown category "${id}"`); });
+  });
+  for (const q of questions) {
+    if (q.players !== undefined && q.players !== null) {
+      if (!Array.isArray(q.players)) errors.push(`question "${q.id}": players must be a list of player ids`);
+      else q.players.forEach((id) => { if (!playerIds.has(id)) errors.push(`question "${q.id}": unknown player "${id}"`); });
+    }
+  }
 
   // Levels
   const lv = levels.levels;

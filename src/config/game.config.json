@@ -2,6 +2,11 @@
   "gameName": "Aura Farmers",
   "tagline": "Learn. Play. Evolve. Rule Your Aura Kingdom.",
   "questionsPerRound": 20,
+  "roundSizeOptions": [
+    10,
+    20,
+    30
+  ],
   "defaultQuestionWeight": 1,
   "bonusQuestionsEnabled": true,
   "defaultBonusQuestionLimit": 3,
@@ -24,10 +29,51 @@
     "french": 4
   },
   "difficultyDistribution": [
-    { "minLevel": 1, "easy": 0.5, "medium": 0.35, "hard": 0.15 },
-    { "minLevel": 5, "easy": 0.4, "medium": 0.4, "hard": 0.2 },
-    { "minLevel": 10, "easy": 0.3, "medium": 0.45, "hard": 0.25 }
+    {
+      "minLevel": 1,
+      "easy": 0.5,
+      "medium": 0.35,
+      "hard": 0.15
+    },
+    {
+      "minLevel": 5,
+      "easy": 0.4,
+      "medium": 0.4,
+      "hard": 0.2
+    },
+    {
+      "minLevel": 10,
+      "easy": 0.3,
+      "medium": 0.45,
+      "hard": 0.25
+    }
   ],
+  "difficultyPresets": {
+    "easy": {
+      "easy": 0.7,
+      "medium": 0.3,
+      "hard": 0.0
+    },
+    "medium": {
+      "easy": 0.3,
+      "medium": 0.5,
+      "hard": 0.2
+    },
+    "hard": {
+      "easy": 0.1,
+      "medium": 0.4,
+      "hard": 0.5
+    }
+  },
+  "boosters": {
+    "defaultReward": 100,
+    "rewardOptions": [
+      50,
+      100,
+      150,
+      200
+    ]
+  },
   "dayStreakGraceDays": 1,
   "historyDaysKept": 60,
   "messages": {
@@ -37,6 +83,7 @@
     "evolved": "YOUR AURA HAS EVOLVED!",
     "dailyDone": "Daily goal reached! Keep going for even more Aura.",
     "allDone": "You've conquered every question! New questions will be loaded soon. Wait for the next update, warrior!",
-    "welcomeBack": "Welcome back, {name}! Your aura missed you."
+    "welcomeBack": "Welcome back, {name}! Your aura missed you.",
+    "boostersDone": "You've conquered every Aura Booster! New boosters will be loaded soon."
   }
 }

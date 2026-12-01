@@ -7,6 +7,7 @@ const SOURCES = {
   languages: require('./languages.json'),
   flemish: require('./flemish.json'),
   french: require('./french.json'),
+  mathematics: require('./mathematics.json'),
 };
 
 export function loadQuestions(categoriesConfig) {

@@ -14,6 +14,7 @@ export default function Dashboard({ playerId, go }) {
   const pl = s.player;
   const bonus = engine.bonusMissions(playerId);
   const special = engine.dailySpecial(playerId);
+  const boost = engine.boosters(playerId);
   const worlds = engine.worlds(playerId).worlds;
   const t = s.today;
   const heroW = Math.min(width, 640);
@@ -78,6 +79,20 @@ export default function Dashboard({ playerId, go }) {
             ? <Text style={st.note}>⏳ {engine.config.game.messages.allDone}</Text>
             : t.goalReached && <Text style={st.note}>{engine.config.game.messages.dailyDone}</Text>}
         </Panel>
+
+        {/* Personal Aura Boosters */}
+        {boost.enabled && boost.total > 0 && (
+          <Panel glow="#B08CFF" style={st.section}>
+            <Text style={[st.kicker, { color: '#B08CFF' }]}>🚀 AURA BOOSTERS · +{boost.reward} AURA EACH</Text>
+            <Text style={st.specialTitle}>Special challenges just for {pl.name}</Text>
+            <AuraBar progress={boost.answered / boost.total} color="#B08CFF" height={10} animate={animate}
+              label={`${boost.answered} / ${boost.total} done · ${boost.correct} correct`} />
+            <GameButton title={boost.remaining ? (boost.answered ? 'NEXT BOOSTER ▶' : 'START BOOSTERS ▶') : 'ALL BOOSTERS DONE ✔'}
+              color={boost.remaining ? C.purple : C.emerald} disabled={!boost.remaining} style={{ marginTop: 12 }}
+              onPress={() => go('quiz', { mode: 'booster' })} />
+            {!boost.remaining && <Text style={st.note}>⏳ {engine.config.game.messages.boostersDone}</Text>}
+          </Panel>
+        )}
 
         {/* Daily special */}
         {special && (

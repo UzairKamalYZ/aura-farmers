@@ -29,9 +29,16 @@ export function createRepository(adapter) {
     saveSettings(settings) {
       write('settings', settings);
     },
+    // Per-player customisation made in the Settings screen (overrides players.config.json).
+    loadPlayerPrefs(playerId) {
+      return read(`prefs:${playerId}`) || {};
+    },
+    savePlayerPrefs(playerId, prefs) {
+      write(`prefs:${playerId}`, prefs);
+    },
     exportAll(playerIds) {
-      const out = { exportedAt: new Date().toISOString(), players: {}, settings: read('settings') };
-      playerIds.forEach((id) => (out.players[id] = read(`player:${id}`)));
+      const out = { exportedAt: new Date().toISOString(), players: {}, prefs: {}, settings: read('settings') };
+      playerIds.forEach((id) => { out.players[id] = read(`player:${id}`); out.prefs[id] = read(`prefs:${id}`); });
       return out;
     },
   };

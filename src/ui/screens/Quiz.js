@@ -12,6 +12,7 @@ const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
 export default function Quiz({ playerId, mode, slotId, bonusType, onExit }) {
   const { engine, play, haptic, speak, animate, fullMotion } = useApp();
   const isBonus = mode === 'bonus';
+  const isBooster = mode === 'booster';
   const categories = Object.fromEntries(engine.config.categories.categories.map((c) => [c.id, c]));
   const player = engine.player(playerId);
 
@@ -36,6 +37,10 @@ export default function Quiz({ playerId, mode, slotId, bonusType, onExit }) {
         const b = engine.startBonus(playerId, slotId);
         setItem({ question: b.question, mission: b.mission });
         play('bonus');
+      } else if (isBooster) {
+        const n = engine.nextBooster(playerId);
+        if (!n) { setFinished(true); return; }
+        setItem({ ...n, mission: { name: 'Aura Booster', icon: '🚀', color: C.purple, reward: n.reward } });
       } else {
         const n = engine.nextQuestion(playerId);
         if (!n) { setFinished(true); return; }
@@ -43,7 +48,7 @@ export default function Quiz({ playerId, mode, slotId, bonusType, onExit }) {
       }
       if (animate) { cardIn.setValue(0); Animated.timing(cardIn, { toValue: 1, duration: 320, easing: Easing.out(Easing.cubic), useNativeDriver: true }).start(); }
     } catch (e) { setError(e.message); }
-  }, [engine, playerId, isBonus, slotId, animate, cardIn, play]);
+  }, [engine, playerId, isBonus, isBooster, slotId, animate, cardIn, play]);
 
   useEffect(() => {
     if (!revealNeeded) load();
@@ -64,7 +69,9 @@ export default function Quiz({ playerId, mode, slotId, bonusType, onExit }) {
     if (selected || !item) return;
     setSelected(option);
     try {
-      const r = isBonus ? engine.answerBonus(playerId, slotId, option) : engine.answerStandard(playerId, item.question.id, option);
+      const r = isBonus ? engine.answerBonus(playerId, slotId, option)
+        : isBooster ? engine.answerBooster(playerId, item.question.id, option)
+          : engine.answerStandard(playerId, item.question.id, option);
       setResult(r);
       if (r.correct) {
         play('correct'); haptic('success');
@@ -95,6 +102,26 @@ export default function Quiz({ playerId, mode, slotId, bonusType, onExit }) {
         <Text style={st.msg}>{error}</Text>
         <GameButton title="BACK TO KINGDOM" onPress={onExit} style={{ marginTop: 20, alignSelf: 'stretch' }} />
       </View>
+    );
+  }
+
+  // Booster finished screen: every personal booster has been played.
+  if (finished && isBooster) {
+    const b = engine.boosters(playerId);
+    return (
+      <ScrollView contentContainerStyle={st.center}>
+        <Text style={st.kicker}>AURA BOOSTERS</Text>
+        <Text style={st.doneTitle}>ALL BOOSTERS CONQUERED!</Text>
+        <CharacterArt character={summary.character} skinTone={player.skinTone} hairColor={player.hairColor} size={180} animate={animate} />
+        <Text style={st.score}>{b.correct} / {b.total}</Text>
+        <Text style={st.msg}>+{b.correct * b.reward} Aura from boosters</Text>
+        <Panel glow={C.purple} style={{ marginTop: 20, alignSelf: 'stretch' }}>
+          <Text style={[st.msg, { fontSize: 40 }]}>⏳</Text>
+          <Text style={[st.msg, { color: C.gold, fontWeight: '900' }]}>NEW BOOSTERS COMING SOON</Text>
+          <Text style={[st.msg, { color: C.muted, marginTop: 8 }]}>{engine.config.game.messages.boostersDone}</Text>
+        </Panel>
+        <GameButton title="BACK TO KINGDOM" color={C.purple} onPress={onExit} style={{ marginTop: 24, alignSelf: 'stretch' }} />
+      </ScrollView>
     );
   }
 
@@ -140,7 +167,8 @@ export default function Quiz({ playerId, mode, slotId, bonusType, onExit }) {
 
   const q = item.question;
   const cat = categories[q.category] || {};
-  const accent = isBonus ? item.mission.color : cat.color || C.electric;
+  const hasBanner = isBonus || isBooster;
+  const accent = hasBanner ? item.mission.color : cat.color || C.electric;
   const floatY = float.interpolate({ inputRange: [0, 1], outputRange: [0, -90] });
   const floatOp = float.interpolate({ inputRange: [0, 0.2, 0.8, 1], outputRange: [0, 1, 1, 0] });
   const translateY = cardIn.interpolate({ inputRange: [0, 1], outputRange: [30, 0] });
@@ -148,15 +176,15 @@ export default function Quiz({ playerId, mode, slotId, bonusType, onExit }) {
   return (
     <View style={{ flex: 1 }}>
       <Header
-        title={isBonus ? item.mission.name : `Mission ${item.index} · ${item.total - item.index} left`}
+        title={isBonus ? item.mission.name : isBooster ? `Booster ${item.index} / ${item.total}` : `Mission ${item.index} · ${item.total - item.index} left`}
         onBack={onExit}
         right={<View style={st.pill}><Text style={st.pillText}>⚡ {result ? result.totalPoints : summary.totalPoints}</Text></View>}
       />
       {!isBonus && <View style={{ paddingHorizontal: 16 }}><AuraBar progress={(item.index - (result ? 0 : 1)) / item.total} color={C.gold} height={10} animate={animate} /></View>}
       <ScrollView contentContainerStyle={st.scroll}>
         <Animated.View style={{ opacity: cardIn, transform: [{ translateY }] }}>
-          <Panel glow={accent} style={isBonus ? { backgroundColor: '#1E1840' } : null}>
-            {isBonus && (
+          <Panel glow={accent} style={hasBanner ? { backgroundColor: '#1E1840' } : null}>
+            {hasBanner && (
               <View style={[st.bonusBanner, { backgroundColor: accent }]}>
                 <Text style={st.bonusBannerText}>{item.mission.icon} {item.mission.name.toUpperCase()} · +{item.mission.reward} AURA</Text>
               </View>
@@ -168,7 +196,7 @@ export default function Quiz({ playerId, mode, slotId, bonusType, onExit }) {
             <Text style={st.question}>{q.text}</Text>
             {q.image?.type === 'emoji' && <Text style={st.emojiImage} accessibilityLabel="Question picture">{q.image.value}</Text>}
             <View style={st.tools}>
-              <Pressable style={st.tool} accessibilityLabel="Read aloud" onPress={() => (q.audio ? speak(q.audio.text, q.audio.lang) : speak(q.text))}>
+              <Pressable style={st.tool} accessibilityLabel="Read aloud" onPress={() => (q.audio ? speak(q.audio.text, q.audio.lang) : speak(q.text, q.language === 'nl' ? 'nl-BE' : q.language === 'fr' ? 'fr-BE' : undefined))}>
                 <Text style={st.toolText}>🔊 {q.audio ? 'Hear the word' : 'Read aloud'}</Text>
               </Pressable>
               {q.hint && !result && (
@@ -202,7 +230,7 @@ export default function Quiz({ playerId, mode, slotId, bonusType, onExit }) {
             <Text style={[st.feedback, { color: result.correct ? C.success : C.gold }]}>{result.message}</Text>
             {!result.correct && <Text style={st.answerLine}>Correct answer: <Text style={{ color: C.success }}>{result.correctAnswer}</Text></Text>}
             {!!result.explanation && <Text style={st.explain}>📖 {result.explanation}</Text>}
-            <GameButton title={isBonus ? 'BACK TO KINGDOM' : result.finished ? 'SEE RESULTS' : 'NEXT QUESTION ▶'} color={result.correct ? C.emerald : C.electric} onPress={next} style={{ marginTop: 14 }} />
+            <GameButton title={isBonus ? 'BACK TO KINGDOM' : result.finished ? 'SEE RESULTS' : isBooster ? 'NEXT BOOSTER ▶' : 'NEXT QUESTION ▶'} color={result.correct ? C.emerald : C.electric} onPress={next} style={{ marginTop: 14 }} />
           </Panel>
         )}
       </ScrollView>

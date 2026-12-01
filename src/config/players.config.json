@@ -7,7 +7,14 @@
       "themeColor": "#1769AA",
       "skinTone": "#C68B59",
       "hairColor": "#2B1B12",
-      "active": true
+      "active": true,
+      "customization": {
+        "difficulty": "auto",
+        "questionsPerRound": 20,
+        "categories": null,
+        "boostersEnabled": true,
+        "boosterReward": 100
+      }
     },
     {
       "id": "muhammad",
@@ -16,7 +23,14 @@
       "themeColor": "#D95D39",
       "skinTone": "#B97A4E",
       "hairColor": "#1E140E",
-      "active": true
+      "active": true,
+      "customization": {
+        "difficulty": "auto",
+        "questionsPerRound": 20,
+        "categories": null,
+        "boostersEnabled": true,
+        "boosterReward": 100
+      }
     },
     {
       "id": "uzair",
@@ -25,7 +39,14 @@
       "themeColor": "#D9A441",
       "skinTone": "#C68B59",
       "hairColor": "#1E140E",
-      "active": true
+      "active": true,
+      "customization": {
+        "difficulty": "auto",
+        "questionsPerRound": 20,
+        "categories": null,
+        "boostersEnabled": true,
+        "boosterReward": 100
+      }
     }
   ]
 }

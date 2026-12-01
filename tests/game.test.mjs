@@ -9,7 +9,7 @@ import { createRepository } from '../src/storage/repository.js';
 import { createMemoryAdapter } from '../src/storage/adapters/memory.js';
 import { migrateProfile } from '../src/storage/migrations.js';
 
-const setup = (opts) => { const e = makeEngine(opts); return { ...e, key: answerKey(e.questions) }; };
+const setup = (opts) => { const e = makeEngine(opts); return { ...e, key: answerKey(e.questions), shared: e.questions.filter((q) => !q.players) }; };
 
 test('1. Hamdan and Muhammad have independent profiles', () => {
   const { engine, key } = setup();
@@ -37,7 +37,7 @@ test('2. switching players keeps each player\'s progress', () => {
 });
 
 test('3. no daily limit: play continues past 20 until every question is answered', () => {
-  const { engine, key, questions } = setup();
+  const { engine, key, shared: questions } = setup();
   for (const id of ['hamdan', 'muhammad']) {
     const first = playDay(engine, id, key);
     assert.equal(first.length, 20);
@@ -150,7 +150,7 @@ test('9. interrupted sessions resume where the player stopped', () => {
   const b = setup({ store, now }); // app restarted
   const n = b.engine.nextQuestion('muhammad');
   assert.equal(n.index, 8);
-  assert.equal(n.total, a.questions.length);
+  assert.equal(n.total, a.shared.length);
 });
 
 test('10. no repeated questions within a daily session (and bonus avoids them too)', () => {
@@ -289,7 +289,7 @@ test('17b. short categories redistribute so every question is still served', () 
   const { engine } = setup({ config, questions });
   let count = 0; let n;
   while ((n = engine.nextQuestion('hamdan'))) { count++; engine.answerStandard('hamdan', n.question.id, n.question.options[0]); }
-  assert.equal(count, questions.length);
+  assert.equal(count, questions.filter((q) => !q.players).length);
 });
 
 test('18. a new player can be added through configuration', () => {
@@ -396,4 +396,88 @@ test('three-way tie uses the "all warriors" message', () => {
   const { engine, key } = setup();
   for (const id of ['hamdan', 'muhammad', 'uzair']) { const q = engine.nextQuestion(id).question; engine.answerStandard(id, q.id, key[q.id]); }
   assert.equal(engine.leaderboard().headline, 'All warriors are getting stronger!');
+});
+
+test('Aura Boosters: Hamdan\'s personal questions are worth 100 Aura and only he gets them', () => {
+  const { engine, key, questions } = setup();
+  const personal = questions.filter((q) => q.players?.includes('hamdan'));
+  assert.ok(personal.length >= 30);
+  // Never in the normal quest or bonus missions, for anyone.
+  for (const id of ['hamdan', 'muhammad']) {
+    const served = playDay(engine, id, key, { count: Infinity }).length;
+    assert.equal(served, questions.length - personal.length);
+  }
+  assert.equal(engine.boosters('muhammad').total, 0);
+  assert.equal(engine.nextBooster('muhammad'), null);
+  const b = engine.boosters('hamdan');
+  assert.deepEqual([b.total, b.remaining, b.reward, b.enabled], [personal.length, personal.length, 100, true]);
+  const before = engine.summary('hamdan').totalPoints;
+  const n = engine.nextBooster('hamdan');
+  assert.equal(n.index, 1);
+  assert.equal(n.question.difficulty, 'easy', 'auto difficulty starts with the easiest boosters');
+  assert.equal(n.question.correctAnswer, undefined);
+  const r = engine.answerBooster('hamdan', n.question.id, key[n.question.id]);
+  assert.equal(r.points, 100);
+  assert.ok(engine.summary('hamdan').totalPoints >= before + 100);
+  assert.throws(() => engine.answerBooster('hamdan', n.question.id, key[n.question.id]), /already/);
+  assert.throws(() => engine.answerBooster('muhammad', n.question.id, key[n.question.id]), /not available/);
+  // A wrong answer scores 0 and shows the worked solution; each booster is played once.
+  const w = engine.nextBooster('hamdan');
+  const wr = engine.answerBooster('hamdan', w.question.id, wrongAnswer(w.question, key));
+  assert.equal(wr.points, 0);
+  assert.ok(wr.explanation.length > 20);
+  let next; let count = 2;
+  while ((next = engine.nextBooster('hamdan'))) { count++; const res = engine.answerBooster('hamdan', next.question.id, key[next.question.id]); assert.equal(res.finished, !engine.nextBooster('hamdan')); }
+  assert.equal(count, personal.length);
+  assert.equal(engine.boosters('hamdan').remaining, 0);
+});
+
+test('worksheet answers in the booster bank are correct', () => {
+  const { questions } = setup();
+  const byStart = (s) => questions.find((q) => q.question.startsWith(s));
+  assert.equal(byStart('Een bloemenzaak').correctAnswer, '300 euro');
+  assert.equal(byStart('Een tuincentrum heeft 245').correctAnswer, '98 plantjes');
+  assert.equal(byStart('Jente heeft 300 postzegels met dieren erop. Dat is 3/7').correctAnswer, '210 postzegels');
+  assert.equal(byStart('Jente heeft 300 postzegels met dieren en 210').correctAnswer, 'Ja · samen 2910 postzegels');
+});
+
+test('per-player settings: difficulty, round size, categories, booster reward', () => {
+  const store = new Map();
+  const a = setup({ store });
+  assert.equal(a.engine.playerPrefs('hamdan').difficulty, 'auto');
+  a.engine.savePlayerPrefs('muhammad', { difficulty: 'hard', questionsPerRound: 10, categories: ['football', 'flags'] });
+  a.engine.savePlayerPrefs('hamdan', { boosterReward: 150, difficulty: 'easy' });
+  const b = setup({ store }); // settings survive a restart
+  assert.equal(b.engine.playerPrefs('muhammad').difficulty, 'hard');
+  const first = playDay(b.engine, 'muhammad', b.key, { count: 10 });
+  assert.equal(first.length, 10);
+  const s = b.engine.summary('muhammad').today;
+  assert.equal(s.goal, 10);
+  assert.equal(s.goalReached, true);
+  const served = [];
+  let n;
+  while ((n = b.engine.nextQuestion('muhammad'))) { served.push(n.question); b.engine.answerStandard('muhammad', n.question.id, n.question.options[0]); }
+  assert.ok(served.every((q) => q.category === 'football' || q.category === 'flags'));
+  // hard preset -> first round has more hard than easy questions
+  const c = setup();
+  c.engine.savePlayerPrefs('uzair', { difficulty: 'hard' });
+  const hard = []; while (hard.length < 20 && (n = c.engine.nextQuestion('uzair'))) { hard.push(n.question.difficulty); c.engine.answerStandard('uzair', n.question.id, n.question.options[0]); }
+  assert.ok(hard.filter((d) => d === 'hard').length > hard.filter((d) => d === 'easy').length);
+  // booster reward + order follow Hamdan's settings
+  const bn = b.engine.nextBooster('hamdan');
+  assert.equal(bn.reward, 150);
+  assert.equal(b.engine.answerBooster('hamdan', bn.question.id, b.key[bn.question.id]).points, 150);
+  b.engine.savePlayerPrefs('hamdan', { boostersEnabled: false });
+  assert.equal(b.engine.nextBooster('hamdan'), null);
+  assert.equal(b.engine.resetPlayerPrefs('hamdan').boosterReward, 100);
+  // invalid values fall back to defaults; validation catches bad config
+  b.engine.savePlayerPrefs('uzair', { difficulty: 'impossible', questionsPerRound: -1 });
+  assert.equal(b.engine.playerPrefs('uzair').difficulty, 'auto');
+  assert.equal(b.engine.playerPrefs('uzair').questionsPerRound, 20);
+  const bad = structuredClone(b.config);
+  bad.players.players[0].customization.difficulty = 'impossible';
+  const qs = [...b.questions, { ...b.questions.find((q) => q.players), id: 'mathematics_x', players: ['nobody'] }];
+  const text = validateContent(bad, qs).errors.join('\n');
+  assert.ok(text.includes('difficulty must be one of'));
+  assert.ok(text.includes('unknown player "nobody"'));
 });
